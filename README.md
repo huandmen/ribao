@@ -2,7 +2,7 @@
 
 每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。
 
-订阅地址：https://huandmen.github.io/ribao-rss/rss.xml
+订阅地址：https://huandmen.github.io/ribao/rss.xml
 
 最新一期：2026-12-10。每天 23:08 整理完新一期后自动更新。
 
