@@ -98,6 +98,20 @@ footer .catsum{font-size:13px}
 .sidebar .monthdays a{padding:.1rem .2rem}
 .banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
 .banner a{font-weight:700}
+.idrow{font-size:14px;padding:.5rem 0;border-bottom:1px solid #d8d0bf}
+.idrow label{margin-right:1rem;cursor:pointer}
+.idrow input{accent-color:#9e2b25}
+.idrow .idnote{color:#6b655a;font-size:13px}
+.idrow .idhidden{color:#9e2b25;font-size:13px;margin-left:.6rem}
+.apibox{border:1px solid #d8d0bf;background:#efe9db;padding:.5rem .7rem;margin:.5rem 0;font-size:14px}
+.apirow{display:flex;gap:.5rem;align-items:baseline;margin:.15rem 0}
+.apirow .k{color:#6b655a;white-space:nowrap}
+.apirow code{word-break:break-all;font-size:13px}
+.copybtn{border:1px solid #9e2b25;background:transparent;color:#9e2b25;font:inherit;font-size:13px;padding:.05rem .5rem;cursor:pointer;white-space:nowrap}
+.copybtn:hover{background:#9e2b25;color:#f7f3ea}
+.apiinfo{color:#6b655a;font-size:13px;margin:.3rem 0 0;line-height:1.6}
+.files{font-size:14px}
+.files a{margin-right:.8rem}
 </style>
 </head>
 <body>
@@ -105,121 +119,199 @@ footer .catsum{font-size:13px}
 <header class="masthead">
 <div class="name">日报</div>
 <h1>网络 · VPS · 域名</h1>
-<div class="meta">共 24 条，2 期</div>
+<div class="meta" id="cat-meta" data-total="24" data-issues="2" data-full="共 24 条，2 期">共 24 条，2 期</div>
 <p><a class="rssbtn" href="rss.xml">RSS 订阅</a></p>
 </header>
-<h2 id="2026-12-11"><a href="2026-12-11.html">12月11日 · 星期五</a>（12 条）</h2>
-<article class="pick">
+<div class="idrow"><span class="flabel">身份</span> <label><input type="checkbox" id="id-ld"> L站用户</label><label><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote">默认游客（不勾选）</span><span class="idhidden" id="idhidden" hidden></span></div>
+<section class="catgroup">
+<h2 id="2026-12-11"><a href="2026-12-11.html">12月11日 · 星期五</a>（<span class="gcount">12</span> 条）</h2>
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334858">northwest 免费.com 域名</a></h3>
 <p>注册 northwest 账号，任意 Google 邮箱加干净 IP 可领不超过 $25 的免费 .com 域名，续费靠每年免费迁移。</p>
 <p class="caution"><b>注意：</b>作者已注册 2 个、多位佬友反馈成功，但有回复称 IP 被拉黑需注意。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121658">0 元一年.cv 域名</a></h3>
 <p>ola.cv 优惠码 HAXIN26 首年 $0、免信用卡免实名，域名≥7 字符，可 NS 到 Cloudflare，激活 2–5 小时，关闭 DNSSEC 和自动续费。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="nodeloc">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121645">Noxc×Zerexa 能量兑域名新项</a></h3>
 <p>Noxc×Zerexa 能量兑域名新项。</p>
 <p class="caution"><b>注意：</b>fj.kg 60 积分优惠大概率已结束。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/119074">URnetwork 0 成本多国家家宽</a></h3>
 <p>URnetwork 0 成本多国家家宽。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121682">腾讯云 4 个月 1 元试用</a></h3>
 <p>腾讯云 4 个月 1 元试用。</p>
 <p class="caution"><b>注意：</b>附 121424 已售罄提示。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121578">免费域名</a></h3>
 <p>免费域名：每月 16 日 yunamo.com 领 loc.cc 100 年。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3325461">甲骨文春川 NLB 网络优化实战</a></h3>
 <p>甲骨文春川 NLB 网络优化实战，附 SKILL.md 可复现。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342145">免费 .xyz 域名 1 年</a></h3>
 <p>免费 .xyz 域名 1 年：NamesLink + AI 建站预览领券，0 美元结账、无需绑卡。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342193">联通云“免费 4C8G 服务器”实为 1 个月免费 AI 云桌面</a></h3>
 <p>联通云“免费 4C8G 服务器”实为 1 个月免费 AI 云桌面：80GB 盘、需实名新客，至 12-31；另附 ECS 2C4G 11.11 元/6 个月。</p>
 <p class="caution"><b>注意：</b>需实名新客；免费的实为 1 个月 AI 云桌面而非服务器。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342291">公司为客户部署的系统遭到大面积的勒索攻击</a></h3>
 <p>安全实战警示：老项目（Windows、IIS）疑似遭 RCE 后多客户瘫痪、紧急迁移。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3343654">[联通云 VM] 2C4G 实例现在有货了速抢</a></h3>
 <p>联通云双 12 活动，2C4G/50G 系统盘/3M 带宽实例 11.11 元/6 个月。</p>
 <p class="caution"><b>注意：</b>每人限购 1 台。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3344168">白嫖 1 年免费 *.cv 域名</a></h3>
 <p>白嫖 1 年免费 *.cv 域名：ola.cv，优惠码 HAXIN26，7 位以上。</p>
 <p class="caution"><b>注意：</b>绑卡说法有分歧，付款环节有回复称需填卡。</p>
 </article>
-<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（12 条）</h2>
-<article class="pick">
+</section>
+<section class="catgroup">
+<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（<span class="gcount">12</span> 条）</h2>
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332317">115 免费送长期空间，领到了 103TB</a></h3>
 <p>18 周年礼，老用户按注册时间每年 5T，多人反馈领到 60–80T，活动到 2027-02-20，非 aff。同活动另一帖：3332573。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332636">免费.com 域名</a></h3>
 <p>Northwest 新号免费领一个 ≤$25 的.com，之后每年免费续费（不转出）。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332914">TeamViewer 发现 CVSS 10.0 远程代码执行漏洞</a></h3>
 <p>CVE-2026-0770，更新至 15.84.7 修复。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121340">FreeDns STAR 和 PERM 永久券兑换码</a></h3>
 <p>兑换码 STAR-7EED-002F、PERM-4037-EE44，有效期至 2027-01-01。</p>
 <p class="caution"><b>注意：</b>多条回复称 PERM 已被用过，楼主称一会新发。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121446">一个新的 psl 域名，大家快去领取</a></h3>
 <p>dns.wwxx.uk，默认 1 年、可免费续期。</p>
 <p class="caution"><b>注意：</b>AFF 链接。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121520">永不失联：手机自带设置爬墙上网（免费）</a></h3>
 <p>vpngate 方案，免费使用。</p>
 <p class="caution"><b>注意：</b>仅临时/备用。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121515">Altare 验证又整花活了，这有安全风险吗？</a></h3>
 <p>免费主机新增 iPhone/iPad 描述文件验证，旧 passkey 验证已不能解锁。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121545">上海联通 0 元 70G</a></h3>
 <p>上海联通 0 元 70G 流量。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121578">免费域名汇总</a></h3>
 <p>6 天后可注册 loc.cc（优惠码 100 年）、fj.kg、furrydns.com（均进 PSL、可托管 CF），.CV 免费一年。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121588">GoLXC 永久免费 NAT VPS</a></h3>
 <p>永久免费 NAT VPS，免信用卡，邮箱即可申请；每人限 1 台，24 小时人工开通。</p>
 <p class="caution"><b>注意：</b>无独享 IPv4、禁连续 3 小时高负载；个别回复质疑真实性。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336693">判断住宅 IP 是不是真的</a></h3>
 <p>住宅 IP 判定四步教程：ipqc.cc 可免费查一次、自建可无限；还能检测 Claude 封号风险的 IP 特征。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337077">甲骨文新加坡amd放货了？</a></h3>
 <p>甲骨文新加坡 AMD 免费实例放货，有人已抢到，靠脚本轮询。</p>
 <p class="caution"><b>注意：</b>注册需绑信用卡，绑卡是关键。</p>
 </article>
+</section>
 <footer>
 <p><a href="index.html">回到目录</a> · <a href="rss.xml">RSS 订阅</a></p>
 </footer>
 <a class="totop" href="#" title="回到顶部">↑</a>
+
+<script>
+(function(){
+  var KEY='ribao-identity';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
+  var ld=document.getElementById('id-ld'), nl=document.getElementById('id-nl');
+  if(!ld||!nl) return;
+  var s=load();
+  ld.checked=!!s.linuxdo; nl.checked=!!s.nodeloc;
+  window.ribaoId=function(){return {linuxdo:ld.checked, nodeloc:nl.checked};};
+  function onChange(){
+    save({linuxdo:ld.checked, nodeloc:nl.checked});
+    if(window.ribaoApplyAll) window.ribaoApplyAll();
+  }
+  ld.addEventListener('change',onChange);
+  nl.addEventListener('change',onChange);
+})();
+</script>
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('button.copybtn'):null;
+    if(!b) return;
+    var v=b.getAttribute('data-copy')||'';
+    function done(){
+      var old=b.textContent; b.textContent='已复制';
+      setTimeout(function(){b.textContent=old;},1500);
+    }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=v; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta); done();
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(v).then(done,function(){fallback();});
+    } else fallback();
+  });
+})();
+</script>
+
+<script>
+(function(){
+  function applyAll(){
+    var id=window.ribaoId?window.ribaoId():{linuxdo:false,nodeloc:false};
+    var hidden=0,total=0;
+    document.querySelectorAll('article.pick').forEach(function(a){
+      var aud=a.dataset.audience||'all';
+      var show=aud==='all'||(aud==='linuxdo'&&id.linuxdo)||(aud==='nodeloc'&&id.nodeloc);
+      a.hidden=!show; total++; if(!show) hidden++;
+    });
+    document.querySelectorAll('section.catgroup').forEach(function(g){
+      var vis=0;
+      g.querySelectorAll('article.pick').forEach(function(a){if(!a.hidden) vis++;});
+      g.hidden=vis===0;
+      var gc=g.querySelector('.gcount'); if(gc) gc.textContent=vis;
+    });
+    var h=document.getElementById('idhidden');
+    if(h){h.hidden=hidden===0; h.textContent=hidden?('已按身份隐藏 '+hidden+' 条（仅 L站 / N站用户可见）'):'';}
+    var meta=document.getElementById('cat-meta');
+    if(meta){
+      var tot=parseInt(meta.dataset.total||'0',10);
+      var vis=tot-hidden;
+      meta.textContent=hidden?('共 '+vis+' 条（已按身份隐藏 '+hidden+' 条），'+meta.dataset.issues+' 期'):meta.dataset.full;
+    }
+  }
+  window.ribaoApplyAll=applyAll;
+  applyAll();
+})();
+</script>
 </body>
 </html>

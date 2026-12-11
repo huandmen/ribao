@@ -98,6 +98,20 @@ footer .catsum{font-size:13px}
 .sidebar .monthdays a{padding:.1rem .2rem}
 .banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
 .banner a{font-weight:700}
+.idrow{font-size:14px;padding:.5rem 0;border-bottom:1px solid #d8d0bf}
+.idrow label{margin-right:1rem;cursor:pointer}
+.idrow input{accent-color:#9e2b25}
+.idrow .idnote{color:#6b655a;font-size:13px}
+.idrow .idhidden{color:#9e2b25;font-size:13px;margin-left:.6rem}
+.apibox{border:1px solid #d8d0bf;background:#efe9db;padding:.5rem .7rem;margin:.5rem 0;font-size:14px}
+.apirow{display:flex;gap:.5rem;align-items:baseline;margin:.15rem 0}
+.apirow .k{color:#6b655a;white-space:nowrap}
+.apirow code{word-break:break-all;font-size:13px}
+.copybtn{border:1px solid #9e2b25;background:transparent;color:#9e2b25;font:inherit;font-size:13px;padding:.05rem .5rem;cursor:pointer;white-space:nowrap}
+.copybtn:hover{background:#9e2b25;color:#f7f3ea}
+.apiinfo{color:#6b655a;font-size:13px;margin:.3rem 0 0;line-height:1.6}
+.files{font-size:14px}
+.files a{margin-right:.8rem}
 </style>
 </head>
 <body>
@@ -110,12 +124,13 @@ footer .catsum{font-size:13px}
 <section class="hero">
 <p class="kicker">最新一期</p>
 <h2><a href="2026-12-11.html">12月11日 · 星期五</a></h2>
-<p class="meta">第 2 期 · 共 117 条（linux.do 94、NodeLoc 23）</p>
-<p class="cats"><a href="2026-12-11.html#cat-free">免费 25</a> · <a href="2026-12-11.html#cat-subs">订阅 46</a> · <a href="2026-12-11.html#cat-models">模型 14</a> · <a href="2026-12-11.html#cat-tools">工具 20</a> · <a href="2026-12-11.html#cat-infra">网络 12</a></p>
+<p class="meta" id="hero-meta" data-total="117" data-issueno="2" data-full="第 2 期 · 共 117 条（linux.do 94、NodeLoc 23）">第 2 期 · 共 117 条（linux.do 94、NodeLoc 23）</p>
+<p class="cats" id="hero-cats" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 10, &quot;nodeloc&quot;: 3}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 3}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 1}}"><a href="2026-12-11.html#cat-free" data-cat="free" data-count="25">免费 25</a> · <a href="2026-12-11.html#cat-subs" data-cat="subs" data-count="46">订阅 46</a> · <a href="2026-12-11.html#cat-models" data-cat="models" data-count="14">模型 14</a> · <a href="2026-12-11.html#cat-tools" data-cat="tools" data-count="20">工具 20</a> · <a href="2026-12-11.html#cat-infra" data-cat="infra" data-count="12">网络 12</a></p>
 <p><a href="2026-12-11.html">阅读本期 →</a></p>
 </section>
 <noscript><style>.filterbar{display:none}</style></noscript>
 <div class="filterbar" id="filterbar">
+<div class="idrow"><span class="flabel">身份</span> <label><input type="checkbox" id="id-ld"> L站用户</label><label><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote">默认游客（不勾选）</span><span class="idhidden" id="idhidden" hidden></span></div>
 <div class="frow"><span class="flabel">日期</span> <a href="#" data-range="7">近 7 天</a>｜<a href="#" data-range="30">近 30 天</a>｜<a href="#" data-range="month">本月</a>｜<a href="#" data-range="all">全部</a> <span>自 <input type="date" id="from" min="2026-12-10" max="2026-12-11"> 至 <input type="date" id="to" min="2026-12-10" max="2026-12-11"></span></div>
 <div class="frow small"><span class="flabel">只看</span> <a href="#" data-cat="">全部</a>｜<a href="cat-free.html" data-cat="free">免费</a>｜<a href="cat-subs.html" data-cat="subs">订阅</a>｜<a href="cat-models.html" data-cat="models">模型</a>｜<a href="cat-tools.html" data-cat="tools">工具</a>｜<a href="cat-infra.html" data-cat="infra">网络</a></div>
 <p class="result" id="result" aria-live="polite">显示 2 期 · 共 228 条</p>
@@ -125,9 +140,9 @@ footer .catsum{font-size:13px}
 <h3>2026 年 <span class="monthidx"><span class="dim">1</span> <span class="dim">2</span> <span class="dim">3</span> <span class="dim">4</span> <span class="dim">5</span> <span class="dim">6</span> <span class="dim">7</span> <span class="dim">8</span> <span class="dim">9</span> <span class="dim">10</span> <span class="dim">11</span> <a href="#m-2026-12" data-month="2026-12">12</a></span></h3>
 <details class="month" id="m-2026-12" open>
 <summary>12月 · 2 期 · 228 条</summary>
-<a class="dayrow" href="2026-12-11.html" data-d="2026-12-11" data-free="25" data-subs="46" data-models="14" data-tools="20" data-infra="12" data-total="117">
+<a class="dayrow" href="2026-12-11.html" data-d="2026-12-11" data-free="25" data-subs="46" data-models="14" data-tools="20" data-infra="12" data-total="117" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 10, &quot;nodeloc&quot;: 3}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 3}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 1}}">
 <span class="dlabel">12月11日 · 星期五</span><span class="dots"></span><span class="dcount">117 条</span></a>
-<a class="dayrow" href="2026-12-10.html" data-d="2026-12-10" data-free="35" data-subs="29" data-models="13" data-tools="22" data-infra="12" data-total="111">
+<a class="dayrow" href="2026-12-10.html" data-d="2026-12-10" data-free="35" data-subs="29" data-models="13" data-tools="22" data-infra="12" data-total="111" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 12, &quot;nodeloc&quot;: 1}, &quot;subs&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}}">
 <span class="dlabel">12月10日 · 星期四</span><span class="dots"></span><span class="dcount">111 条</span></a>
 </details>
 </div>
@@ -138,6 +153,25 @@ footer .catsum{font-size:13px}
 </footer>
 <a class="totop" href="#" title="回到顶部">↑</a>
 <script type="application/json" id="catnames">{"free": "免费", "subs": "订阅", "models": "模型", "tools": "工具", "infra": "网络"}</script>
+
+<script>
+(function(){
+  var KEY='ribao-identity';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
+  var ld=document.getElementById('id-ld'), nl=document.getElementById('id-nl');
+  if(!ld||!nl) return;
+  var s=load();
+  ld.checked=!!s.linuxdo; nl.checked=!!s.nodeloc;
+  window.ribaoId=function(){return {linuxdo:ld.checked, nodeloc:nl.checked};};
+  function onChange(){
+    save({linuxdo:ld.checked, nodeloc:nl.checked});
+    if(window.ribaoApplyAll) window.ribaoApplyAll();
+  }
+  ld.addEventListener('change',onChange);
+  nl.addEventListener('change',onChange);
+})();
+</script>
 
 <script>
 (function(){
@@ -153,6 +187,24 @@ footer .catsum{font-size:13px}
   if(params.get('to')) state.to=params.get('to');
   if(params.get('c') && CATNAMES[params.get('c')]) state.cat=params.get('c');
   function isoDaysAgo(d,n){var t=new Date(d+'T00:00:00Z');t.setUTCDate(t.getUTCDate()-n);return t.toISOString().slice(0,10);}
+  function idState(){return (window.ribaoId?window.ribaoId():{linuxdo:false,nodeloc:false});}
+  function audOf(el){
+    try{return JSON.parse(el.dataset.aud||'{}');}catch(e){return {};}
+  }
+  function visCount(el,cat){
+    var id=idState();
+    var aud=audOf(el);
+    var base, ldA=0, nlA=0;
+    if(cat){
+      base=parseInt(el.dataset[cat]||'0',10);
+      var o=aud[cat]||{}; ldA=o.linuxdo||0; nlA=o.nodeloc||0;
+    } else {
+      base=parseInt(el.dataset.total||'0',10);
+      for(var k in aud){ldA+=(aud[k].linuxdo||0); nlA+=(aud[k].nodeloc||0);}
+    }
+    var v=base-(id.linuxdo?0:ldA)-(id.nodeloc?0:nlA);
+    return v<0?0:v;
+  }
   function setRange(kind){
     if(kind==='7'){state.from=isoDaysAgo(latest,6);state.to=latest;}
     else if(kind==='30'){state.from=isoDaysAgo(latest,29);state.to=latest;}
@@ -168,18 +220,19 @@ footer .catsum{font-size:13px}
     document.querySelectorAll('[data-cat]').forEach(function(a){a.classList.toggle('on',a.dataset.cat===state.cat);});
   }
   function apply(){
-    var shown=0,total=0;
+    var shown=0,total=0,hidden=0;
     rows.forEach(function(r){
       var d=r.dataset.d;
       var inRange=(!state.from||d>=state.from)&&(!state.to||d<=state.to);
-      var catN=state.cat?parseInt(r.dataset[state.cat]||'0',10):0;
-      var ok=inRange&&(!state.cat||catN>0);
+      var vc=visCount(r,state.cat);
+      var base=state.cat?parseInt(r.dataset[state.cat]||'0',10):parseInt(r.dataset.total||'0',10);
+      var ok=inRange&&vc>0;
       r.hidden=!ok;
       if(ok){
         shown++;
-        var c=state.cat?catN:parseInt(r.dataset.total,10);
-        total+=c;
-        r.querySelector('.dcount').textContent=state.cat?(CATNAMES[state.cat]+' '+c+' 条'):(r.dataset.total+' 条');
+        total+=vc;
+        hidden+=base-vc;
+        r.querySelector('.dcount').textContent=state.cat?(CATNAMES[state.cat]+' '+vc+' 条'):(vc+' 条');
         r.href=r.dataset.d+'.html'+(state.cat?('?c='+state.cat+'#cat-'+state.cat):'');
       }
     });
@@ -191,6 +244,34 @@ footer .catsum{font-size:13px}
     document.querySelectorAll('.year').forEach(function(y){
       y.hidden=![].slice.call(y.querySelectorAll('.dayrow')).some(function(r){return !r.hidden;});
     });
+    var h=document.getElementById('idhidden');
+    if(h){h.hidden=hidden===0; h.textContent=hidden?('已按身份隐藏 '+hidden+' 条（仅 L站 / N站用户可见）'):'';}
+    var heroCats=document.getElementById('hero-cats');
+    if(heroCats){
+      heroCats.querySelectorAll('a[data-cat]').forEach(function(a){
+        var c=a.dataset.cat;
+        var base=parseInt(a.dataset.count||'0',10);
+        var o=(audOf(heroCats)[c])||{};
+        var id=idState();
+        var v=base-(id.linuxdo?0:(o.linuxdo||0))-(id.nodeloc?0:(o.nodeloc||0));
+        a.textContent=CATNAMES[c]+' '+(v<0?0:v);
+      });
+    }
+    var heroMeta=document.getElementById('hero-meta');
+    if(heroMeta){
+      var id2=idState();
+      var audH=heroCats?audOf(heroCats):{};
+      var ldH=0,nlH=0;
+      for(var k in audH){ldH+=(audH[k].linuxdo||0); nlH+=(audH[k].nodeloc||0);}
+      var totH=parseInt(heroMeta.dataset.total||'0',10);
+      var hidH=(id2.linuxdo?0:ldH)+(id2.nodeloc?0:nlH);
+      var visH=totH-hidH;
+      if(hidH>0){
+        heroMeta.textContent='第 '+heroMeta.dataset.issueno+' 期 · 共 '+visH+' 条（已按身份隐藏 '+hidH+' 条）';
+      } else {
+        heroMeta.textContent=heroMeta.dataset.full;
+      }
+    }
     if(shown===0){
       result.innerHTML='没有符合条件的日报 <a href="#" id="clear">清除筛选</a>';
     } else if(state.cat){
@@ -210,6 +291,7 @@ footer .catsum{font-size:13px}
     var s=q.toString();
     history.replaceState(null,'',s?('?'+s):location.pathname);
   }
+  window.ribaoApplyAll=apply;
   document.querySelectorAll('[data-range]').forEach(function(a){
     a.addEventListener('click',function(e){e.preventDefault();setRange(a.dataset.range);apply();markUI();});
   });

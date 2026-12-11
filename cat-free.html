@@ -98,6 +98,20 @@ footer .catsum{font-size:13px}
 .sidebar .monthdays a{padding:.1rem .2rem}
 .banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
 .banner a{font-weight:700}
+.idrow{font-size:14px;padding:.5rem 0;border-bottom:1px solid #d8d0bf}
+.idrow label{margin-right:1rem;cursor:pointer}
+.idrow input{accent-color:#9e2b25}
+.idrow .idnote{color:#6b655a;font-size:13px}
+.idrow .idhidden{color:#9e2b25;font-size:13px;margin-left:.6rem}
+.apibox{border:1px solid #d8d0bf;background:#efe9db;padding:.5rem .7rem;margin:.5rem 0;font-size:14px}
+.apirow{display:flex;gap:.5rem;align-items:baseline;margin:.15rem 0}
+.apirow .k{color:#6b655a;white-space:nowrap}
+.apirow code{word-break:break-all;font-size:13px}
+.copybtn{border:1px solid #9e2b25;background:transparent;color:#9e2b25;font:inherit;font-size:13px;padding:.05rem .5rem;cursor:pointer;white-space:nowrap}
+.copybtn:hover{background:#9e2b25;color:#f7f3ea}
+.apiinfo{color:#6b655a;font-size:13px;margin:.3rem 0 0;line-height:1.6}
+.files{font-size:14px}
+.files a{margin-right:.8rem}
 </style>
 </head>
 <body>
@@ -105,290 +119,403 @@ footer .catsum{font-size:13px}
 <header class="masthead">
 <div class="name">日报</div>
 <h1>免费额度 · 公益站</h1>
-<div class="meta">共 60 条，2 期</div>
+<div class="meta" id="cat-meta" data-total="60" data-issues="2" data-full="共 60 条，2 期">共 60 条，2 期</div>
 <p><a class="rssbtn" href="rss.xml">RSS 订阅</a></p>
 </header>
-<h2 id="2026-12-11"><a href="2026-12-11.html">12月11日 · 星期五</a>（25 条）</h2>
-<article class="pick">
+<div class="idrow"><span class="flabel">身份</span> <label><input type="checkbox" id="id-ld"> L站用户</label><label><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote">默认游客（不勾选）</span><span class="idhidden" id="idhidden" hidden></span></div>
+<section class="catgroup">
+<h2 id="2026-12-11"><a href="2026-12-11.html">12月11日 · 星期五</a>（<span class="gcount">25</span> 条）</h2>
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339171">AMD Developer 免费 DeepSeek 4.1 Flash</a></h3>
 <p>AMD Developer 免费提供 DeepSeek 4.1 Flash。</p>
 <p class="caution"><b>注意：</b>需自建密钥。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339198">Gemini Team Standard 官方免费试用一月</a></h3>
 <p>Gemini Team Standard 官方免费试用一个月。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339141">GN 公益站 Claude 分组/订阅最后一天</a></h3>
 <p>GN 公益站 Claude 分组/订阅最后一天。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339524">opsuse.me 直发 key</a></h3>
 <p>$1000 余额、4 个分流节点，模型 gpt-6-luna、kimi-k2.5、claude-opus-4-6 等。</p>
 <p class="caution"><b>注意：</b>原帖 key 有效期约至今晨 05:17，已过期；三次测活均未定论，未入台账。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://opsuse.me/v1</code><button type="button" class="copybtn" data-copy="https://opsuse.me/v1">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>sk-5I8djUsrVpeGaAxYqAYAxEVEIWOmrJwCShP3yS2m5Miizaqd</code><button type="button" class="copybtn" data-copy="sk-5I8djUsrVpeGaAxYqAYAxEVEIWOmrJwCShP3yS2m5Miizaqd">复制</button></div>
+<p class="apiinfo">模型：gpt-6-luna · 备注：linux.do 3339524「1000刀key」直发，帖称 $1000 余额、4 个分流节点、有效期 3 小时；模型 gpt-6-luna、kimi-k2.5、claude-opus-4-6 等。原帖为 base64，已解码。 · 状态：已过期</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339550">AzureKilnAPI 新域名注册邀请码</a></h3>
 <p>AzureKilnAPI 新域名注册邀请码。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339618">鸟人公益站 iOS 漏洞窃取钱包助记词安全提醒</a></h3>
 <p>鸟人公益站 iOS 漏洞可窃取钱包助记词的安全提醒。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337976">SandBase 免费 DeepSeek-v4.1-flash</a></h3>
 <p>SandBase 免费提供 DeepSeek-v4.1-flash。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/105393">避雷 UlziX</a></h3>
 <p>避雷 UlziX：付款算赞助、无售后、频繁迁移删机。</p>
 <p class="caution"><b>注意：</b>付款算赞助、无售后、频繁迁移删机。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339949">免费生图 GPT</a></h3>
 <p>免费生图 GPT，CDK 领 key。</p>
 <p class="caution"><b>注意：</b>旧 key 11 点失效。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="nodeloc">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121027">DeepSeek 50 能量=1 亿 token</a></h3>
 <p>UlziX 活动，优惠到 12 月 12 日，5 算力/M，1 能量=10 算力，优惠期内兑换的 token 之后也能用。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="nodeloc">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121291">免费中转 nun.loc.cc</a></h3>
 <p>免费中转 nun.loc.cc，回帖新增 9 个兑换码。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121667">SandBase 免费 DeepSeek V4.1 Flash</a></h3>
 <p>SandBase 免费 DeepSeek V4.1 Flash，无需绑卡，30 请求/分钟。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121492">Coarena 免费模型缩水</a></h3>
 <p>Coarena 免费模型缩水，仅剩 DeepSeek V4.1 Flash/V3.2/Kimi K2.5。</p>
 <p class="caution"><b>注意：</b>新回复避坑提示：1017 模型掺 Luna、key 非永久。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121636">tokns.in 免费 API</a></h3>
 <p>tokns.in 免费 API。</p>
 <p class="caution"><b>注意：</b>需自建密钥。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/120558">Muse 30 亿 Token TG Bot 复活</a></h3>
 <p>Muse 30 亿 Token TG Bot 复活。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="nodeloc">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/120054">freegg.app 直发 key</a></h3>
 <p>freegg.app 直发 key，模型 gpt-6.1-sol；帖内未写有效期/额度；12 月 10 日有 400 报错反馈，状态不稳定。</p>
 <p class="caution"><b>注意：</b>状态不稳定，两次测活均未定论，未入台账。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://freegg.app/v1/responses</code><button type="button" class="copybtn" data-copy="https://freegg.app/v1/responses">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>sk-KzwyDotgoRJo9FzmlZVXYe1YtQS1znlHRt8khP7BTlZ7sTzm</code><button type="button" class="copybtn" data-copy="sk-KzwyDotgoRJo9FzmlZVXYe1YtQS1znlHRt8khP7BTlZ7sTzm">复制</button></div>
+<p class="apiinfo">模型：gpt-6.1-sol · 备注：NodeLoc 120054「免费试用的 API key GPT-6.1 Sol」直发，模型 gpt-6.1-sol；帖内未写有效期/额度；12 月 10 日有报错反馈（status_code=400），状态不稳定、仅供试用。注意 baseurl 为 OpenAI Respons · 状态：未验证（测活未定论）</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3341415">Asari AI</a></h3>
 <p>Asari AI 注册送 $20，仅 deepseek-v4.1-flash-1017。</p>
 <p class="caution"><b>注意：</b>需自行建密钥。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342112">GLM-5.4/5.3-EV 直发 key</a></h3>
 <p>GLM-5.4/5.3-EV 直发 key，1000 RMB 额度，作者称还有几个、这个刷完再发另一个；模型 GLM-5.4 / GLM-5.3-EV。</p>
 <p class="caution"><b>注意：</b>测活未定论（沙箱内目标站 20 秒超时不可达），未入台账；回复普遍认为很快会被刷完。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://zzglm.serveousercontent.com/v1</code><button type="button" class="copybtn" data-copy="https://zzglm.serveousercontent.com/v1">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>sk-d7cbd8a1775febfbd75ae85b9b0b21b8c5302f13710d8717be7722d2a05c1209</code><button type="button" class="copybtn" data-copy="sk-d7cbd8a1775febfbd75ae85b9b0b21b8c5302f13710d8717be7722d2a05c1209">复制</button></div>
+<p class="apiinfo">模型：GLM-5.4 · 备注：linux.do 3342112「第一次发福利 glm5.4 和 glm5.3ev 1000RMB 额度」直发，模型 GLM-5.4 / GLM-5.3-EV，额度 1000 RMB；作者称还有几个、这个刷完再发另一个加密；回复普遍认为很快会被刷完。 · 状态：未验证（测活未定论）</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342153">Fortytwo Platform 免费 deepseek-v4.1-flash</a></h3>
 <p>Fortytwo Platform 免费 deepseek-v4.1-flash，每日 3M 输入/1M 输出。</p>
 <p class="caution"><b>注意：</b>需自行建密钥；回复质疑公开分享会被刷爆。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342961">崇澈 ChongChe Api 新用户最高领 $10</a></h3>
 <p>崇澈 ChongChe Api 新用户最高领 $10：100+ 模型、倍率 0.1x 起，注册回帖 UID 送 $5、加 QQ 群送 $3、每日签到前 100 名送 $2。</p>
 <p class="caution"><b>注意：</b>12-08、12-10 已有同类推广帖，重复推广，额度未验证。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3344210">位知公益站第五批邀请码发放</a></h3>
 <p>位知公益站第五批邀请码发放：今晚预计发 150 个，cdk.linux.do 领取，需社区分数 30 或 LDC 15，gpt-6.2-astra/sol 等，新账户赠 ¥10。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3344491">10x team 直发 key</a></h3>
 <p>10x team 直发 key：gpt-6.2 Astra 等 5.6/6/6.1/6.2 系列，约 $1000 额度，并发 200。</p>
 <p class="caution"><b>注意：</b>流水线测活结论性不可用（L1/L2 均 401 无效的令牌），已记 rejected、不入账；评论区已经有人在问是不是失效了。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://bitwiseplus.cc/v1</code><button type="button" class="copybtn" data-copy="https://bitwiseplus.cc/v1">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
+<p class="apiinfo">模型：gpt-6.2-astra · 并发：200 · 备注：linux.do 3344491「10x team, gpt key 福利分享, 可用6.2Astra, 1000$左右」直发，原帖 key 为 base64，已解码；模型 gpt-5.6/6/6.1/6.2 系列，额度约 1000$，并发暂定 200，额度将尽时楼主在评论区补新 · 状态：已失效（测活未通过）</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3344485">纪元公益站周末福利</a></h3>
 <p>纪元公益站周末福利：邀请码 10ldc，另有 100 个 25 额度码和 100 个 50 额度码（需 10ldc），cdk.linux.do 领取，兑换及额度有效期到 12-14 09:00。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3340830">66API 老帖新回复</a></h3>
 <p>66API 老帖新回复：邀请码 66API，注册后留言用户编号送 ¥10 测试额度，每人一次，GPT 6.2SOL 倍率 0.22。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3344655">Zcode 每周免费额度改 21:00 发放，今晚 21:00 有 GLM 5.4 体验卡</a></h3>
 <p>Zcode 每周免费额度改 21:00 发放，今晚 21:00 有 GLM 5.4 体验卡。</p>
 </article>
-<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（35 条）</h2>
-<article class="pick">
+</section>
+<section class="catgroup">
+<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（<span class="gcount">35</span> 条）</h2>
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331801">阿里百炼的 TokenPlan</a></h3>
 <p>直发 key（帖内领取），额度总量 45000、已用 7301.36，今日 00:00 已重置，帖内未列可用模型。</p>
 <p class="caution"><b>注意：</b>该 key 当日已被重测确认失效（见状态追踪），不用试了。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1</code><button type="button" class="copybtn" data-copy="https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
+<p class="apiinfo">备注：原帖为 base64，已解码；额度总量 45000、已用 7301.36（16.23%），2026-12-10 00:00 重置；帖内未列可用模型。 · 状态：已失效（测活未通过）</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331706">自建 quick 反代分享，5000 刀 key</a></h3>
 <p>api.681346.xyz，key 经 LINUX DO CDK 领取（非直发 key），无模型/有效期说明。</p>
 <p class="caution"><b>注意：</b>有用户称三级打不开。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3328409">公益推广中转站</a></h3>
 <p>apikey.casa，注册送 20、每日签到 20，CDK 经 cdk.linux.do 领取。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332242">codex dots 反代深夜福利</a></h3>
 <p>直发 key（帖内领取），baseurl 为 6657up.de5.net/v1，帖内未列可用模型；配套教程见 3325889。</p>
 <p class="caution"><b>注意：</b>楼主称随时没、已关闭注册；该 key 测活仍无结论（见状态追踪）。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://6657up.de5.net/v1</code><button type="button" class="copybtn" data-copy="https://6657up.de5.net/v1">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
+<p class="apiinfo">备注：楼主称随时没、已关闭注册，只能直接用此共享 key；教程 https://linux.do/t/topic/3325889（magpie+newapi）；帖内未列可用模型。 · 状态：未验证（测活未定论）</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3330460">aws-quick 反代的 opus5.5 预计可蹬 50 亿</a></h3>
 <p>quick2.aibox.sbs，Linux.do 授权自助领 key，额度先到先得。</p>
 <p class="caution"><b>注意：</b>截止今天 12:00。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332508">公益站再开 30 注册</a></h3>
 <p>7 天耗 50 亿 token，再开 30 个注册，注册码在 LD 士多领取。</p>
 <p class="caution"><b>注意：</b>部分模型可能涨价。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332783">深夜福利，codex dot api 反代</a></h3>
 <p>CDK 形式分享，cdk.linux.do 兑换领取。</p>
 <p class="caution"><b>注意：</b>单台甲骨文小鸡带宽有限。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3317822">MLH 黑客松白嫖 X Premium 一个月</a></h3>
 <p>报名签到免费领一个月，首月 0 美元。</p>
 <p class="caution"><b>注意：</b>之后 30 美元/月，注意续费。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333547">gpt-6.2-astra 无限额度</a></h3>
 <p>把需求发给 dot、让云端起 GPT-6.2-Astra 子代理 Max 思考，据称不消耗额度。</p>
 <p class="caution"><b>注意：</b>未经独立验证。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333332">EMBY 公益站-20 个邀请码</a></h3>
 <p>注册站 rt.ashangg.top。</p>
 <p class="caution"><b>注意：</b>24 小时不用回收重发；需自备 115 会员及 ck。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121488">商汤小浣熊免费 3 亿 MiniMax-M4</a></h3>
 <p>注册+桌面+移动各 3000 积分共 9000，免费版每日 300 积分仅标准模型。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121492">Coarena 免费模型缩水，DeepSeek V4.1 Flash 仍可用</a></h3>
 <p>coarena.ai，仅谷歌邮箱注册自建 API Key；免费模型 ergo-1-0、deepseek-v4-1-flash-1017、gemini-3-8-flash、gpt-6-luna，每分钟 30 次、同时 2 个，每日 0 点重置。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121506">直接去注册 muse 用香港节点</a></h3>
 <p>香港节点直接注册成功；邀请码 F3Q607、FOSANZ、8PS6YA、8WU3BE。</p>
 <p class="caution"><b>注意：</b>刷 token 店铺链接未核实、不推荐。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121209">Umbrella 免费 AI 中转开放注册</a></h3>
 <p>来自团队的一份预览：免费层保留、未来可用能量兑换。</p>
 <p class="caution"><b>注意：</b>数据会匿名化后用于训练，隐私敏感者慎用。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/120755">分享下 opencode 免费额度的刷新方法</a></h3>
 <p>卸载重装+删本地数据+换 IP。</p>
 <p class="caution"><b>注意：</b>最新回复称已失效，存疑。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121531">muse 开放香港地区注册 搞起来</a></h3>
 <p>回帖在问年龄验证怎么过。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121540">CMSPRO 免费 AI 模型服务</a></h3>
 <p>CMSPRO 提供的免费 AI 模型服务。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334519">Zelwyn 公益站生日免费模型</a></h3>
 <p>今日免费：claude-opus-5-5、claude-fable-5-2、Kimi-K3.1-Pro、gpt-6.2-sol、gpt-6.2-astra、FW-GLM-5.3、claude-sonnet-5-5。</p>
 <p class="caution"><b>注意：</b>有回复称登录回调有问题。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121553">HK 注册 muse + 免费 1B token</a></h3>
 <p>兑换码 TRZE60；新注册 48 小时内兑换，不过期。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121327">Particle-1 无限使用</a></h3>
 <p>需 docker 刷广告；仅确认文字聊天可用。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334805">Magpie 反代免费用 Opus 5.5</a></h3>
 <p>Magpie 反代 croli.net 的 Opus 5.5，附截图教程。</p>
 <p class="caution"><b>注意：</b>回复称次日就封号，寿命存疑。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121568">muse 登录香港：邀请码各得 10 亿词元</a></h3>
 <p>muse 已向香港开放，港区 Gmail 可直接登录；邀请码 09EEQZ，双方 48 小时内兑现各得 10 亿词元。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="nodeloc">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121542">GameArtAI 公益 gpt-6.2-astra</a></h3>
 <p>注册送 50、每日签到 +50；仅 /v1/responses 且仅限编程。</p>
 <p class="caution"><b>注意：</b>站方声明请求会被完整记录上传、可能用于训练，别提交隐私和代码。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3335736">新加坡版 WorkBuddy 免费用 Claude</a></h3>
 <p>可用 Claude Opus 5.5 / 6.2 Astra：注册送 4000 积分、每日免费 1000，签到加对话可得 300；100 积分 = 1 美元。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121589">WorkBuddy（croli.net）免费用 Claude Opus 5.5</a></h3>
 <p>注册送 3600 积分、每日签到 + 对话 300；100 积分 = 1 美元，需自己注册领取。</p>
 <p class="caution"><b>注意：</b>已基本失效：新注册已被限制、Google 注册失败，目前只有 350 积分。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336592">Claude 官 key 福利（续帖）</a></h3>
 <p>限制：禁代理 / CDN、禁转卖、禁 AI 编程工具、禁共享、每人限领 2 个、禁滥用。</p>
 <p class="caution"><b>注意：</b>正文只写「hub 站搜新一」，没给站点地址和 key，领取方式不明；不入台账。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121598">muse 注册秘诀：RedBull au eSIM</a></h3>
 <p>用 RedBull au eSIM 流量注册 muse ai 成功；邀请码 1157XE，注册后在设置 → 通用 → 兑换码处兑换可得 10B token。</p>
 <p class="caution"><b>注意：</b>正文很短、无详细步骤，有回复称会卡住。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337331">Gemini 出 Team 了</a></h3>
 <p>Gemini Team Standard 新用户 0 元试用 30 天、5 个席位，入口 enterprise.gemini.google.com。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336927">豆包免费六个月会员已到账</a></h3>
 <p>豆包教师专属会员 6 个月已到账，含 Seedance 视频生成 1 万额度。</p>
 <p class="caution"><b>注意：</b>限教师：入口为豆包教师工作台·教师专属会员。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121391">有什么方法能获取免费的eSIM吗？</a></h3>
 <p>免费 eSIM 获取方法：jetpac eterna 每年可领 4 次、每次 100M；travelgoogoo 绑 Visa 卡验证 $1。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337414">Google gemini 出team business了，免费30天5席位</a></h3>
 <p>Gemini Team Standard 新用户 0 元试用 30 天、5 个席位。</p>
 <p class="caution"><b>注意：</b>回复称不能用反重力；部分账号在等待列表；试用结束记得取消。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336014">电信用户可以在星辰超级智能体官方平台免费领4 核 8G Windows 云电脑</a></h3>
 <p>星辰超级智能体官方平台免费领 4 核 8G Windows 云电脑，140G 硬盘，点页面右上角即可开通。</p>
 <p class="caution"><b>注意：</b>回复称约 1 小时自动关机，需保活；非电信用户据称也可注册。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337191">实测：Muse 现在很好注册了，无需任何认证，香港节点 1 分钟成功</a></h3>
 <p>Muse 香港节点 1 分钟注册成功，无需任何认证；帖内附 NodeLoc 121603 提示：遇等待切 JP 节点，兑换码 GCFWS7 领 10 亿词元。</p>
 <p class="caution"><b>注意：</b>回复称部分邮箱与节点注册失败，宽松状态不知能持续多久。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333689"> Colab G4 自部署 serve Qwen4-35B FP8 版本</a></h3>
 <p>Colab G4 自部署 serve Qwen4-35B FP8，帖内直发 API key，baseurl 为 llm.flashspec.de/v1，key 明文见原帖。</p>
 <p class="caution"><b>注意：</b>测活未定论：L1 /models 与 L2 流式均超时，下轮重测；未入账、未记 rejected。</p>
+<div class="apibox">
+<div class="apirow"><span class="k">baseurl</span><code>https://llm.flashspec.de/v1</code><button type="button" class="copybtn" data-copy="https://llm.flashspec.de/v1">复制</button></div>
+<div class="apirow"><span class="k">apikey</span><code>sk-flashspec-ld24h-b8a58814bf4d5f43</code><button type="button" class="copybtn" data-copy="sk-flashspec-ld24h-b8a58814bf4d5f43">复制</button></div>
+<p class="apiinfo">模型：qwen4-35b-a3b-fp8 · 备注：linux.do 3333689，2026-12-10 10:10 发帖；原帖 key 为 base64，已解码。作者称 Google Ultra 赠送 G4 自部署，速度 200-300 tok/s；有效期/额度帖内未说明。 · 状态：未验证（测活未定论）</p>
+</div>
 </article>
-<article class="pick">
+<article class="pick" data-audience="linuxdo">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336791">5ldc 的大肥鱼口粮</a></h3>
 <p>5ldc 的大肥鱼口粮补货：百度逆向 DeepSeek 口粮，几亿额度，5 LDC 在 cdk.linux.do 兑换。</p>
 <p class="caution"><b>注意：</b>14 号过期。</p>
 </article>
+</section>
 <footer>
 <p><a href="index.html">回到目录</a> · <a href="rss.xml">RSS 订阅</a></p>
 </footer>
 <a class="totop" href="#" title="回到顶部">↑</a>
+
+<script>
+(function(){
+  var KEY='ribao-identity';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
+  var ld=document.getElementById('id-ld'), nl=document.getElementById('id-nl');
+  if(!ld||!nl) return;
+  var s=load();
+  ld.checked=!!s.linuxdo; nl.checked=!!s.nodeloc;
+  window.ribaoId=function(){return {linuxdo:ld.checked, nodeloc:nl.checked};};
+  function onChange(){
+    save({linuxdo:ld.checked, nodeloc:nl.checked});
+    if(window.ribaoApplyAll) window.ribaoApplyAll();
+  }
+  ld.addEventListener('change',onChange);
+  nl.addEventListener('change',onChange);
+})();
+</script>
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('button.copybtn'):null;
+    if(!b) return;
+    var v=b.getAttribute('data-copy')||'';
+    function done(){
+      var old=b.textContent; b.textContent='已复制';
+      setTimeout(function(){b.textContent=old;},1500);
+    }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=v; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta); done();
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(v).then(done,function(){fallback();});
+    } else fallback();
+  });
+})();
+</script>
+
+<script>
+(function(){
+  function applyAll(){
+    var id=window.ribaoId?window.ribaoId():{linuxdo:false,nodeloc:false};
+    var hidden=0,total=0;
+    document.querySelectorAll('article.pick').forEach(function(a){
+      var aud=a.dataset.audience||'all';
+      var show=aud==='all'||(aud==='linuxdo'&&id.linuxdo)||(aud==='nodeloc'&&id.nodeloc);
+      a.hidden=!show; total++; if(!show) hidden++;
+    });
+    document.querySelectorAll('section.catgroup').forEach(function(g){
+      var vis=0;
+      g.querySelectorAll('article.pick').forEach(function(a){if(!a.hidden) vis++;});
+      g.hidden=vis===0;
+      var gc=g.querySelector('.gcount'); if(gc) gc.textContent=vis;
+    });
+    var h=document.getElementById('idhidden');
+    if(h){h.hidden=hidden===0; h.textContent=hidden?('已按身份隐藏 '+hidden+' 条（仅 L站 / N站用户可见）'):'';}
+    var meta=document.getElementById('cat-meta');
+    if(meta){
+      var tot=parseInt(meta.dataset.total||'0',10);
+      var vis=tot-hidden;
+      meta.textContent=hidden?('共 '+vis+' 条（已按身份隐藏 '+hidden+' 条），'+meta.dataset.issues+' 期'):meta.dataset.full;
+    }
+  }
+  window.ribaoApplyAll=applyAll;
+  applyAll();
+})();
+</script>
 </body>
 </html>

@@ -98,6 +98,20 @@ footer .catsum{font-size:13px}
 .sidebar .monthdays a{padding:.1rem .2rem}
 .banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
 .banner a{font-weight:700}
+.idrow{font-size:14px;padding:.5rem 0;border-bottom:1px solid #d8d0bf}
+.idrow label{margin-right:1rem;cursor:pointer}
+.idrow input{accent-color:#9e2b25}
+.idrow .idnote{color:#6b655a;font-size:13px}
+.idrow .idhidden{color:#9e2b25;font-size:13px;margin-left:.6rem}
+.apibox{border:1px solid #d8d0bf;background:#efe9db;padding:.5rem .7rem;margin:.5rem 0;font-size:14px}
+.apirow{display:flex;gap:.5rem;align-items:baseline;margin:.15rem 0}
+.apirow .k{color:#6b655a;white-space:nowrap}
+.apirow code{word-break:break-all;font-size:13px}
+.copybtn{border:1px solid #9e2b25;background:transparent;color:#9e2b25;font:inherit;font-size:13px;padding:.05rem .5rem;cursor:pointer;white-space:nowrap}
+.copybtn:hover{background:#9e2b25;color:#f7f3ea}
+.apiinfo{color:#6b655a;font-size:13px;margin:.3rem 0 0;line-height:1.6}
+.files{font-size:14px}
+.files a{margin-right:.8rem}
 </style>
 </head>
 <body>
@@ -105,188 +119,266 @@ footer .catsum{font-size:13px}
 <header class="masthead">
 <div class="name">日报</div>
 <h1>开源项目 · 工具</h1>
-<div class="meta">共 42 条，2 期</div>
+<div class="meta" id="cat-meta" data-total="42" data-issues="2" data-full="共 42 条，2 期">共 42 条，2 期</div>
 <p><a class="rssbtn" href="rss.xml">RSS 订阅</a></p>
 </header>
-<h2 id="2026-12-11"><a href="2026-12-11.html">12月11日 · 星期五</a>（20 条）</h2>
-<article class="pick">
+<div class="idrow"><span class="flabel">身份</span> <label><input type="checkbox" id="id-ld"> L站用户</label><label><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote">默认游客（不勾选）</span><span class="idhidden" id="idhidden" hidden></span></div>
+<section class="catgroup">
+<h2 id="2026-12-11"><a href="2026-12-11.html">12月11日 · 星期五</a>（<span class="gcount">20</span> 条）</h2>
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3338481">Reloc iOS 虚拟定位保姆级教程</a></h3>
 <p>Reloc iOS 虚拟定位保姆级教程。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3335448">Antigravity 破解实战教程</a></h3>
 <p>Antigravity 破解实战教程。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339348">Agent Coding 验收讨论</a></h3>
 <p>高强度用 Agent Coding 后 AI 越来越“油滑”，讨论如何验收与沉淀；已有 OpenSpec“审文档/步骤前置”建议。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339239">远程控制反重力 Codex AGP 协议轮子</a></h3>
 <p>手机远程控制 Codex/反重力智能体，已支持 AGP 协议，1 小时内 11 回复。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3338735">AI Coding 效率提升</a></h3>
 <p>企业级 Cursor 编码快但 Gemini Neon Code Review 常发现问题，验证需 1–2 小时；提到阿里开源 open-code-review。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339573">MUSE 自动化注册思路</a></h3>
 <p>MUSE 自动化注册思路。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336663">KuKu 开源远程控制</a></h3>
 <p>KuKu 开源远程控制。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3339084">GitHub Sponsors 金额手续费写反</a></h3>
 <p>OpenFreeMap 获 $1000 仅到账约 $60，GitHub Sponsors 金额手续费写反。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334904">CPA SIWG 配置教程</a></h3>
 <p>CPA SIWG 配置教程，四工具公共 OAuth 客户端凭据，非个人 key。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3306296">Trizano 开源多节点多 Agent 协作平台</a></h3>
 <p>Trizano 开源多节点多 Agent 协作平台。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3338770">开源 Linux Do 客户端 Lindo 更新</a></h3>
 <p>开源 Linux Do 客户端 Lindo 更新。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121671">开源 AI 红队工具 ARTEX-HARNESS 0.3.0</a></h3>
 <p>开源 AI 红队工具 ARTEX-HARNESS 0.3.0。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121663">API 偷换模型检测汇总</a></h3>
 <p>API 偷换模型检测方法汇总：LM Ikale、BuseyBench、VeriDrop 等。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121684">ipatool</a></h3>
 <p>ipatool。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121685">LiveContainer 一键续签 SideStore 证书</a></h3>
 <p>LiveContainer 一键续签 SideStore 证书。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/116015">开源临时邮箱 1m Mail</a></h3>
 <p>开源临时邮箱 1m Mail。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/120843">duck.ai 逆向自部署</a></h3>
 <p>duck.ai 逆向自部署：gpt-6-luna 聊天加 gpt-img-2.5 生图。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3261254">开源 Nexus Memory MCP + WebAgent v2.0</a></h3>
 <p>开源 Nexus Memory MCP + WebAgent v2.0。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3341869">AntiGravity-Unlocked</a></h3>
 <p>一键解锁 Antigravity 地区限制的开源工具。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3342032">Clash Verge MCP 服务</a></h3>
 <p>Clash Verge MCP 服务：50 个工具、AI 改规则。</p>
 <p class="caution"><b>注意：</b>仓库需私信索取、尚在测试。</p>
 </article>
-<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（22 条）</h2>
-<article class="pick">
+</section>
+<section class="catgroup">
+<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（<span class="gcount">22</span> 条）</h2>
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331897">TransIME — Windows 中文整句英语输入法</a></h3>
 <p>[开源推广] Windows 中文整句英语输入法与英汉划词工具，MIT 开源 v0.1.0，全部由 Gemini 完成。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332678">opencode-codex-aeon-auth 二开增强版</a></h3>
 <p>独立网关、Web 后台、多号管理，修读文件报错。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332672">轻·生日提醒工具「惦记」</a></h3>
 <p>自制网页工具，Server 酱微信通知。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332842">live2d task 终于有了 Sota | Nanobanana3</a></h3>
 <p>一张立绘直出实时 Live2D，开源赛博桌面宠物更新，小众。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3325889">codex dots 无限反代 gpt-6.2-astra 教程</a></h3>
 <p>基于 magpie 插件实现，无直发 key；277 回复、8.2k 浏览，本轮最热教程。</p>
 <p class="caution"><b>注意：</b>当日 14:10 轮已确认拉闸，教程已失效（见本期 3335018）。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332027">拾贝记账</a></h3>
 <p>Vercel + Neon 零成本自部署记账 PWA，iOS 快捷指令自动记账。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3253919">Kettu：上线自建远程中继</a></h3>
 <p>Go 单文件 3MB、一条命令部署，端到端加密只转发密文。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332953">OmniRoute 或 magpie 怎么选</a></h3>
 <p>2 条新回复均倾向 magpie（界面更好、支持插件）。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333370">hanness 嘎嘎好用，t3code，标星 93k+</a></h3>
 <p>号称 93k 星的开源多 CLI 集成工具，无广。</p>
 <p class="caution"><b>注意：</b>正文以截图为主，仓库链接未在正文提取出。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121495">你的专属多出口工具：泊口 BerthPort</a></h3>
 <p>开源 v0.1.0，把代理节点停泊到本地端口、多端口分流。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121513">新手 shell</a></h3>
 <p>开源教学工具 newbie-shell，终端光标上方留操作说明，第一次用 Linux/macOS 不再手足无措。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121523">开源项目分享：OpenGames</a></h3>
 <p>MIT 开源 TypeScript/WebGL2/Three.js 游戏引擎 + AI 编程 20 阶段验收工具链。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3307922">Antlane 开源</a></h3>
 <p>Windows AI Agent 透明代理，防直连。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3308185">照片视觉身份证 + 风格蒸馏开源</a></h3>
 <p>照片视觉身份证与风格蒸馏开源项目。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334728">LocalMCP：网页版 AI 直连本地电脑</a></h3>
 <p>开源项目：网页版 ChatGPT / Gemini 直连本地 MCP，控制文件、终端、浏览器。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333700">开源 dsh 工作台</a></h3>
 <p>打磨近一个月的本地优先 AI 内容创作工作台开源，可接第三方 key / base_url。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334508">Pi 1.9.0 支持 Google Ultra 登录</a></h3>
 <p>Pi 1.9.0 正式支持 Google Ultra 登录，疑似支持 1M 上下文。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336539">AI 读取大量文件：Documa</a></h3>
 <p>提问帖；回复推荐开源工具 Documa（AllanYiin/Documa）：本地建文档知识地图、按需读取，无需 RAG / 向量库，300 多页 PDF 实测可用。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://nodeloc.com/t/topic/121609">Caddy 反向代理 + 自动 HTTPS</a></h3>
 <p>Debian/Ubuntu 下用 Caddy 给 VPS 上 Docker 应用绑域名、自动 HTTPS 的完整教程，含 127.0.0.1:端口 的坑、basic_auth 与排错；文末 TotHost 优惠码 Hi5TOT（25% off）、Hi10TOT（10% off）。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121625">搭了个临时邮箱 tmail.pp.ua，打开即用，不用注册，没有人机验证可以让ai来用</a></h3>
 <p>临时邮箱 tmail.pp.ua，打开即用、免注册、无人机验证，可自定义前缀；只收不发，邮件 24 小时自动删。</p>
 <p class="caution"><b>注意：</b>只收不发；知道地址的人都能看到邮件，别拿它收重要邮件。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121639">64M 小鸡一键装 sing-box VLESS + Reality，附一键脚本</a></h3>
 <p>64M 小鸡（德国 OVH，Alpine + Podman）一键装 sing-box VLESS + Reality，附踩坑复盘与一键脚本；HY2 因母鸡不支持 UDP 转发跑不起来。</p>
 <p class="caution"><b>注意：</b>11 月 12 日旧帖，今日因新回复被推；免费接码站短信公开可见，勿用于重要验证。</p>
 </article>
-<article class="pick">
+<article class="pick" data-audience="all">
 <h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/117569">免费接码网站（持续更新...）</a></h3>
 <p>免费接码网站合集，共 16 个站；11 月 12 日旧帖，今日因新回复被推。</p>
 <p class="caution"><b>注意：</b>11 月 12 日旧帖，今日因新回复被推；免费接码站短信公开可见，勿用于重要验证。</p>
 </article>
+</section>
 <footer>
 <p><a href="index.html">回到目录</a> · <a href="rss.xml">RSS 订阅</a></p>
 </footer>
 <a class="totop" href="#" title="回到顶部">↑</a>
+
+<script>
+(function(){
+  var KEY='ribao-identity';
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}}
+  var ld=document.getElementById('id-ld'), nl=document.getElementById('id-nl');
+  if(!ld||!nl) return;
+  var s=load();
+  ld.checked=!!s.linuxdo; nl.checked=!!s.nodeloc;
+  window.ribaoId=function(){return {linuxdo:ld.checked, nodeloc:nl.checked};};
+  function onChange(){
+    save({linuxdo:ld.checked, nodeloc:nl.checked});
+    if(window.ribaoApplyAll) window.ribaoApplyAll();
+  }
+  ld.addEventListener('change',onChange);
+  nl.addEventListener('change',onChange);
+})();
+</script>
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('button.copybtn'):null;
+    if(!b) return;
+    var v=b.getAttribute('data-copy')||'';
+    function done(){
+      var old=b.textContent; b.textContent='已复制';
+      setTimeout(function(){b.textContent=old;},1500);
+    }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=v; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta); done();
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(v).then(done,function(){fallback();});
+    } else fallback();
+  });
+})();
+</script>
+
+<script>
+(function(){
+  function applyAll(){
+    var id=window.ribaoId?window.ribaoId():{linuxdo:false,nodeloc:false};
+    var hidden=0,total=0;
+    document.querySelectorAll('article.pick').forEach(function(a){
+      var aud=a.dataset.audience||'all';
+      var show=aud==='all'||(aud==='linuxdo'&&id.linuxdo)||(aud==='nodeloc'&&id.nodeloc);
+      a.hidden=!show; total++; if(!show) hidden++;
+    });
+    document.querySelectorAll('section.catgroup').forEach(function(g){
+      var vis=0;
+      g.querySelectorAll('article.pick').forEach(function(a){if(!a.hidden) vis++;});
+      g.hidden=vis===0;
+      var gc=g.querySelector('.gcount'); if(gc) gc.textContent=vis;
+    });
+    var h=document.getElementById('idhidden');
+    if(h){h.hidden=hidden===0; h.textContent=hidden?('已按身份隐藏 '+hidden+' 条（仅 L站 / N站用户可见）'):'';}
+    var meta=document.getElementById('cat-meta');
+    if(meta){
+      var tot=parseInt(meta.dataset.total||'0',10);
+      var vis=tot-hidden;
+      meta.textContent=hidden?('共 '+vis+' 条（已按身份隐藏 '+hidden+' 条），'+meta.dataset.issues+' 期'):meta.dataset.full;
+    }
+  }
+  window.ribaoApplyAll=applyAll;
+  applyAll();
+})();
+</script>
 </body>
 </html>
