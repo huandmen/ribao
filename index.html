@@ -16,7 +16,6 @@ a:hover{text-decoration:underline}
 .catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px}
 .catnav a{margin-right:1rem;color:#221f1a}
 .catnav a:hover{color:#9e2b25}
-.catnav .top{float:right;color:#9e2b25}
 h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:20px;margin:2.2rem 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid #d8d0bf}
 h2 .no{color:#9e2b25;margin-right:.4rem}
 .pick{padding:.8rem 0;border-bottom:1px solid #e8e1d2}
@@ -36,6 +35,14 @@ h2 .no{color:#9e2b25;margin-right:.4rem}
 footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size:14px;color:#6b655a;text-align:center}
 .archivelist li{margin:.6rem 0}
 .archivelist a{font-size:17px}
+.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
+.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
+.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.archive h3{font-size:18px;margin:1.6rem 0 .2rem}
+.archive h4{font-size:15px;margin:.8rem 0 .2rem;color:#6b655a}
 </style>
 </head>
 <body>
@@ -43,15 +50,27 @@ footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size
 <div class="name">日报</div>
 <h1>日报</h1>
 <div class="meta">每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</div>
+<p><a class="rssbtn" href="rss.xml">RSS 订阅</a></p>
 </header>
-<p>最新一期：<a href="2026-12-10.html">12月10日 · 星期四</a>。订阅地址：<code>https://huandmen.github.io/ribao/rss.xml</code></p>
-<p>把订阅地址粘贴到任意 RSS 阅读器即可订阅，每天更新一期。</p>
-<h2>往期</h2>
-<ul class="archivelist">
+<h2>按分类浏览</h2>
+<ul>
+<li><a href="cat-free.html">免费额度 · 公益站</a> — 共 35 条，1 期</li>
+<li><a href="cat-subs.html">订阅 · 账号 · 额度</a> — 共 29 条，1 期</li>
+<li><a href="cat-models.html">模型动态</a> — 共 13 条，1 期</li>
+<li><a href="cat-tools.html">开源项目 · 工具</a> — 共 22 条，1 期</li>
+<li><a href="cat-infra.html">网络 · VPS · 域名</a> — 共 12 条，1 期</li>
+</ul>
+<h2>按日期归档</h2>
+<div class="archive">
+<h3>2026 年</h3>
+<h4>12 月</h4>
+<ul>
 <li><a href="2026-12-10.html">12月10日 · 星期四</a> — 111 条（linux.do 80、NodeLoc 31）</li>
 </ul>
+</div>
 <footer>
 <p><a href="rss.xml">RSS 订阅</a></p>
 </footer>
+<a class="totop" href="" title="回到顶部">↑</a>
 </body>
 </html>

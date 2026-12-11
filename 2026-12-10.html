@@ -16,7 +16,6 @@ a:hover{text-decoration:underline}
 .catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px}
 .catnav a{margin-right:1rem;color:#221f1a}
 .catnav a:hover{color:#9e2b25}
-.catnav .top{float:right;color:#9e2b25}
 h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:20px;margin:2.2rem 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid #d8d0bf}
 h2 .no{color:#9e2b25;margin-right:.4rem}
 .pick{padding:.8rem 0;border-bottom:1px solid #e8e1d2}
@@ -36,6 +35,14 @@ h2 .no{color:#9e2b25;margin-right:.4rem}
 footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size:14px;color:#6b655a;text-align:center}
 .archivelist li{margin:.6rem 0}
 .archivelist a{font-size:17px}
+.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
+.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
+.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.archive h3{font-size:18px;margin:1.6rem 0 .2rem}
+.archive h4{font-size:15px;margin:.8rem 0 .2rem;color:#6b655a}
 </style>
 </head>
 <body>
@@ -44,7 +51,7 @@ footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size
 <h1>12月10日 · 星期四</h1>
 <div class="meta">第 1 期 · 2026 · 共 111 条（linux.do 80、NodeLoc 31）</div>
 </header>
-<nav class="catnav"><a href="#free">免费 35</a><a href="#subs">订阅 29</a><a href="#models">模型 13</a><a href="#tools">工具 22</a><a href="#infra">网络 12</a><a class="top" href="#">↑ 顶部</a></nav>
+<nav class="catnav"><a href="#free">免费 35</a><a href="#subs">订阅 29</a><a href="#models">模型 13</a><a href="#tools">工具 22</a><a href="#infra">网络 12</a></nav>
 <h2 id="free"><span class="no">1</span>免费额度 · 公益站（35 条）</h2>
 <article class="pick">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331801">阿里百炼的 TokenPlan</a></h3>
@@ -554,5 +561,6 @@ footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size
 <p><a href="index.html">往期列表</a> · <a href="rss.xml">RSS 订阅</a></p>
 <p>每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</p>
 </footer>
+<a class="totop" href="" title="回到顶部">↑</a>
 </body>
 </html>
