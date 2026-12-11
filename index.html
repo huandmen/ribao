@@ -3,17 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>日报 RSS</title>
-<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;line-height:1.7}code{background:#f0ede8;padding:.1em .4em}</style>
+<title>日报</title>
+<style>
+body{background:#f7f3ea;color:#221f1a;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem;line-height:1.7}
+a{color:#9e2b25;text-decoration:none}
+a:visited{color:#6b6f66}
+a:hover{text-decoration:underline}
+.masthead{text-align:center;border-bottom:3px double #221f1a;padding-bottom:.6rem;margin-bottom:1.2rem}
+.masthead .name{font-family:Georgia,"Songti SC","SimSun",serif;font-size:15px;font-weight:700;letter-spacing:.5em}
+.masthead h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.4rem 0 .2rem}
+.masthead .meta{color:#6b655a;font-size:14px}
+.catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px}
+.catnav a{margin-right:1rem;color:#221f1a}
+.catnav a:hover{color:#9e2b25}
+.catnav .top{float:right;color:#9e2b25}
+h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:20px;margin:2.2rem 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid #d8d0bf}
+h2 .no{color:#9e2b25;margin-right:.4rem}
+.pick{padding:.8rem 0;border-bottom:1px solid #e8e1d2}
+.pick h3{font-size:17px;line-height:1.5;margin:0 0 .2rem;font-weight:700}
+.pick h3 a{color:#221f1a}
+.pick h3 a:visited{color:#6b6f66}
+.pick .stamp{display:inline-block;min-width:3.75rem;text-align:center;font-size:12px;border:1px solid #b9b2a2;padding:0 .3rem;margin-right:.4rem;vertical-align:middle;color:#6b655a}
+.pick p{margin:.15rem 0;font-size:15px;line-height:1.7}
+.pick .caution{border-left:2px solid #b3541e;padding-left:.6rem;color:#6b655a;font-size:14px}
+.pick .caution b{color:#b3541e}
+.notes{font-size:14px;color:#4a463d}
+.notes li{margin:.3rem 0}
+.comments{font-size:14px;border-top:1px solid #e8e1d2;margin-top:.6rem;padding-top:.4rem}
+.comments .c{margin:.5rem 0}
+.comments .reply{margin-left:1.2rem;padding-left:.6rem;border-left:2px solid #d8d0bf}
+.pagenav{display:flex;justify-content:space-between;margin:2.5rem 0 1rem;font-size:14px}
+footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size:14px;color:#6b655a;text-align:center}
+.archivelist li{margin:.6rem 0}
+.archivelist a{font-size:17px}
+</style>
 </head>
 <body>
-<h1>日报 RSS</h1>
-<p>每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</p>
-<p>订阅地址：<code>https://huandmen.github.io/ribao/rss.xml</code></p>
-<p>把上面的地址粘贴到任意 RSS 阅读器即可订阅，每天更新一期。</p>
+<header class="masthead">
+<div class="name">日报</div>
+<h1>日报</h1>
+<div class="meta">每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</div>
+</header>
+<p>最新一期：<a href="2026-12-10.html">12月10日 · 星期四</a>。订阅地址：<code>https://huandmen.github.io/ribao/rss.xml</code></p>
+<p>把订阅地址粘贴到任意 RSS 阅读器即可订阅，每天更新一期。</p>
 <h2>往期</h2>
-<ul>
-<li>12月10日 · 星期四 — 111 条（linux.do 80、NodeLoc 31）</li>
+<ul class="archivelist">
+<li><a href="2026-12-10.html">12月10日 · 星期四</a> — 111 条（linux.do 80、NodeLoc 31）</li>
 </ul>
+<footer>
+<p><a href="rss.xml">RSS 订阅</a></p>
+</footer>
 </body>
 </html>
