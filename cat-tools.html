@@ -6,6 +6,7 @@
 <title>日报 · 开源项目 · 工具</title>
 <style>
 body{background:#f7f3ea;color:#221f1a;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem;line-height:1.7}
+body.wide{max-width:57rem}
 a{color:#9e2b25;text-decoration:none}
 a:visited{color:#6b6f66}
 a:hover{text-decoration:underline}
@@ -13,11 +14,17 @@ a:hover{text-decoration:underline}
 .masthead .name{font-family:Georgia,"Songti SC","SimSun",serif;font-size:15px;font-weight:700;letter-spacing:.5em}
 .masthead h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.4rem 0 .2rem}
 .masthead .meta{color:#6b655a;font-size:14px}
-.catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px}
-.catnav a{margin-right:1rem;color:#221f1a}
-.catnav a:hover{color:#9e2b25}
+.crumb{font-size:14px;margin:0 0 .6rem}
+.crumb a{color:#6b655a}
+.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
+.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
+.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:20px;margin:2.2rem 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid #d8d0bf}
 h2 .no{color:#9e2b25;margin-right:.4rem}
+h2 .onlycat{font-family:system-ui,sans-serif;font-size:13px;font-weight:400;float:right;color:#6b655a}
 .pick{padding:.8rem 0;border-bottom:1px solid #e8e1d2}
 .pick h3{font-size:17px;line-height:1.5;margin:0 0 .2rem;font-weight:700}
 .pick h3 a{color:#221f1a}
@@ -33,27 +40,74 @@ h2 .no{color:#9e2b25;margin-right:.4rem}
 .comments .reply{margin-left:1.2rem;padding-left:.6rem;border-left:2px solid #d8d0bf}
 .pagenav{display:flex;justify-content:space-between;margin:2.5rem 0 1rem;font-size:14px}
 footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size:14px;color:#6b655a;text-align:center}
-.archivelist li{margin:.6rem 0}
-.archivelist a{font-size:17px}
-.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
-.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
-.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
-.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.archive h3{font-size:18px;margin:1.6rem 0 .2rem}
-.archive h4{font-size:15px;margin:.8rem 0 .2rem;color:#6b655a}
+footer .catsum{font-size:13px}
+.hero{text-align:center;border-bottom:1px solid #d8d0bf;padding:.4rem 0 1.2rem;margin-bottom:1rem}
+.hero .kicker{color:#6b655a;font-size:14px;letter-spacing:.3em;margin:.2rem 0}
+.hero h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.2rem 0;border-bottom:none}
+.hero h2 a{color:#221f1a}
+.hero .meta{color:#6b655a;font-size:14px}
+.hero .cats{font-size:14px}
+.hero .cats a{color:#221f1a}
+.filterbar{border-bottom:1px solid #d8d0bf;padding:.6rem 0;margin-bottom:.5rem;font-size:14px}
+.frow{margin:.3rem 0}
+.frow.small{font-size:13px;color:#6b655a}
+.flabel{display:inline-block;min-width:2.5rem;color:#6b655a;letter-spacing:.2em}
+.filterbar a.on{font-weight:700;color:#221f1a;border-bottom:2px solid #9e2b25}
+.filterbar input[type=date]{border:none;border-bottom:1px solid #b9b2a2;background:transparent;font:inherit;color:inherit;padding:.1rem .2rem}
+.result{font-size:13px;color:#6b655a}
+.archive h3{font-size:22px;margin:1.6rem 0 .2rem}
+.archive h3 .monthidx{font-size:13px;font-family:system-ui,sans-serif;font-weight:400;float:right}
+.archive h3 .monthidx a{padding:.1rem .35rem}
+.archive h3 .monthidx .dim{color:#b9b2a2;padding:.1rem .35rem}
+.archive details{margin:.4rem 0}
+.archive summary{cursor:pointer;font-size:16px;font-weight:700;padding:.4rem 0}
+.archive summary::-webkit-details-marker{display:none}
+.archive summary{list-style:none}
+.dayrow{display:flex;align-items:baseline;min-height:44px;padding:.55rem 0;color:#221f1a}
+.dayrow:hover{text-decoration:none}
+.dayrow:hover .dlabel{text-decoration:underline}
+.dayrow .dlabel{white-space:nowrap}
+.dayrow .dots{flex:1;border-bottom:1px dotted #b9b2a2;margin:0 .6rem}
+.dayrow .dcount{white-space:nowrap;color:#6b655a;font-size:14px}
+.catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px;z-index:5}
+.catnav a{margin-right:1rem;color:#221f1a}
+.catnav a:hover{color:#9e2b25}
+.catnav a.on{font-weight:700;color:#9e2b25}
+.catnav details{display:inline}
+.catnav summary{display:inline;cursor:pointer;color:#221f1a;list-style:none}
+.catnav summary::-webkit-details-marker{display:none}
+.catnav .morepanel{background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.6rem 0;font-size:14px}
+.catnav .morepanel a{display:block;padding:.3rem 0}
+.sidebar{display:none}
+@media (min-width:1024px){
+  .catnav{display:none}
+  .layout{display:flex;max-width:57rem;margin:0 auto}
+  .sidebar{display:block;width:10.5rem;flex:none;position:sticky;top:1rem;align-self:flex-start;border-right:1px solid #d8d0bf;padding-right:1rem;margin-right:1.5rem;font-size:14px}
+  .content{flex:1;min-width:0}
+}
+.sidebar .side-issue{font-weight:700;margin:.4rem 0}
+.sidebar ul{list-style:none;padding:0;margin:.4rem 0}
+.sidebar li{margin:.35rem 0}
+.sidebar li a{display:flex;justify-content:space-between;color:#221f1a}
+.sidebar li a.on{font-weight:700;border-left:2px solid #9e2b25;padding-left:.3rem}
+.sidebar li a span{color:#6b655a}
+.sidebar hr{border:none;border-top:1px solid #d8d0bf;margin:.8rem 0}
+.sidebar .dim{color:#b9b2a2}
+.sidebar .cur{font-weight:700;text-decoration:underline}
+.sidebar .monthdays a{padding:.1rem .2rem}
+.banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
+.banner a{font-weight:700}
 </style>
 </head>
 <body>
+<p class="crumb"><a href="index.html">‹ 日报目录</a></p>
 <header class="masthead">
 <div class="name">日报</div>
 <h1>开源项目 · 工具</h1>
 <div class="meta">共 22 条，1 期</div>
 <p><a class="rssbtn" href="rss.xml">RSS 订阅</a></p>
 </header>
-<p><a href="index.html">← 回到目录</a></p>
-<h2><a href="2026-12-10.html">12月10日 · 星期四</a>（22 条）</h2>
+<h2 id="2026-12-10"><a href="2026-12-10.html">12月10日 · 星期四</a>（22 条）</h2>
 <article class="pick">
 <h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331897">TransIME — Windows 中文整句英语输入法</a></h3>
 <p>[开源推广] Windows 中文整句英语输入法与英汉划词工具，MIT 开源 v0.1.0，全部由 Gemini 完成。</p>
@@ -150,6 +204,6 @@ html{scroll-behavior:smooth}
 <footer>
 <p><a href="index.html">回到目录</a> · <a href="rss.xml">RSS 订阅</a></p>
 </footer>
-<a class="totop" href="" title="回到顶部">↑</a>
+<a class="totop" href="#" title="回到顶部">↑</a>
 </body>
 </html>

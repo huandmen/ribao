@@ -6,6 +6,7 @@
 <title>日报</title>
 <style>
 body{background:#f7f3ea;color:#221f1a;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem;line-height:1.7}
+body.wide{max-width:57rem}
 a{color:#9e2b25;text-decoration:none}
 a:visited{color:#6b6f66}
 a:hover{text-decoration:underline}
@@ -13,11 +14,17 @@ a:hover{text-decoration:underline}
 .masthead .name{font-family:Georgia,"Songti SC","SimSun",serif;font-size:15px;font-weight:700;letter-spacing:.5em}
 .masthead h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.4rem 0 .2rem}
 .masthead .meta{color:#6b655a;font-size:14px}
-.catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px}
-.catnav a{margin-right:1rem;color:#221f1a}
-.catnav a:hover{color:#9e2b25}
+.crumb{font-size:14px;margin:0 0 .6rem}
+.crumb a{color:#6b655a}
+.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
+.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
+.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:20px;margin:2.2rem 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid #d8d0bf}
 h2 .no{color:#9e2b25;margin-right:.4rem}
+h2 .onlycat{font-family:system-ui,sans-serif;font-size:13px;font-weight:400;float:right;color:#6b655a}
 .pick{padding:.8rem 0;border-bottom:1px solid #e8e1d2}
 .pick h3{font-size:17px;line-height:1.5;margin:0 0 .2rem;font-weight:700}
 .pick h3 a{color:#221f1a}
@@ -33,16 +40,63 @@ h2 .no{color:#9e2b25;margin-right:.4rem}
 .comments .reply{margin-left:1.2rem;padding-left:.6rem;border-left:2px solid #d8d0bf}
 .pagenav{display:flex;justify-content:space-between;margin:2.5rem 0 1rem;font-size:14px}
 footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size:14px;color:#6b655a;text-align:center}
-.archivelist li{margin:.6rem 0}
-.archivelist a{font-size:17px}
-.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
-.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
-.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
-.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.archive h3{font-size:18px;margin:1.6rem 0 .2rem}
-.archive h4{font-size:15px;margin:.8rem 0 .2rem;color:#6b655a}
+footer .catsum{font-size:13px}
+.hero{text-align:center;border-bottom:1px solid #d8d0bf;padding:.4rem 0 1.2rem;margin-bottom:1rem}
+.hero .kicker{color:#6b655a;font-size:14px;letter-spacing:.3em;margin:.2rem 0}
+.hero h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.2rem 0;border-bottom:none}
+.hero h2 a{color:#221f1a}
+.hero .meta{color:#6b655a;font-size:14px}
+.hero .cats{font-size:14px}
+.hero .cats a{color:#221f1a}
+.filterbar{border-bottom:1px solid #d8d0bf;padding:.6rem 0;margin-bottom:.5rem;font-size:14px}
+.frow{margin:.3rem 0}
+.frow.small{font-size:13px;color:#6b655a}
+.flabel{display:inline-block;min-width:2.5rem;color:#6b655a;letter-spacing:.2em}
+.filterbar a.on{font-weight:700;color:#221f1a;border-bottom:2px solid #9e2b25}
+.filterbar input[type=date]{border:none;border-bottom:1px solid #b9b2a2;background:transparent;font:inherit;color:inherit;padding:.1rem .2rem}
+.result{font-size:13px;color:#6b655a}
+.archive h3{font-size:22px;margin:1.6rem 0 .2rem}
+.archive h3 .monthidx{font-size:13px;font-family:system-ui,sans-serif;font-weight:400;float:right}
+.archive h3 .monthidx a{padding:.1rem .35rem}
+.archive h3 .monthidx .dim{color:#b9b2a2;padding:.1rem .35rem}
+.archive details{margin:.4rem 0}
+.archive summary{cursor:pointer;font-size:16px;font-weight:700;padding:.4rem 0}
+.archive summary::-webkit-details-marker{display:none}
+.archive summary{list-style:none}
+.dayrow{display:flex;align-items:baseline;min-height:44px;padding:.55rem 0;color:#221f1a}
+.dayrow:hover{text-decoration:none}
+.dayrow:hover .dlabel{text-decoration:underline}
+.dayrow .dlabel{white-space:nowrap}
+.dayrow .dots{flex:1;border-bottom:1px dotted #b9b2a2;margin:0 .6rem}
+.dayrow .dcount{white-space:nowrap;color:#6b655a;font-size:14px}
+.catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px;z-index:5}
+.catnav a{margin-right:1rem;color:#221f1a}
+.catnav a:hover{color:#9e2b25}
+.catnav a.on{font-weight:700;color:#9e2b25}
+.catnav details{display:inline}
+.catnav summary{display:inline;cursor:pointer;color:#221f1a;list-style:none}
+.catnav summary::-webkit-details-marker{display:none}
+.catnav .morepanel{background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.6rem 0;font-size:14px}
+.catnav .morepanel a{display:block;padding:.3rem 0}
+.sidebar{display:none}
+@media (min-width:1024px){
+  .catnav{display:none}
+  .layout{display:flex;max-width:57rem;margin:0 auto}
+  .sidebar{display:block;width:10.5rem;flex:none;position:sticky;top:1rem;align-self:flex-start;border-right:1px solid #d8d0bf;padding-right:1rem;margin-right:1.5rem;font-size:14px}
+  .content{flex:1;min-width:0}
+}
+.sidebar .side-issue{font-weight:700;margin:.4rem 0}
+.sidebar ul{list-style:none;padding:0;margin:.4rem 0}
+.sidebar li{margin:.35rem 0}
+.sidebar li a{display:flex;justify-content:space-between;color:#221f1a}
+.sidebar li a.on{font-weight:700;border-left:2px solid #9e2b25;padding-left:.3rem}
+.sidebar li a span{color:#6b655a}
+.sidebar hr{border:none;border-top:1px solid #d8d0bf;margin:.8rem 0}
+.sidebar .dim{color:#b9b2a2}
+.sidebar .cur{font-weight:700;text-decoration:underline}
+.sidebar .monthdays a{padding:.1rem .2rem}
+.banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
+.banner a{font-weight:700}
 </style>
 </head>
 <body>
@@ -52,25 +106,130 @@ html{scroll-behavior:smooth}
 <div class="meta">每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</div>
 <p><a class="rssbtn" href="rss.xml">RSS 订阅</a></p>
 </header>
-<h2>按分类浏览</h2>
-<ul>
-<li><a href="cat-free.html">免费额度 · 公益站</a> — 共 35 条，1 期</li>
-<li><a href="cat-subs.html">订阅 · 账号 · 额度</a> — 共 29 条，1 期</li>
-<li><a href="cat-models.html">模型动态</a> — 共 13 条，1 期</li>
-<li><a href="cat-tools.html">开源项目 · 工具</a> — 共 22 条，1 期</li>
-<li><a href="cat-infra.html">网络 · VPS · 域名</a> — 共 12 条，1 期</li>
-</ul>
-<h2>按日期归档</h2>
+<section class="hero">
+<p class="kicker">最新一期</p>
+<h2><a href="2026-12-10.html">12月10日 · 星期四</a></h2>
+<p class="meta">第 1 期 · 共 111 条（linux.do 80、NodeLoc 31）</p>
+<p class="cats"><a href="2026-12-10.html#cat-free">免费 35</a> · <a href="2026-12-10.html#cat-subs">订阅 29</a> · <a href="2026-12-10.html#cat-models">模型 13</a> · <a href="2026-12-10.html#cat-tools">工具 22</a> · <a href="2026-12-10.html#cat-infra">网络 12</a></p>
+<p><a href="2026-12-10.html">阅读本期 →</a></p>
+</section>
+<noscript><style>.filterbar{display:none}</style></noscript>
+<div class="filterbar" id="filterbar">
+<div class="frow"><span class="flabel">日期</span> <a href="#" data-range="7">近 7 天</a>｜<a href="#" data-range="30">近 30 天</a>｜<a href="#" data-range="month">本月</a>｜<a href="#" data-range="all">全部</a> <span>自 <input type="date" id="from" min="2026-12-10" max="2026-12-10"> 至 <input type="date" id="to" min="2026-12-10" max="2026-12-10"></span></div>
+<div class="frow small"><span class="flabel">只看</span> <a href="#" data-cat="">全部</a>｜<a href="cat-free.html" data-cat="free">免费</a>｜<a href="cat-subs.html" data-cat="subs">订阅</a>｜<a href="cat-models.html" data-cat="models">模型</a>｜<a href="cat-tools.html" data-cat="tools">工具</a>｜<a href="cat-infra.html" data-cat="infra">网络</a></div>
+<p class="result" id="result" aria-live="polite">显示 1 期 · 共 111 条</p>
+</div>
 <div class="archive">
-<h3>2026 年</h3>
-<h4>12 月</h4>
-<ul>
-<li><a href="2026-12-10.html">12月10日 · 星期四</a> — 111 条（linux.do 80、NodeLoc 31）</li>
-</ul>
+<div class="year">
+<h3>2026 年 <span class="monthidx"><span class="dim">1</span> <span class="dim">2</span> <span class="dim">3</span> <span class="dim">4</span> <span class="dim">5</span> <span class="dim">6</span> <span class="dim">7</span> <span class="dim">8</span> <span class="dim">9</span> <span class="dim">10</span> <span class="dim">11</span> <a href="#m-2026-12" data-month="2026-12">12</a></span></h3>
+<details class="month" id="m-2026-12" open>
+<summary>12月 · 1 期 · 111 条</summary>
+<a class="dayrow" href="2026-12-10.html" data-d="2026-12-10" data-free="35" data-subs="29" data-models="13" data-tools="22" data-infra="12" data-total="111">
+<span class="dlabel">12月10日 · 星期四</span><span class="dots"></span><span class="dcount">111 条</span></a>
+</details>
+</div>
 </div>
 <footer>
+<p class="catsum">分类汇总：<a href="cat-free.html">免费</a> · <a href="cat-subs.html">订阅</a> · <a href="cat-models.html">模型</a> · <a href="cat-tools.html">工具</a> · <a href="cat-infra.html">网络</a></p>
 <p><a href="rss.xml">RSS 订阅</a></p>
 </footer>
-<a class="totop" href="" title="回到顶部">↑</a>
+<a class="totop" href="#" title="回到顶部">↑</a>
+<script type="application/json" id="catnames">{"free": "免费", "subs": "订阅", "models": "模型", "tools": "工具", "infra": "网络"}</script>
+
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.dayrow'));
+  if(!rows.length) return;
+  var latest=rows[0].dataset.d;
+  var result=document.getElementById('result');
+  var fromEl=document.getElementById('from'), toEl=document.getElementById('to');
+  var CATNAMES=JSON.parse(document.getElementById('catnames').textContent);
+  var state={from:'',to:'',cat:''};
+  var params=new URLSearchParams(location.search);
+  if(params.get('from')) state.from=params.get('from');
+  if(params.get('to')) state.to=params.get('to');
+  if(params.get('c') && CATNAMES[params.get('c')]) state.cat=params.get('c');
+  function isoDaysAgo(d,n){var t=new Date(d+'T00:00:00Z');t.setUTCDate(t.getUTCDate()-n);return t.toISOString().slice(0,10);}
+  function setRange(kind){
+    if(kind==='7'){state.from=isoDaysAgo(latest,6);state.to=latest;}
+    else if(kind==='30'){state.from=isoDaysAgo(latest,29);state.to=latest;}
+    else if(kind==='month'){state.from=latest.slice(0,7)+'-01';state.to=latest;}
+    else{state.from='';state.to='';}
+    fromEl.value=state.from;toEl.value=state.to;
+  }
+  function markUI(){
+    document.querySelectorAll('[data-range]').forEach(function(a){
+      var k=a.dataset.range, on=(k==='all'&&!state.from&&!state.to)||(k==='7'&&state.from===isoDaysAgo(latest,6)&&state.to===latest)||(k==='30'&&state.from===isoDaysAgo(latest,29)&&state.to===latest)||(k==='month'&&state.from===latest.slice(0,7)+'-01'&&state.to===latest);
+      a.classList.toggle('on',!!on);
+    });
+    document.querySelectorAll('[data-cat]').forEach(function(a){a.classList.toggle('on',a.dataset.cat===state.cat);});
+  }
+  function apply(){
+    var shown=0,total=0;
+    rows.forEach(function(r){
+      var d=r.dataset.d;
+      var inRange=(!state.from||d>=state.from)&&(!state.to||d<=state.to);
+      var catN=state.cat?parseInt(r.dataset[state.cat]||'0',10):0;
+      var ok=inRange&&(!state.cat||catN>0);
+      r.hidden=!ok;
+      if(ok){
+        shown++;
+        var c=state.cat?catN:parseInt(r.dataset.total,10);
+        total+=c;
+        r.querySelector('.dcount').textContent=state.cat?(CATNAMES[state.cat]+' '+c+' 条'):(r.dataset.total+' 条');
+        r.href=r.dataset.d+'.html'+(state.cat?('?c='+state.cat+'#cat-'+state.cat):'');
+      }
+    });
+    document.querySelectorAll('.month').forEach(function(m){
+      var any=[].slice.call(m.querySelectorAll('.dayrow')).some(function(r){return !r.hidden;});
+      m.hidden=!any;
+      if(any&&m.tagName==='DETAILS') m.open=true;
+    });
+    document.querySelectorAll('.year').forEach(function(y){
+      y.hidden=![].slice.call(y.querySelectorAll('.dayrow')).some(function(r){return !r.hidden;});
+    });
+    if(shown===0){
+      result.innerHTML='没有符合条件的日报 <a href="#" id="clear">清除筛选</a>';
+    } else if(state.cat){
+      result.innerHTML='只看：'+CATNAMES[state.cat]+' · 共 '+total+' 条 · 来自 '+shown+' 期 <a href="cat-'+state.cat+'.html">该分类汇总页 →</a> <a href="#" id="clear">清除</a>';
+    } else {
+      result.innerHTML='显示 '+shown+' 期 · 共 '+total+' 条 <a href="#" id="clear">清除</a>';
+    }
+    var clear=document.getElementById('clear');
+    if(clear) clear.addEventListener('click',function(e){e.preventDefault();state.from='';state.to='';state.cat='';fromEl.value='';toEl.value='';sync();apply();markUI();});
+    sync();
+  }
+  function sync(){
+    var q=new URLSearchParams();
+    if(state.from)q.set('from',state.from);
+    if(state.to)q.set('to',state.to);
+    if(state.cat)q.set('c',state.cat);
+    var s=q.toString();
+    history.replaceState(null,'',s?('?'+s):location.pathname);
+  }
+  document.querySelectorAll('[data-range]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();setRange(a.dataset.range);apply();markUI();});
+  });
+  fromEl.addEventListener('change',function(){state.from=fromEl.value;apply();markUI();});
+  toEl.addEventListener('change',function(){state.to=toEl.value;apply();markUI();});
+  document.querySelectorAll('[data-cat]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(e.metaKey||e.ctrlKey) return;
+      e.preventDefault();
+      state.cat=a.dataset.cat;
+      apply();markUI();
+    });
+  });
+  document.querySelectorAll('[data-month]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var m=document.getElementById('m-'+a.dataset.month);
+      if(m&&m.tagName==='DETAILS') m.open=true;
+    });
+  });
+  if(state.from)fromEl.value=state.from;
+  if(state.to)toEl.value=state.to;
+  apply();markUI();
+})();
+</script>
 </body>
 </html>
