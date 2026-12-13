@@ -2,665 +2,886 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120e" media="(prefers-color-scheme: dark)">
+<meta name="description" content="每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。">
+<link rel="alternate" type="application/rss+xml" title="日报" href="rss.xml">
 <title>日报 · 12月10日 · 星期四</title>
 <style>
-body{background:#f7f3ea;color:#221f1a;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem;line-height:1.7}
-body.wide{max-width:57rem}
-a{color:#9e2b25;text-decoration:none}
-a:visited{color:#6b6f66}
-a:hover{text-decoration:underline}
-.masthead{text-align:center;border-bottom:3px double #221f1a;padding-bottom:.6rem;margin-bottom:1.2rem}
-.masthead .name{font-family:Georgia,"Songti SC","SimSun",serif;font-size:15px;font-weight:700;letter-spacing:.5em}
-.masthead h1{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.4rem 0 .2rem}
-.masthead .meta{color:#6b655a;font-size:14px}
-.crumb{font-size:14px;margin:0 0 .6rem}
-.crumb a{color:#6b655a}
-.rssbtn{display:inline-block;border:1px solid #9e2b25;color:#9e2b25;padding:.2rem 1rem;font-size:14px;margin-top:.6rem}
-.rssbtn:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
-.totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;line-height:44px;text-align:center;background:#f7f3ea;border:1px solid #9e2b25;color:#9e2b25;font-size:20px;z-index:10}
-.totop:hover{background:#9e2b25;color:#f7f3ea;text-decoration:none}
-html{scroll-behavior:smooth}
+:root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1d1a15;--ink2:#3e382f;--muted:#746d60;--faint:#a39b8b;--line:#e6dfcf;--line2:#d5cbb6;
+--accent:#a8322a;--accent-ink:#fff;--accent-soft:#f5e3dd;--warn:#8f540c;--warn-bg:#fbf0db;--ok:#2b6a3b;--ok-bg:#e1efe1;--bad:#9a2f2a;--bad-bg:#f6e0dd;
+--ld:#1e5d89;--ld-bg:#e2edf6;--nl:#674393;--nl-bg:#ede5f6;--code:#f1ebdf;
+--c-free:#b8452f;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
+--shadow:0 1px 2px rgba(70,50,20,.05),0 6px 18px rgba(70,50,20,.06);
+--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;
+--sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#ece5d6;--ink2:#d2cab9;--muted:#a19988;--faint:#6f685b;--line:#2d2922;--line2:#3e382e;
+--accent:#e36b5f;--accent-ink:#1a0e0c;--accent-soft:#3a211d;--warn:#e3a957;--warn-bg:#31260f;--ok:#7fc78f;--ok-bg:#15301d;--bad:#ef8b81;--bad-bg:#3a1c19;
+--ld:#82b8e2;--ld-bg:#15293a;--nl:#bb9de8;--nl-bg:#291f3b;--code:#26221b;
+--c-free:#e0745e;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:3.75rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:20px;margin:2.2rem 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid #d8d0bf}
-h2 .no{color:#9e2b25;margin-right:.4rem}
-h2 .onlycat{font-family:system-ui,sans-serif;font-size:13px;font-weight:400;float:right;color:#6b655a}
-.pick{padding:.8rem 0;border-bottom:1px solid #e8e1d2}
-.pick h3{font-size:17px;line-height:1.5;margin:0 0 .2rem;font-weight:700}
-.pick h3 a{color:#221f1a}
-.pick h3 a:visited{color:#6b6f66}
-.pick .stamp{display:inline-block;min-width:3.75rem;text-align:center;font-size:12px;border:1px solid #b9b2a2;padding:0 .3rem;margin-right:.4rem;vertical-align:middle;color:#6b655a}
-.pick p{margin:.15rem 0;font-size:15px;line-height:1.7}
-.pick .caution{border-left:2px solid #b3541e;padding-left:.6rem;color:#6b655a;font-size:14px}
-.pick .caution b{color:#b3541e}
-.notes{font-size:14px;color:#4a463d}
-.notes li{margin:.3rem 0}
-.comments{font-size:14px;border-top:1px solid #e8e1d2;margin-top:.6rem;padding-top:.4rem}
-.comments .c{margin:.5rem 0}
-.comments .reply{margin-left:1.2rem;padding-left:.6rem;border-left:2px solid #d8d0bf}
-.pagenav{display:flex;justify-content:space-between;margin:2.5rem 0 1rem;font-size:14px}
-footer{border-top:3px double #221f1a;margin-top:2rem;padding-top:.8rem;font-size:14px;color:#6b655a;text-align:center}
-footer .catsum{font-size:13px}
-.hero{text-align:center;border-bottom:1px solid #d8d0bf;padding:.4rem 0 1.2rem;margin-bottom:1rem}
-.hero .kicker{color:#6b655a;font-size:14px;letter-spacing:.3em;margin:.2rem 0}
-.hero h2{font-family:Georgia,"Songti SC","SimSun",serif;font-size:44px;line-height:1.2;margin:.2rem 0;border-bottom:none}
-.hero h2 a{color:#221f1a}
-.hero .meta{color:#6b655a;font-size:14px}
-.hero .cats{font-size:14px}
-.hero .cats a{color:#221f1a}
-.filterbar{border-bottom:1px solid #d8d0bf;padding:.6rem 0;margin-bottom:.5rem;font-size:14px}
-.frow{margin:.3rem 0}
-.frow.small{font-size:13px;color:#6b655a}
-.flabel{display:inline-block;min-width:2.5rem;color:#6b655a;letter-spacing:.2em}
-.filterbar a.on{font-weight:700;color:#221f1a;border-bottom:2px solid #9e2b25}
-.filterbar input[type=date]{border:none;border-bottom:1px solid #b9b2a2;background:transparent;font:inherit;color:inherit;padding:.1rem .2rem}
-.result{font-size:13px;color:#6b655a}
-.archive h3{font-size:22px;margin:1.6rem 0 .2rem}
-.archive h3 .monthidx{font-size:13px;font-family:system-ui,sans-serif;font-weight:400;float:right}
-.archive h3 .monthidx a{padding:.1rem .35rem}
-.archive h3 .monthidx .dim{color:#b9b2a2;padding:.1rem .35rem}
-.archive details{margin:.4rem 0}
-.archive summary{cursor:pointer;font-size:16px;font-weight:700;padding:.4rem 0}
-.archive summary::-webkit-details-marker{display:none}
-.archive summary{list-style:none}
-.dayrow{display:flex;align-items:baseline;min-height:44px;padding:.55rem 0;color:#221f1a}
-.dayrow:hover{text-decoration:none}
-.dayrow:hover .dlabel{text-decoration:underline}
-.dayrow .dlabel{white-space:nowrap}
-.dayrow .dots{flex:1;border-bottom:1px dotted #b9b2a2;margin:0 .6rem}
-.dayrow .dcount{white-space:nowrap;color:#6b655a;font-size:14px}
-.catnav{position:sticky;top:0;background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.5rem 0;margin-bottom:1rem;font-size:14px;z-index:5}
-.catnav a{margin-right:1rem;color:#221f1a}
-.catnav a:hover{color:#9e2b25}
-.catnav a.on{font-weight:700;color:#9e2b25}
-.catnav details{display:inline}
-.catnav summary{display:inline;cursor:pointer;color:#221f1a;list-style:none}
-.catnav summary{white-space:nowrap}
-.catnav summary::-webkit-details-marker{display:none}
-.catnav .morepanel{background:#f7f3ea;border-bottom:1px solid #d8d0bf;padding:.6rem 0;font-size:14px}
-.catnav .morepanel a{display:block;padding:.3rem 0}
-.sidebar{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+.wrap{max-width:44rem;margin:0 auto;padding:0 16px}
+.wrap.wide{max-width:64rem}
+.topbar{border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:1rem;min-height:52px}
+.brand{font:700 20px/1 var(--serif);letter-spacing:.2em;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.topnav{margin-left:auto;display:flex;gap:.25rem;font-size:14px}
+.topnav a{display:inline-flex;align-items:center;min-height:36px;padding:0 .55rem;border-radius:8px;color:var(--muted);white-space:nowrap}
+.topnav a:hover{background:var(--card);color:var(--ink);text-decoration:none}
+.kicker{margin:0;font-size:13px;letter-spacing:.15em;color:var(--muted)}
+.stats{margin:0;font-size:14px;color:var(--muted)}
+.stats b{color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}
+.idbar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.75rem 0;font-size:14px}
+.idlabel{color:var(--muted)}
+.idpill{display:inline-flex;align-items:center;gap:.45rem;min-height:36px;padding:0 .85rem;border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--ink2);cursor:pointer;-webkit-user-select:none;user-select:none}
+.idpill input{-webkit-appearance:none;appearance:none;width:16px;height:16px;margin:0;border:1.5px solid var(--faint);border-radius:4px;display:grid;place-content:center;background:transparent}
+.idpill input:checked{background:var(--accent);border-color:var(--accent)}
+.idpill input:checked::after{content:"";width:8px;height:4px;border:2px solid var(--accent-ink);border-top:0;border-right:0;transform:translateY(-1px) rotate(-45deg)}
+.idpill input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.idpill.on{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
+.idnote{font-size:13px;color:var(--faint)}
+.idhidden{flex-basis:100%;font-size:13px;color:var(--muted)}
+.chip{flex:none;display:inline-flex;align-items:center;gap:.35rem;min-height:34px;padding:0 .85rem;border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--ink2);font-size:14px;white-space:nowrap}
+.chip:hover{border-color:var(--faint);text-decoration:none}
+.chip .n{font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip.on .n{color:inherit;opacity:.7}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.d-free{background:var(--c-free)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.hl{padding:1rem 1.1rem;margin:1.25rem 0 .5rem}
+.hl h2,.latest .hlh{margin:0 0 .35rem;font:700 17px/1.4 var(--serif)}
+.hl ol{list-style:none;margin:0;padding:0;counter-reset:hl}
+.hl li{display:grid;grid-template-columns:1.4em minmax(0,1fr);gap:.4rem;padding:.55rem 0;border-top:1px solid var(--line)}
+.hl li:first-child{border-top:0}
+.hl li::before{counter-increment:hl;content:counter(hl);font:700 16px/1.55 var(--serif);color:var(--accent)}
+.hl li a{color:var(--ink);font-weight:600;line-height:1.55}
+.hl .why{display:flex;gap:.35rem;align-items:center;margin-top:.15rem;font-size:13px;color:var(--muted);min-width:0}
+.hl .why span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.ihead{padding:1.5rem 0 .25rem}
+.ihead h1{margin:.25rem 0 .35rem;font:700 clamp(30px,8.5vw,44px)/1.2 var(--serif)}
+.catnav{position:sticky;top:0;z-index:20;display:flex;gap:.4rem;overflow-x:auto;margin:0 -16px;padding:.5rem 16px;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none}
+.catnav::-webkit-scrollbar{display:none}
+.banner{display:flex;flex-wrap:wrap;gap:.25rem .75rem;align-items:center;margin:.75rem 0;padding:.6rem .85rem;border-radius:10px;background:var(--accent-soft);font-size:14px}
+.banner a{font-weight:600}
+.sidebar{display:none;font-size:14px}
+.sidebar h4{margin:1.1rem 0 .4rem;font-size:12px;letter-spacing:.15em;color:var(--faint);font-weight:400}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li a{display:flex;align-items:center;gap:.5rem;padding:.35rem .6rem;border-radius:8px;color:var(--ink2)}
+.sidebar li a:hover{background:var(--card);text-decoration:none}
+.sidebar li a .n{margin-left:auto;font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.sidebar li a.on{background:var(--card);color:var(--ink);font-weight:600;box-shadow:inset 2px 0 0 var(--accent)}
+.sidebar .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px;font-variant-numeric:tabular-nums}
+.sidebar .cal span,.sidebar .cal a{padding:.2rem 0;border-radius:6px;color:var(--faint)}
+.sidebar .cal .wd{color:var(--muted)}
+.sidebar .cal a{color:var(--accent);font-weight:600}
+.sidebar .cal a:hover{background:var(--card);text-decoration:none}
+.sidebar .cal .cur{background:var(--ink);color:var(--bg);font-weight:700}
+.sidebar .pn a{display:block;padding:.3rem 0;color:var(--ink2)}
 @media (min-width:1024px){
   .catnav{display:none}
-  .layout{display:flex;max-width:57rem;margin:0 auto}
-  .sidebar{display:block;width:10.5rem;flex:none;position:sticky;top:1rem;align-self:flex-start;border-right:1px solid #d8d0bf;padding-right:1rem;margin-right:1.5rem;font-size:14px}
-  .content{flex:1;min-width:0}
+  .layout{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:2.5rem}
+  .sidebar{display:block;position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;padding-bottom:1rem}
 }
-.sidebar .side-issue{font-weight:700;margin:.4rem 0}
-.sidebar ul{list-style:none;padding:0;margin:.4rem 0}
-.sidebar li{margin:.35rem 0}
-.sidebar li a{display:flex;justify-content:space-between;color:#221f1a}
-.sidebar li a.on{font-weight:700;border-left:2px solid #9e2b25;padding-left:.3rem}
-.sidebar li a span{color:#6b655a}
-.sidebar hr{border:none;border-top:1px solid #d8d0bf;margin:.8rem 0}
-.sidebar .dim{color:#b9b2a2}
-.sidebar .cur{font-weight:700;text-decoration:underline}
-.sidebar .monthdays a{padding:.1rem .2rem}
-.banner{border:1px solid #9e2b25;padding:.5rem .8rem;font-size:14px;margin:.8rem 0}
-.banner a{font-weight:700}
-.idrow{font-size:14px;padding:.5rem 0;border-bottom:1px solid #d8d0bf}
-.idrow label{margin-right:1rem;cursor:pointer}
-.idrow input{accent-color:#9e2b25}
-.idrow .idnote{color:#6b655a;font-size:13px}
-.idrow .idhidden{color:#9e2b25;font-size:13px;margin-left:.6rem}
-.apibox{border:1px solid #d8d0bf;background:#efe9db;padding:.5rem .7rem;margin:.5rem 0;font-size:14px}
-.apirow{display:flex;gap:.5rem;align-items:baseline;margin:.15rem 0}
-.apirow .k{color:#6b655a;white-space:nowrap}
-.apirow code{word-break:break-all;font-size:13px}
-.copybtn{border:1px solid #9e2b25;background:transparent;color:#9e2b25;font:inherit;font-size:13px;padding:.05rem .5rem;cursor:pointer;white-space:nowrap}
-.copybtn:hover{background:#9e2b25;color:#f7f3ea}
-.apiinfo{color:#6b655a;font-size:13px;margin:.3rem 0 0;line-height:1.6}
-.files{font-size:14px}
-.files a{margin-right:.8rem}
+.catsec h2,.notesec h2,.catgroup h2{display:flex;align-items:baseline;gap:.5rem;margin:2.25rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--ink);font:700 20px/1.35 var(--serif)}
+.catsec h2 .dot{align-self:center}
+.catsec h2 .cnt,.catgroup h2 .cnt{font:400 13px var(--sans);color:var(--muted)}
+.catsec h2 .onlycat{margin-left:auto;font:400 13px var(--sans);color:var(--muted);white-space:nowrap}
+.catgroup h2 a{color:var(--ink)}
+.pick{padding:1rem 0 1.1rem;border-bottom:1px solid var(--line)}
+.pmeta{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.35rem}
+.tag{display:inline-flex;align-items:center;height:20px;padding:0 .45rem;border-radius:5px;font-size:12px;line-height:1;font-weight:600;white-space:nowrap}
+.t-ld{color:var(--ld);background:var(--ld-bg)}
+.t-nl{color:var(--nl);background:var(--nl-bg)}
+.t-aud{color:var(--accent);background:var(--accent-soft)}
+.t-api{color:var(--ok);background:var(--ok-bg)}
+.t-hot{color:var(--warn);background:var(--warn-bg)}
+.t-stale{color:var(--muted);background:var(--code)}
+.pick h3{margin:0;font-size:17px;line-height:1.5;font-weight:700}
+.pick h3 a{color:var(--ink)}
+.pick h3 a:visited{color:var(--muted)}
+.pick.stale h3 a{color:var(--muted)}
+.pick .sum{margin:.3rem 0 0;font-size:15px;color:var(--ink2)}
+.caution{display:flex;gap:.5rem;margin:.6rem 0 0;padding:.5rem .75rem;border-radius:8px;background:var(--warn-bg);font-size:14px;line-height:1.6;color:var(--ink2)}
+.caution b{flex:none;color:var(--warn)}
+.apibox{margin:.7rem 0 0;border:1px solid var(--line2);border-radius:10px;background:var(--card);font-size:14px;overflow:hidden}
+.apihead{display:flex;align-items:center;gap:.5rem;padding:.45rem .75rem;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.vpill{margin-left:auto;padding:.05rem .55rem;border-radius:999px;font-size:12px;font-weight:600}
+.v-ok .vpill{color:var(--ok);background:var(--ok-bg)}
+.v-unverified .vpill{color:var(--muted);background:var(--code)}
+.v-dead .vpill,.v-expired .vpill{color:var(--bad);background:var(--bad-bg)}
+.v-dead code,.v-expired code{opacity:.6}
+.apirow{display:grid;grid-template-columns:4.5rem minmax(0,1fr) auto;gap:.5rem;align-items:center;padding:.45rem .75rem;border-bottom:1px dashed var(--line)}
+.apirow .k{font-size:12px;color:var(--muted)}
+.apirow code{font:13px/1.45 var(--mono);word-break:break-all;color:var(--ink)}
+.copybtn{min-width:3.75rem;height:34px;padding:0 .7rem;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent);font:600 13px var(--sans);cursor:pointer}
+.copybtn:hover{background:var(--accent);color:var(--accent-ink)}
+.copybtn.done{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.apiinfo{margin:0;padding:.5rem .75rem;font-size:13px;line-height:1.65;color:var(--muted)}
+.files{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.6rem 0 0;font-size:13px;color:var(--muted)}
+.files a{display:inline-flex;align-items:center;min-height:32px;padding:0 .65rem;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink2)}
+.comments{margin:.55rem 0 0;font-size:14px}
+.comments>summary{display:inline-flex;align-items:center;gap:.35rem;min-height:32px;color:var(--muted);font-size:13px;cursor:pointer;list-style:none}
+.comments>summary::-webkit-details-marker{display:none}
+.comments>summary::before{content:"";width:0;height:0;border:4px solid transparent;border-left:6px solid currentColor;margin-right:.1rem;transition:transform .15s}
+.comments[open]>summary::before{transform:translateX(2px) rotate(90deg)}
+.comments>summary:hover{color:var(--ink)}
+.clist{margin:.2rem 0 0;padding-left:.85rem;border-left:2px solid var(--line2)}
+.c{margin:.5rem 0}
+.c p{margin:0;line-height:1.65}
+.c .who{font-weight:600;color:var(--ink2)}
+.c .orig{margin-left:.35rem;font-size:12px;color:var(--faint)}
+.c .kids{margin:.3rem 0 0;padding-left:.85rem;border-left:2px solid var(--line)}
+.c a{word-break:break-all}
+.notes{margin:.75rem 0 0;padding-left:1.1rem;font-size:14px;color:var(--ink2)}
+.notes li{margin:.45rem 0}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:2.5rem 0 0}
+.pagenav a{display:block;padding:.75rem 1rem;border:1px solid var(--line2);border-radius:12px;background:var(--card);color:var(--ink);font-weight:600}
+.pagenav a:hover{border-color:var(--faint);text-decoration:none}
+.pagenav small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.pagenav .next{grid-column:2;text-align:right}
+footer{margin-top:2.5rem;padding:1.25rem 0 3rem;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted)}
+footer p{margin:.35rem 0}
+footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+.totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line2);border-radius:50%;background:var(--card);color:var(--ink2);box-shadow:var(--shadow);font-size:18px;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{text-decoration:none;color:var(--accent)}
+.sitehead{padding:1.75rem 0 .25rem}
+.sitehead .row{display:flex;align-items:center;gap:.75rem}
+.sitehead h1{margin:0;font:700 32px/1.1 var(--serif);letter-spacing:.2em}
+.sitehead .rss{margin-left:auto}
+.sitehead p{margin:.45rem 0 0;font-size:14px;color:var(--muted)}
+.latest{padding:1.2rem 1.2rem 1.25rem;margin:.25rem 0 0}
+.latest h2{margin:.2rem 0 .3rem;font:700 clamp(28px,7.5vw,38px)/1.2 var(--serif)}
+.latest h2 a{color:var(--ink)}
+.catgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.4rem;margin:1rem 0}
+.catgrid a{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.55rem .15rem .5rem;border-radius:10px;background:var(--bg);color:var(--ink2);font-size:12px}
+.catgrid a:hover{text-decoration:none;outline:1px solid var(--line2)}
+.catgrid b{font:700 21px/1.2 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
+.catgrid .lbl{display:inline-flex;align-items:center;gap:.25rem}
+.catgrid a.zero{opacity:.45}
+.latest .hl{margin:0;padding:0;border:0;box-shadow:none;background:transparent}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:1rem;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px}
+.btn:hover{text-decoration:none;filter:brightness(1.05)}
+.archead{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:2.25rem 0 .5rem}
+.archead h2{margin:0;font:700 20px var(--serif)}
+.result{font-size:13px;color:var(--muted);text-align:right}
+.result a{margin-left:.35rem}
+.chips{display:flex;gap:.4rem;overflow-x:auto;margin:0 -16px;padding:.25rem 16px .4rem;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.datef{margin:.25rem 0 .5rem;font-size:14px}
+.datef>summary{display:inline-flex;align-items:center;min-height:34px;color:var(--muted);cursor:pointer;list-style:none}
+.datef>summary::-webkit-details-marker{display:none}
+.datef>summary::after{content:"▾";margin-left:.3rem;font-size:11px}
+.datef[open]>summary::after{content:"▴"}
+.datef .ranges{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0 .6rem}
+.datef .dates{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;color:var(--muted)}
+.datef input[type=date]{height:38px;padding:0 .5rem;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.month{margin:.75rem 0 0}
+.month>summary{display:flex;align-items:baseline;justify-content:space-between;padding:.55rem 0;border-bottom:2px solid var(--ink);font:700 16px var(--serif);cursor:pointer;list-style:none}
+.month>summary::-webkit-details-marker{display:none}
+.month>summary .mmeta{font:400 13px var(--sans);color:var(--muted)}
+.dayrow{display:grid;grid-template-columns:2.75rem minmax(0,1fr) auto;align-items:center;gap:.85rem;min-height:64px;padding:.6rem 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.dayrow:hover{text-decoration:none}
+.dayrow:hover .dlabel{color:var(--accent)}
+.dnum{font:700 28px/1 var(--serif);text-align:center;font-variant-numeric:tabular-nums}
+.dmain{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.dlabel{font-size:15px}
+.dlabel small{margin-left:.35rem;font-size:12px;color:var(--faint)}
+.dbar{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden}
+.dbar i{display:block;height:100%;transition:opacity .15s}
+.c-free{background:var(--c-free)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
+.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
+.dcount{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.empty{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:14px}
+.cathead{padding:1.5rem 0 .25rem}
+.cathead h1{margin:.25rem 0 .35rem;font:700 clamp(26px,7vw,36px)/1.25 var(--serif)}
 </style>
 </head>
-<body class="wide">
-<p class="crumb"><a href="index.html" data-keepcat>‹ 日报目录</a></p>
-<header class="masthead">
-<div class="name">日报</div>
-<h1>12月10日 · 星期四</h1>
-<div class="meta">第 1 期 · 2026 · 共 111 条（linux.do 80、NodeLoc 31）</div>
-</header>
-<div class="idrow"><span class="flabel">身份</span> <label><input type="checkbox" id="id-ld"> L站用户</label><label><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote">默认游客（不勾选）</span><span class="idhidden" id="idhidden" hidden></span></div>
-<p id="catbanner" class="banner" hidden></p>
+<body>
+<header class="topbar"><div class="wrap wide"><a class="brand" href="index.html" data-keepcat>日报</a><nav class="topnav"><a href="index.html" data-keepcat>目录</a><a href="2026-12-11.html" data-keepcat>12月11日 ›</a></nav></div></header>
+<div class="wrap wide">
 <div class="layout">
 <aside class="sidebar">
-<p><a href="index.html" data-keepcat>‹ 日报目录</a></p>
-<p class="side-issue">本期 12月10日 · 星期四 · 111 条</p>
+<h4>本期目录</h4>
 <ul class="side-cats">
-<li><a href="#cat-free" data-cat="free"><span>一 免费额度 · 公益站</span><span>35</span></a></li>
-<li><a href="#cat-subs" data-cat="subs"><span>二 订阅 · 账号 · 额度</span><span>29</span></a></li>
-<li><a href="#cat-models" data-cat="models"><span>三 模型动态</span><span>13</span></a></li>
-<li><a href="#cat-tools" data-cat="tools"><span>四 开源项目 · 工具</span><span>22</span></a></li>
-<li><a href="#cat-infra" data-cat="infra"><span>五 网络 · VPS · 域名</span><span>12</span></a></li>
-<li><a href="#notes" data-cat=""><span>状态追踪</span><span>11</span></a></li>
+<li><a href="#hl">本期重点</a></li>
+<li><a href="#cat-free" data-cat="free"><span class="dot d-free"></span>免费额度 · 公益站<span class="n">35</span></a></li>
+<li><a href="#cat-subs" data-cat="subs"><span class="dot d-subs"></span>订阅 · 账号 · 额度<span class="n">29</span></a></li>
+<li><a href="#cat-models" data-cat="models"><span class="dot d-models"></span>模型动态<span class="n">13</span></a></li>
+<li><a href="#cat-tools" data-cat="tools"><span class="dot d-tools"></span>开源项目 · 工具<span class="n">22</span></a></li>
+<li><a href="#cat-infra" data-cat="infra"><span class="dot d-infra"></span>网络 · VPS · 域名<span class="n">12</span></a></li>
+<li><a href="#notes">状态追踪<span class="n">11</span></a></li>
 </ul>
-<hr>
-<p><a href="2026-12-11.html" data-keepcat>下一期 12月11日 ›</a>
-</p>
-<hr>
-<p>本月<br><span class="monthdays"><span class="dim">1</span> <span class="dim">2</span> <span class="dim">3</span> <span class="dim">4</span> <span class="dim">5</span> <span class="dim">6</span> <span class="dim">7</span> <span class="dim">8</span> <span class="dim">9</span> <span class="cur">10</span> <a href="2026-12-11.html">11</a> <a href="2026-12-12.html">12</a> <span class="dim">13</span> <span class="dim">14</span> <span class="dim">15</span> <span class="dim">16</span> <span class="dim">17</span> <span class="dim">18</span> <span class="dim">19</span> <span class="dim">20</span> <span class="dim">21</span> <span class="dim">22</span> <span class="dim">23</span> <span class="dim">24</span> <span class="dim">25</span> <span class="dim">26</span> <span class="dim">27</span> <span class="dim">28</span> <span class="dim">29</span> <span class="dim">30</span> <span class="dim">31</span></span></p>
-<hr>
-<p><a href="#">↑ 回到顶部</a></p>
+<h4>12 月</h4>
+<div class="cal"><span class="wd">一</span><span class="wd">二</span><span class="wd">三</span><span class="wd">四</span><span class="wd">五</span><span class="wd">六</span><span class="wd">日</span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="cur">10</span><a href="2026-12-11.html" data-keepcat>11</a><a href="2026-12-12.html" data-keepcat>12</a><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+<h4>翻页</h4>
+<div class="pn"><a href="2026-12-11.html" data-keepcat>下一期 12月11日 ›</a></div>
 </aside>
-<div class="content">
-<nav class="catnav"><a href="#cat-free" data-cat="free">免费 35</a><a href="#cat-subs" data-cat="subs">订阅 29</a><a href="#cat-models" data-cat="models">模型 13</a><a href="#cat-tools" data-cat="tools">工具 22</a><a href="#cat-infra" data-cat="infra">网络 12</a><details><summary>更多 ▾</summary><div class="morepanel"><a href="#notes">状态追踪</a><a href="index.html" data-keepcat>‹ 回到目录</a><a href="#">↑ 回到顶部</a></div></details></nav>
+<main class="content">
+<header class="ihead">
+<p class="kicker">第 1 期 · 2026</p>
+<h1>12月10日 · 星期四</h1>
+<p class="stats" id="istats" data-full="&lt;b&gt;111&lt;/b&gt; 条精选 · linux.do 80 · NodeLoc 31"><b>111</b> 条精选 · linux.do 80 · NodeLoc 31</p>
+</header>
+<div class="idbar"><span class="idlabel">我的身份</span><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客</span><span class="idhidden" id="idhidden" hidden></span></div>
+<p id="catbanner" class="banner" hidden></p>
+<nav class="catnav" aria-label="本期分类"><a class="chip" href="#hl">重点</a><a class="chip" href="#cat-free" data-cat="free"><span class="dot d-free"></span>免费<span class="n">35</span></a><a class="chip" href="#cat-subs" data-cat="subs"><span class="dot d-subs"></span>订阅<span class="n">29</span></a><a class="chip" href="#cat-models" data-cat="models"><span class="dot d-models"></span>模型<span class="n">13</span></a><a class="chip" href="#cat-tools" data-cat="tools"><span class="dot d-tools"></span>工具<span class="n">22</span></a><a class="chip" href="#cat-infra" data-cat="infra"><span class="dot d-infra"></span>网络<span class="n">12</span></a><a class="chip" href="#notes">状态追踪</a></nav>
+<section class="hl card" id="hl" data-max="8">
+<h2>本期重点</h2>
+<ol>
+<li data-audience="linuxdo"><div><a href="#p5">codex dots 反代深夜福利</a><div class="why"><span class="tag t-api">含 API</span><span>直发 key（帖内领取），baseurl 为 6657up.de5.net/v1，帖内未列可用模型；配套教程见 3325889。</span></div></div></li>
+<li data-audience="linuxdo"><div><a href="#p106"> Colab G4 自部署 serve Qwen4-35B FP8 版本</a><div class="why"><span class="tag t-api">含 API</span><span>Colab G4 自部署 serve Qwen4-35B FP8，帖内直发 API key，baseurl 为 llm.flashspec.de/v1，key 明文见原帖。</span></div></div></li>
+<li data-audience="linuxdo"><div><a href="#p7">aws-quick 反代的 opus5.5 预计可蹬 50 亿</a><div class="why"><span class="tag t-hot">限时</span><span>quick2.aibox.sbs，Linux.do 授权自助领 key，额度先到先得。</span></div></div></li>
+<li data-audience="linuxdo"><div><a href="#p66">Zelwyn 公益站生日免费模型</a><div class="why"><span class="tag t-hot">限时</span><span>今日免费：claude-opus-5-5、claude-fable-5-2、Kimi-K3.1-Pro、gpt-6.2-sol、gpt-6.2-astra、FW-GLM-5.3、claude-sonnet-5-5。</span></div></div></li>
+<li data-audience="all"><div><a href="#p70">HK 注册 muse + 免费 1B token</a><div class="why"><span class="tag t-hot">限时</span><span>兑换码 TRZE60；新注册 48 小时内兑换，不过期。</span></div></div></li>
+<li data-audience="all"><div><a href="#p76">muse 登录香港：邀请码各得 10 亿词元</a><div class="why"><span class="tag t-hot">限时</span><span>muse 已向香港开放，港区 Gmail 可直接登录；邀请码 09EEQZ，双方 48 小时内兑现各得 10 亿词元。</span></div></div></li>
+<li data-audience="all"><div><a href="#p2">谷歌 2.89$ Ultra 开杀了？</a><div class="why"><span class="tag t-hot">限时</span><span>多名回复称今天很多 2.89 刀 20x 掉了，有人正价重开、有人订阅掉了但没封号。</span></div></div></li>
+<li data-audience="all"><div><a href="#p36">反重力今天突然要验证</a><div class="why"><span class="tag t-hot">限时</span><span>点「前往验证」没反应，多人同样问题。</span></div></div></li>
+<li data-audience="all"><div><a href="#p110">64M 小鸡一键装 sing-box VLESS + Reality，附一键脚本</a><div class="why"><span class="tag t-hot">限时</span><span>64M 小鸡（德国 OVH，Alpine + Podman）一键装 sing-box VLESS + Reality，附踩坑复盘与一键脚本；HY2 因母鸡不支持 UDP 转发跑不起来。</span></div></div></li>
+<li data-audience="all"><div><a href="#p111">免费接码网站（持续更新...）</a><div class="why"><span class="tag t-hot">限时</span><span>免费接码网站合集，共 16 个站；11 月 12 日旧帖，今日因新回复被推。</span></div></div></li>
+</ol>
+</section>
 <section class="catsec" id="cat-free" data-cat="free" data-count="35" data-name="免费额度 · 公益站">
-<h2><span class="no">1</span>免费额度 · 公益站（35 条）<a class="onlycat" data-cat="free" href="cat-free.html#2026-12-10">只看此类</a></h2>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331801">阿里百炼的 TokenPlan</a></h3>
-<p>直发 key（帖内领取），额度总量 45000、已用 7301.36，今日 00:00 已重置，帖内未列可用模型。</p>
-<p class="caution"><b>注意：</b>该 key 当日已被重测确认失效（见状态追踪），不用试了。</p>
-<div class="apibox">
-<div class="apirow"><span class="k">baseurl</span><code>https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1</code><button type="button" class="copybtn" data-copy="https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1">复制</button></div>
-<div class="apirow"><span class="k">apikey</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
+<h2><span class="dot d-free"></span>免费额度 · 公益站<span class="cnt">35 条</span><a class="onlycat" data-cat="free" href="cat-free.html#2026-12-10">只看此类</a></h2>
+<article class="pick" id="p1" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span><span class="tag t-stale">API 已失效</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://linux.do/t/topic/3331801">阿里百炼的 TokenPlan</a></h3>
+<p class="sum">直发 key（帖内领取），额度总量 45000、已用 7301.36，今日 00:00 已重置，帖内未列可用模型。</p>
+<p class="caution"><b>注意</b><span>该 key 当日已被重测确认失效（见状态追踪），不用试了。</span></p>
+<div class="apibox v-dead">
+<div class="apihead"><span>公益 API</span><span class="vpill">已失效</span></div>
+<div class="apirow"><span class="k">Base URL</span><code>https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1</code><button type="button" class="copybtn" data-copy="https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1">复制</button></div>
+<div class="apirow"><span class="k">API Key</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
 <p class="apiinfo">备注：原帖为 base64，已解码；额度总量 45000、已用 7301.36（16.23%），2026-12-10 00:00 重置；帖内未列可用模型。 · 状态：已失效（测活未通过）</p>
 </div>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331706">自建 quick 反代分享，5000 刀 key</a></h3>
-<p>api.681346.xyz，key 经 LINUX DO CDK 领取（非直发 key），无模型/有效期说明。</p>
-<p class="caution"><b>注意：</b>有用户称三级打不开。</p>
+<article class="pick" id="p3" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3331706">自建 quick 反代分享，5000 刀 key</a></h3>
+<p class="sum">api.681346.xyz，key 经 LINUX DO CDK 领取（非直发 key），无模型/有效期说明。</p>
+<p class="caution"><b>注意</b><span>有用户称三级打不开。</span></p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3328409">公益推广中转站</a></h3>
-<p>apikey.casa，注册送 20、每日签到 20，CDK 经 cdk.linux.do 领取。</p>
+<article class="pick" id="p4" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3328409">公益推广中转站</a></h3>
+<p class="sum">apikey.casa，注册送 20、每日签到 20，CDK 经 cdk.linux.do 领取。</p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332242">codex dots 反代深夜福利</a></h3>
-<p>直发 key（帖内领取），baseurl 为 6657up.de5.net/v1，帖内未列可用模型；配套教程见 3325889。</p>
-<p class="caution"><b>注意：</b>楼主称随时没、已关闭注册；该 key 测活仍无结论（见状态追踪）。</p>
-<div class="apibox">
-<div class="apirow"><span class="k">baseurl</span><code>https://6657up.de5.net/v1</code><button type="button" class="copybtn" data-copy="https://6657up.de5.net/v1">复制</button></div>
-<div class="apirow"><span class="k">apikey</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
+<article class="pick" id="p5" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span><span class="tag t-api">含 API</span></div>
+<h3><a href="https://linux.do/t/topic/3332242">codex dots 反代深夜福利</a></h3>
+<p class="sum">直发 key（帖内领取），baseurl 为 6657up.de5.net/v1，帖内未列可用模型；配套教程见 3325889。</p>
+<p class="caution"><b>注意</b><span>楼主称随时没、已关闭注册；该 key 测活仍无结论（见状态追踪）。</span></p>
+<div class="apibox v-unverified">
+<div class="apihead"><span>公益 API</span><span class="vpill">未验证</span></div>
+<div class="apirow"><span class="k">Base URL</span><code>https://6657up.de5.net/v1</code><button type="button" class="copybtn" data-copy="https://6657up.de5.net/v1">复制</button></div>
+<div class="apirow"><span class="k">API Key</span><code>***</code><button type="button" class="copybtn" data-copy="***">复制</button></div>
 <p class="apiinfo">备注：楼主称随时没、已关闭注册，只能直接用此共享 key；教程 https://linux.do/t/topic/3325889（magpie+newapi）；帖内未列可用模型。 · 状态：未验证（测活未定论）</p>
 </div>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3330460">aws-quick 反代的 opus5.5 预计可蹬 50 亿</a></h3>
-<p>quick2.aibox.sbs，Linux.do 授权自助领 key，额度先到先得。</p>
-<p class="caution"><b>注意：</b>截止今天 12:00。</p>
+<article class="pick" id="p7" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://linux.do/t/topic/3330460">aws-quick 反代的 opus5.5 预计可蹬 50 亿</a></h3>
+<p class="sum">quick2.aibox.sbs，Linux.do 授权自助领 key，额度先到先得。</p>
+<p class="caution"><b>注意</b><span>截止今天 12:00。</span></p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332508">公益站再开 30 注册</a></h3>
-<p>7 天耗 50 亿 token，再开 30 个注册，注册码在 LD 士多领取。</p>
-<p class="caution"><b>注意：</b>部分模型可能涨价。</p>
+<article class="pick" id="p9" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3332508">公益站再开 30 注册</a></h3>
+<p class="sum">7 天耗 50 亿 token，再开 30 个注册，注册码在 LD 士多领取。</p>
+<p class="caution"><b>注意</b><span>部分模型可能涨价。</span></p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332783">深夜福利，codex dot api 反代</a></h3>
-<p>CDK 形式分享，cdk.linux.do 兑换领取。</p>
-<p class="caution"><b>注意：</b>单台甲骨文小鸡带宽有限。</p>
+<article class="pick" id="p15" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3332783">深夜福利，codex dot api 反代</a></h3>
+<p class="sum">CDK 形式分享，cdk.linux.do 兑换领取。</p>
+<p class="caution"><b>注意</b><span>单台甲骨文小鸡带宽有限。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3317822">MLH 黑客松白嫖 X Premium 一个月</a></h3>
-<p>报名签到免费领一个月，首月 0 美元。</p>
-<p class="caution"><b>注意：</b>之后 30 美元/月，注意续费。</p>
+<article class="pick" id="p38" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3317822">MLH 黑客松白嫖 X Premium 一个月</a></h3>
+<p class="sum">报名签到免费领一个月，首月 0 美元。</p>
+<p class="caution"><b>注意</b><span>之后 30 美元/月，注意续费。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333547">gpt-6.2-astra 无限额度</a></h3>
-<p>把需求发给 dot、让云端起 GPT-6.2-Astra 子代理 Max 思考，据称不消耗额度。</p>
-<p class="caution"><b>注意：</b>未经独立验证。</p>
+<article class="pick" id="p42" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3333547">gpt-6.2-astra 无限额度</a></h3>
+<p class="sum">把需求发给 dot、让云端起 GPT-6.2-Astra 子代理 Max 思考，据称不消耗额度。</p>
+<p class="caution"><b>注意</b><span>未经独立验证。</span></p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333332">EMBY 公益站-20 个邀请码</a></h3>
-<p>注册站 rt.ashangg.top。</p>
-<p class="caution"><b>注意：</b>24 小时不用回收重发；需自备 115 会员及 ck。</p>
+<article class="pick" id="p43" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3333332">EMBY 公益站-20 个邀请码</a></h3>
+<p class="sum">注册站 rt.ashangg.top。</p>
+<p class="caution"><b>注意</b><span>24 小时不用回收重发；需自备 115 会员及 ck。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121488">商汤小浣熊免费 3 亿 MiniMax-M4</a></h3>
-<p>注册+桌面+移动各 3000 积分共 9000，免费版每日 300 积分仅标准模型。</p>
+<article class="pick" id="p47" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121488">商汤小浣熊免费 3 亿 MiniMax-M4</a></h3>
+<p class="sum">注册+桌面+移动各 3000 积分共 9000，免费版每日 300 积分仅标准模型。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121492">Coarena 免费模型缩水，DeepSeek V4.1 Flash 仍可用</a></h3>
-<p>coarena.ai，仅谷歌邮箱注册自建 API Key；免费模型 ergo-1-0、deepseek-v4-1-flash-1017、gemini-3-8-flash、gpt-6-luna，每分钟 30 次、同时 2 个，每日 0 点重置。</p>
+<article class="pick" id="p48" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121492">Coarena 免费模型缩水，DeepSeek V4.1 Flash 仍可用</a></h3>
+<p class="sum">coarena.ai，仅谷歌邮箱注册自建 API Key；免费模型 ergo-1-0、deepseek-v4-1-flash-1017、gemini-3-8-flash、gpt-6-luna，每分钟 30 次、同时 2 个，每日 0 点重置。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121506">直接去注册 muse 用香港节点</a></h3>
-<p>香港节点直接注册成功；邀请码 F3Q607、FOSANZ、8PS6YA、8WU3BE。</p>
-<p class="caution"><b>注意：</b>刷 token 店铺链接未核实、不推荐。</p>
+<article class="pick" id="p50" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121506">直接去注册 muse 用香港节点</a></h3>
+<p class="sum">香港节点直接注册成功；邀请码 F3Q607、FOSANZ、8PS6YA、8WU3BE。</p>
+<p class="caution"><b>注意</b><span>刷 token 店铺链接未核实、不推荐。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121209">Umbrella 免费 AI 中转开放注册</a></h3>
-<p>来自团队的一份预览：免费层保留、未来可用能量兑换。</p>
-<p class="caution"><b>注意：</b>数据会匿名化后用于训练，隐私敏感者慎用。</p>
+<article class="pick" id="p51" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121209">Umbrella 免费 AI 中转开放注册</a></h3>
+<p class="sum">来自团队的一份预览：免费层保留、未来可用能量兑换。</p>
+<p class="caution"><b>注意</b><span>数据会匿名化后用于训练，隐私敏感者慎用。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/120755">分享下 opencode 免费额度的刷新方法</a></h3>
-<p>卸载重装+删本地数据+换 IP。</p>
-<p class="caution"><b>注意：</b>最新回复称已失效，存疑。</p>
+<article class="pick stale" id="p52" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-stale">可能已失效</span></div>
+<h3><a href="https://www.nodeloc.com/t/120755">分享下 opencode 免费额度的刷新方法</a></h3>
+<p class="sum">卸载重装+删本地数据+换 IP。</p>
+<p class="caution"><b>注意</b><span>最新回复称已失效，存疑。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121531">muse 开放香港地区注册 搞起来</a></h3>
-<p>回帖在问年龄验证怎么过。</p>
+<article class="pick" id="p60" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121531">muse 开放香港地区注册 搞起来</a></h3>
+<p class="sum">回帖在问年龄验证怎么过。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121540">CMSPRO 免费 AI 模型服务</a></h3>
-<p>CMSPRO 提供的免费 AI 模型服务。</p>
+<article class="pick" id="p65" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121540">CMSPRO 免费 AI 模型服务</a></h3>
+<p class="sum">CMSPRO 提供的免费 AI 模型服务。</p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334519">Zelwyn 公益站生日免费模型</a></h3>
-<p>今日免费：claude-opus-5-5、claude-fable-5-2、Kimi-K3.1-Pro、gpt-6.2-sol、gpt-6.2-astra、FW-GLM-5.3、claude-sonnet-5-5。</p>
-<p class="caution"><b>注意：</b>有回复称登录回调有问题。</p>
+<article class="pick" id="p66" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://linux.do/t/topic/3334519">Zelwyn 公益站生日免费模型</a></h3>
+<p class="sum">今日免费：claude-opus-5-5、claude-fable-5-2、Kimi-K3.1-Pro、gpt-6.2-sol、gpt-6.2-astra、FW-GLM-5.3、claude-sonnet-5-5。</p>
+<p class="caution"><b>注意</b><span>有回复称登录回调有问题。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121553">HK 注册 muse + 免费 1B token</a></h3>
-<p>兑换码 TRZE60；新注册 48 小时内兑换，不过期。</p>
+<article class="pick" id="p70" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/121553">HK 注册 muse + 免费 1B token</a></h3>
+<p class="sum">兑换码 TRZE60；新注册 48 小时内兑换，不过期。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121327">Particle-1 无限使用</a></h3>
-<p>需 docker 刷广告；仅确认文字聊天可用。</p>
+<article class="pick" id="p71" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121327">Particle-1 无限使用</a></h3>
+<p class="sum">需 docker 刷广告；仅确认文字聊天可用。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334805">Magpie 反代免费用 Opus 5.5</a></h3>
-<p>Magpie 反代 croli.net 的 Opus 5.5，附截图教程。</p>
-<p class="caution"><b>注意：</b>回复称次日就封号，寿命存疑。</p>
+<article class="pick" id="p73" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334805">Magpie 反代免费用 Opus 5.5</a></h3>
+<p class="sum">Magpie 反代 croli.net 的 Opus 5.5，附截图教程。</p>
+<p class="caution"><b>注意</b><span>回复称次日就封号，寿命存疑。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121568">muse 登录香港：邀请码各得 10 亿词元</a></h3>
-<p>muse 已向香港开放，港区 Gmail 可直接登录；邀请码 09EEQZ，双方 48 小时内兑现各得 10 亿词元。</p>
+<article class="pick" id="p76" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/121568">muse 登录香港：邀请码各得 10 亿词元</a></h3>
+<p class="sum">muse 已向香港开放，港区 Gmail 可直接登录；邀请码 09EEQZ，双方 48 小时内兑现各得 10 亿词元。</p>
 </article>
-<article class="pick" data-audience="nodeloc">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121542">GameArtAI 公益 gpt-6.2-astra</a></h3>
-<p>注册送 50、每日签到 +50；仅 /v1/responses 且仅限编程。</p>
-<p class="caution"><b>注意：</b>站方声明请求会被完整记录上传、可能用于训练，别提交隐私和代码。</p>
+<article class="pick" id="p77" data-audience="nodeloc">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-aud">N站专享</span></div>
+<h3><a href="https://www.nodeloc.com/t/121542">GameArtAI 公益 gpt-6.2-astra</a></h3>
+<p class="sum">注册送 50、每日签到 +50；仅 /v1/responses 且仅限编程。</p>
+<p class="caution"><b>注意</b><span>站方声明请求会被完整记录上传、可能用于训练，别提交隐私和代码。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3335736">新加坡版 WorkBuddy 免费用 Claude</a></h3>
-<p>可用 Claude Opus 5.5 / 6.2 Astra：注册送 4000 积分、每日免费 1000，签到加对话可得 300；100 积分 = 1 美元。</p>
+<article class="pick" id="p81" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3335736">新加坡版 WorkBuddy 免费用 Claude</a></h3>
+<p class="sum">可用 Claude Opus 5.5 / 6.2 Astra：注册送 4000 积分、每日免费 1000，签到加对话可得 300；100 积分 = 1 美元。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121589">WorkBuddy（croli.net）免费用 Claude Opus 5.5</a></h3>
-<p>注册送 3600 积分、每日签到 + 对话 300；100 积分 = 1 美元，需自己注册领取。</p>
-<p class="caution"><b>注意：</b>已基本失效：新注册已被限制、Google 注册失败，目前只有 350 积分。</p>
+<article class="pick" id="p86" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121589">WorkBuddy（croli.net）免费用 Claude Opus 5.5</a></h3>
+<p class="sum">注册送 3600 积分、每日签到 + 对话 300；100 积分 = 1 美元，需自己注册领取。</p>
+<p class="caution"><b>注意</b><span>已基本失效：新注册已被限制、Google 注册失败，目前只有 350 积分。</span></p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336592">Claude 官 key 福利（续帖）</a></h3>
-<p>限制：禁代理 / CDN、禁转卖、禁 AI 编程工具、禁共享、每人限领 2 个、禁滥用。</p>
-<p class="caution"><b>注意：</b>正文只写「hub 站搜新一」，没给站点地址和 key，领取方式不明；不入台账。</p>
+<article class="pick" id="p89" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3336592">Claude 官 key 福利（续帖）</a></h3>
+<p class="sum">限制：禁代理 / CDN、禁转卖、禁 AI 编程工具、禁共享、每人限领 2 个、禁滥用。</p>
+<p class="caution"><b>注意</b><span>正文只写「hub 站搜新一」，没给站点地址和 key，领取方式不明；不入台账。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121598">muse 注册秘诀：RedBull au eSIM</a></h3>
-<p>用 RedBull au eSIM 流量注册 muse ai 成功；邀请码 1157XE，注册后在设置 → 通用 → 兑换码处兑换可得 10B token。</p>
-<p class="caution"><b>注意：</b>正文很短、无详细步骤，有回复称会卡住。</p>
+<article class="pick" id="p92" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121598">muse 注册秘诀：RedBull au eSIM</a></h3>
+<p class="sum">用 RedBull au eSIM 流量注册 muse ai 成功；邀请码 1157XE，注册后在设置 → 通用 → 兑换码处兑换可得 10B token。</p>
+<p class="caution"><b>注意</b><span>正文很短、无详细步骤，有回复称会卡住。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337331">Gemini 出 Team 了</a></h3>
-<p>Gemini Team Standard 新用户 0 元试用 30 天、5 个席位，入口 enterprise.gemini.google.com。</p>
+<article class="pick" id="p93" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337331">Gemini 出 Team 了</a></h3>
+<p class="sum">Gemini Team Standard 新用户 0 元试用 30 天、5 个席位，入口 enterprise.gemini.google.com。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336927">豆包免费六个月会员已到账</a></h3>
-<p>豆包教师专属会员 6 个月已到账，含 Seedance 视频生成 1 万额度。</p>
-<p class="caution"><b>注意：</b>限教师：入口为豆包教师工作台·教师专属会员。</p>
+<article class="pick" id="p94" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3336927">豆包免费六个月会员已到账</a></h3>
+<p class="sum">豆包教师专属会员 6 个月已到账，含 Seedance 视频生成 1 万额度。</p>
+<p class="caution"><b>注意</b><span>限教师：入口为豆包教师工作台·教师专属会员。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121391">有什么方法能获取免费的eSIM吗？</a></h3>
-<p>免费 eSIM 获取方法：jetpac eterna 每年可领 4 次、每次 100M；travelgoogoo 绑 Visa 卡验证 $1。</p>
+<article class="pick" id="p100" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121391">有什么方法能获取免费的eSIM吗？</a></h3>
+<p class="sum">免费 eSIM 获取方法：jetpac eterna 每年可领 4 次、每次 100M；travelgoogoo 绑 Visa 卡验证 $1。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337414">Google gemini 出team business了，免费30天5席位</a></h3>
-<p>Gemini Team Standard 新用户 0 元试用 30 天、5 个席位。</p>
-<p class="caution"><b>注意：</b>回复称不能用反重力；部分账号在等待列表；试用结束记得取消。</p>
+<article class="pick" id="p102" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337414">Google gemini 出team business了，免费30天5席位</a></h3>
+<p class="sum">Gemini Team Standard 新用户 0 元试用 30 天、5 个席位。</p>
+<p class="caution"><b>注意</b><span>回复称不能用反重力；部分账号在等待列表；试用结束记得取消。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336014">电信用户可以在星辰超级智能体官方平台免费领4 核 8G Windows 云电脑</a></h3>
-<p>星辰超级智能体官方平台免费领 4 核 8G Windows 云电脑，140G 硬盘，点页面右上角即可开通。</p>
-<p class="caution"><b>注意：</b>回复称约 1 小时自动关机，需保活；非电信用户据称也可注册。</p>
+<article class="pick" id="p103" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3336014">电信用户可以在星辰超级智能体官方平台免费领4 核 8G Windows 云电脑</a></h3>
+<p class="sum">星辰超级智能体官方平台免费领 4 核 8G Windows 云电脑，140G 硬盘，点页面右上角即可开通。</p>
+<p class="caution"><b>注意</b><span>回复称约 1 小时自动关机，需保活；非电信用户据称也可注册。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337191">实测：Muse 现在很好注册了，无需任何认证，香港节点 1 分钟成功</a></h3>
-<p>Muse 香港节点 1 分钟注册成功，无需任何认证；帖内附 NodeLoc 121603 提示：遇等待切 JP 节点，兑换码 GCFWS7 领 10 亿词元。</p>
-<p class="caution"><b>注意：</b>回复称部分邮箱与节点注册失败，宽松状态不知能持续多久。</p>
+<article class="pick" id="p104" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337191">实测：Muse 现在很好注册了，无需任何认证，香港节点 1 分钟成功</a></h3>
+<p class="sum">Muse 香港节点 1 分钟注册成功，无需任何认证；帖内附 NodeLoc 121603 提示：遇等待切 JP 节点，兑换码 GCFWS7 领 10 亿词元。</p>
+<p class="caution"><b>注意</b><span>回复称部分邮箱与节点注册失败，宽松状态不知能持续多久。</span></p>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333689"> Colab G4 自部署 serve Qwen4-35B FP8 版本</a></h3>
-<p>Colab G4 自部署 serve Qwen4-35B FP8，帖内直发 API key，baseurl 为 llm.flashspec.de/v1，key 明文见原帖。</p>
-<p class="caution"><b>注意：</b>测活未定论：L1 /models 与 L2 流式均超时，下轮重测；未入账、未记 rejected。</p>
-<div class="apibox">
-<div class="apirow"><span class="k">baseurl</span><code>https://llm.flashspec.de/v1</code><button type="button" class="copybtn" data-copy="https://llm.flashspec.de/v1">复制</button></div>
-<div class="apirow"><span class="k">apikey</span><code>sk-flashspec-ld24h-b8a58814bf4d5f43</code><button type="button" class="copybtn" data-copy="sk-flashspec-ld24h-b8a58814bf4d5f43">复制</button></div>
+<article class="pick" id="p106" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span><span class="tag t-api">含 API</span></div>
+<h3><a href="https://linux.do/t/topic/3333689"> Colab G4 自部署 serve Qwen4-35B FP8 版本</a></h3>
+<p class="sum">Colab G4 自部署 serve Qwen4-35B FP8，帖内直发 API key，baseurl 为 llm.flashspec.de/v1，key 明文见原帖。</p>
+<p class="caution"><b>注意</b><span>测活未定论：L1 /models 与 L2 流式均超时，下轮重测；未入账、未记 rejected。</span></p>
+<div class="apibox v-unverified">
+<div class="apihead"><span>公益 API</span><span class="vpill">未验证</span></div>
+<div class="apirow"><span class="k">Base URL</span><code>https://llm.flashspec.de/v1</code><button type="button" class="copybtn" data-copy="https://llm.flashspec.de/v1">复制</button></div>
+<div class="apirow"><span class="k">API Key</span><code>sk-flashspec-ld24h-b8a58814bf4d5f43</code><button type="button" class="copybtn" data-copy="sk-flashspec-ld24h-b8a58814bf4d5f43">复制</button></div>
 <p class="apiinfo">模型：qwen4-35b-a3b-fp8 · 备注：linux.do 3333689，2026-12-10 10:10 发帖；原帖 key 为 base64，已解码。作者称 Google Ultra 赠送 G4 自部署，速度 200-300 tok/s；有效期/额度帖内未说明。2026-12-12 帖内 Day 2 更新：512k · 状态：未验证（测活未定论）</p>
 </div>
 </article>
-<article class="pick" data-audience="linuxdo">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336791">5ldc 的大肥鱼口粮</a></h3>
-<p>5ldc 的大肥鱼口粮补货：百度逆向 DeepSeek 口粮，几亿额度，5 LDC 在 cdk.linux.do 兑换。</p>
-<p class="caution"><b>注意：</b>14 号过期。</p>
+<article class="pick" id="p107" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3336791">5ldc 的大肥鱼口粮</a></h3>
+<p class="sum">5ldc 的大肥鱼口粮补货：百度逆向 DeepSeek 口粮，几亿额度，5 LDC 在 cdk.linux.do 兑换。</p>
+<p class="caution"><b>注意</b><span>14 号过期。</span></p>
 </article>
 </section>
 <section class="catsec" id="cat-subs" data-cat="subs" data-count="29" data-name="订阅 · 账号 · 额度">
-<h2><span class="no">2</span>订阅 · 账号 · 额度（29 条）<a class="onlycat" data-cat="subs" href="cat-subs.html#2026-12-10">只看此类</a></h2>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331603">谷歌 2.89$ Ultra 开杀了？</a></h3>
-<p>多名回复称今天很多 2.89 刀 20x 掉了，有人正价重开、有人订阅掉了但没封号。</p>
+<h2><span class="dot d-subs"></span>订阅 · 账号 · 额度<span class="cnt">29 条</span><a class="onlycat" data-cat="subs" href="cat-subs.html#2026-12-10">只看此类</a></h2>
+<article class="pick" id="p2" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://linux.do/t/topic/3331603">谷歌 2.89$ Ultra 开杀了？</a></h3>
+<p class="sum">多名回复称今天很多 2.89 刀 20x 掉了，有人正价重开、有人订阅掉了但没封号。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332723">你们的土区 3 折都掉了吗</a></h3>
-<p>0 刀/3 刀「挡刀」号没了，两台土区 Ultra 2949 被退款/移除。</p>
+<article class="pick" id="p10" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332723">你们的土区 3 折都掉了吗</a></h3>
+<p class="sum">0 刀/3 刀「挡刀」号没了，两台土区 Ultra 2949 被退款/移除。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332640">magpie 接出的 gemini 被封掉了反重力</a></h3>
-<p>magpie 接出来的 gemini 在 T3 code 里用被封反重力，反代「露头就秒」，实战避坑。</p>
+<article class="pick" id="p11" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332640">magpie 接出的 gemini 被封掉了反重力</a></h3>
+<p class="sum">magpie 接出来的 gemini 在 T3 code 里用被封反重力，反代「露头就秒」，实战避坑。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332665">咕咕嘎嘎也开始在 antigravity 中搞 kyc 了吗</a></h3>
-<p>使用中途突然弹验证，可选短信或人脸。</p>
+<article class="pick" id="p12" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332665">咕咕嘎嘎也开始在 antigravity 中搞 kyc 了吗</a></h3>
+<p class="sum">使用中途突然弹验证，可选短信或人脸。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332789">微软 AZ 学生认证终于过了</a></h3>
-<p>GitHub 学生认证后注册 Azure 学生版，印尼中部出站前 100GB 免费，AI 推荐印尼流量。</p>
+<article class="pick" id="p16" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332789">微软 AZ 学生认证终于过了</a></h3>
+<p class="sum">GitHub 学生认证后注册 Azure 学生版，印尼中部出站前 100GB 免费，AI 推荐印尼流量。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332718">GPT 两天挂了两个号</a></h3>
-<p>Magpie 挂号复盘，换出口后两天封两号。</p>
+<article class="pick" id="p17" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332718">GPT 两天挂了两个号</a></h3>
+<p class="sum">Magpie 挂号复盘，换出口后两天封两号。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332697">家庭共享反重力被封号拿出来共享直接封了</a></h3>
-<p>已封号共享出去会连累共享方，退出家庭组后恢复。</p>
+<article class="pick" id="p18" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332697">家庭共享反重力被封号拿出来共享直接封了</a></h3>
+<p class="sum">已封号共享出去会连累共享方，退出家庭组后恢复。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332852">Gemini AI Ultra Plan 现已支持第三方 Agent 使用</a></h3>
-<p>30 天试点至 2027-01-09，额度与 Antigravity 池分开，仅主账号。</p>
+<article class="pick" id="p19" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332852">Gemini AI Ultra Plan 现已支持第三方 Agent 使用</a></h3>
+<p class="sum">30 天试点至 2027-01-09，额度与 Antigravity 池分开，仅主账号。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332848">Antigravity 掉登陆、要求验证、并验证成功的经历</a></h3>
-<p>短信收不到，改手机扫码验证成功。</p>
+<article class="pick" id="p22" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332848">Antigravity 掉登陆、要求验证、并验证成功的经历</a></h3>
+<p class="sum">短信收不到，改手机扫码验证成功。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332860">反重力 Pro 套餐的 Claude 额度少得可怜</a></h3>
-<p>实测用量 $2.49 即触 5 小时上限，7 天用了 50%。</p>
+<article class="pick" id="p25" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332860">反重力 Pro 套餐的 Claude 额度少得可怜</a></h3>
+<p class="sum">实测用量 $2.49 即触 5 小时上限，7 天用了 50%。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332910">反重力支持在三方 Hermes 中使用了</a></h3>
-<p>Ultra 订阅、独立额度，试点一个月，有白名单。</p>
+<article class="pick" id="p26" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332910">反重力支持在三方 Hermes 中使用了</a></h3>
+<p class="sum">Ultra 订阅、独立额度，试点一个月，有白名单。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332911">反重力弹身份验证，jio 渠道不建议扫脸</a></h3>
-<p>Jio 渠道扫脸通过后订阅立即被取消。</p>
+<article class="pick" id="p29" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332911">反重力弹身份验证，jio 渠道不建议扫脸</a></h3>
+<p class="sum">Jio 渠道扫脸通过后订阅立即被取消。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332884">[gemini ultra 支持第三方客户端] 配置&amp;步骤分享</a></h3>
-<p>Pi 升最新版，pi auth login google-ai-ultra 授权，模型 carbon/neon/hydrogen + 3.5-flash-lite。</p>
+<article class="pick" id="p35" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332884">[gemini ultra 支持第三方客户端] 配置&amp;步骤分享</a></h3>
+<p class="sum">Pi 升最新版，pi auth login google-ai-ultra 授权，模型 carbon/neon/hydrogen + 3.5-flash-lite。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333169">反重力今天突然要验证</a></h3>
-<p>点「前往验证」没反应，多人同样问题。</p>
+<article class="pick" id="p36" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://linux.do/t/topic/3333169">反重力今天突然要验证</a></h3>
+<p class="sum">点「前往验证」没反应，多人同样问题。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333075">Google AI Ultra 开放 7 款第三方 Agent，还送独立额度！</a></h3>
-<p>7 款第三方 Agent 可用 Gemini 4 系列 4 个模型，额度独立。</p>
-<p class="caution"><b>注意：</b>楼主自述部分链接由 AI 帮忙找，需自行核对。</p>
+<article class="pick" id="p41" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3333075">Google AI Ultra 开放 7 款第三方 Agent，还送独立额度！</a></h3>
+<p class="sum">7 款第三方 Agent 可用 Gemini 4 系列 4 个模型，额度独立。</p>
+<p class="caution"><b>注意</b><span>楼主自述部分链接由 AI 帮忙找，需自行核对。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331032">美区免费 pro 转日区的一些实践</a></h3>
-<p>删除非日区付款资料、退款后走日区学生认证，720 日元约 30.02 元冻结。</p>
+<article class="pick" id="p45" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3331032">美区免费 pro 转日区的一些实践</a></h3>
+<p class="sum">删除非日区付款资料、退款后走日区学生认证，720 日元约 30.02 元冻结。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121510">Claude 被封后的五套平替方案</a></h3>
-<p>Mac mini / 成品 Pro 号 / 自建 VPS+礼品卡内购 / 含 Opus 5.5 的 Agent / 国产全家桶+Magpie。</p>
+<article class="pick" id="p53" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121510">Claude 被封后的五套平替方案</a></h3>
+<p class="sum">Mac mini / 成品 Pro 号 / 自建 VPS+礼品卡内购 / 含 Opus 5.5 的 Agent / 国产全家桶+Magpie。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334058">Google Ultra 各地区正价比价</a></h3>
-<p>Google Ultra 在各地区的价格对比。</p>
+<article class="pick" id="p61" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334058">Google Ultra 各地区正价比价</a></h3>
+<p class="sum">Google Ultra 在各地区的价格对比。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334183">ChatGPT dots 额度判断</a></h3>
-<p>ChatGPT dots 额度的判断方法。</p>
+<article class="pick" id="p62" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334183">ChatGPT dots 额度判断</a></h3>
+<p class="sum">ChatGPT dots 额度的判断方法。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333780">Google AI Ultra 家庭组用不了赠送额度</a></h3>
-<p>实测家庭组共享号无法用赠送额度接 OpenCode；赠金、Colab 只有主号可用。</p>
+<article class="pick" id="p75" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3333780">Google AI Ultra 家庭组用不了赠送额度</a></h3>
+<p class="sum">实测家庭组共享号无法用赠送额度接 OpenCode；赠金、Colab 只有主号可用。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3335018">Codex dots 无限 Astra 6.2 已拉闸</a></h3>
-<p>子代理显示 429、余额清零，主帖标题已改「已拉闸」；早上推过的 3325889 教程已失效。</p>
+<article class="pick stale" id="p78" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-stale">可能已失效</span></div>
+<h3><a href="https://linux.do/t/topic/3335018">Codex dots 无限 Astra 6.2 已拉闸</a></h3>
+<p class="sum">子代理显示 429、余额清零，主帖标题已改「已拉闸」；早上推过的 3325889 教程已失效。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3321081">国内正规 token plan 讨论</a></h3>
-<p>火山方舟 Coding Plan 新用户 49.9 元用 200 档；DeepSeek V4.1 Flash 实际接近 20 亿 token。</p>
+<article class="pick" id="p80" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3321081">国内正规 token plan 讨论</a></h3>
+<p class="sum">火山方舟 Coding Plan 新用户 49.9 元用 200 档；DeepSeek V4.1 Flash 实际接近 20 亿 token。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336026">team 母号价格大跳水</a></h3>
-<p>成品母号两三块一个：TG 群 1–2 元、其他渠道 3–6 元；讲清一卡多绑与资格号 / 成品母号的区别。</p>
-<p class="caution"><b>注意：</b>别再高价接盘。</p>
+<article class="pick" id="p84" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3336026">team 母号价格大跳水</a></h3>
+<p class="sum">成品母号两三块一个：TG 群 1–2 元、其他渠道 3–6 元；讲清一卡多绑与资格号 / 成品母号的区别。</p>
+<p class="caution"><b>注意</b><span>别再高价接盘。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336355">Android 谷歌扫码验证最稳办法</a></h3>
-<p>Google 框架 + Play 商店装 Google App 扫码，可跳过框架验证。</p>
+<article class="pick" id="p85" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3336355">Android 谷歌扫码验证最稳办法</a></h3>
+<p class="sum">Google 框架 + Play 商店装 Google App 扫码，可跳过框架验证。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121595">Claude Code 别中途乱切节点</a></h3>
-<p>Claude Code v2.1.340 新增网关审计日志（每次请求记录 IP / 设备），频繁换 IP 或同设备多账号切换可能被识别。</p>
-<p class="caution"><b>注意：</b>帖中引述 TonePerfect 创始人 3 个付费账号同日被永久封禁的案例，为楼主引述、未经核实。</p>
+<article class="pick" id="p91" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121595">Claude Code 别中途乱切节点</a></h3>
+<p class="sum">Claude Code v2.1.340 新增网关审计日志（每次请求记录 IP / 设备），频繁换 IP 或同设备多账号切换可能被识别。</p>
+<p class="caution"><b>注意</b><span>帖中引述 TonePerfect 创始人 3 个付费账号同日被永久封禁的案例，为楼主引述、未经核实。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337599">Google Ai Ultra订阅可以在Pi和Opencode等等七种harness里面用了</a></h3>
-<p>Google AI Ultra 订阅可在 Pi、OpenCode 等 7 种 harness 里用，7 个共享月度额度、30 天测试，与 Antigravity 额度不共享。</p>
-<p class="caution"><b>注意：</b>Ultra 限定，Pro 用不上；回复称额度不多，有人几小时就用完了，晚上报错较多。</p>
+<article class="pick" id="p97" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337599">Google Ai Ultra订阅可以在Pi和Opencode等等七种harness里面用了</a></h3>
+<p class="sum">Google AI Ultra 订阅可在 Pi、OpenCode 等 7 种 harness 里用，7 个共享月度额度、30 天测试，与 Antigravity 额度不共享。</p>
+<p class="caution"><b>注意</b><span>Ultra 限定，Pro 用不上；回复称额度不多，有人几小时就用完了，晚上报错较多。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337265">Google one福利4.99刀一个月</a></h3>
-<p>Google One AI Pro 约 $4.99/月，阿根廷比索含税约 $4.92，需新账号绑阿根廷区支付资料。</p>
-<p class="caution"><b>注意：</b>需新账号；价格看号，有人刷出 1.99 刀、有人只有原价。</p>
+<article class="pick" id="p99" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337265">Google one福利4.99刀一个月</a></h3>
+<p class="sum">Google One AI Pro 约 $4.99/月，阿根廷比索含税约 $4.92，需新账号绑阿根廷区支付资料。</p>
+<p class="caution"><b>注意</b><span>需新账号；价格看号，有人刷出 1.99 刀、有人只有原价。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337919">Gemini Ultra用户可以在opencode等免费使用gemini模型，不影响反重力额度</a></h3>
-<p>Gemini Ultra 用户可在 opencode 等工具里免费调用 Gemini 模型，不占反重力额度；回复称月额度约 200 刀。</p>
-<p class="caution"><b>注意：</b>仅 Ultra 可用，Pro 暂不能用；回复称缓存低、额度消耗快。</p>
+<article class="pick" id="p101" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337919">Gemini Ultra用户可以在opencode等免费使用gemini模型，不影响反重力额度</a></h3>
+<p class="sum">Gemini Ultra 用户可在 opencode 等工具里免费调用 Gemini 模型，不占反重力额度；回复称月额度约 200 刀。</p>
+<p class="caution"><b>注意</b><span>仅 Ultra 可用，Pro 暂不能用；回复称缓存低、额度消耗快。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3338038">为啥看很多Claude教程都要把本地时区改了还要改语言？Gemini说没有价值</a></h3>
-<p>实战讨论：很多 Claude 教程让改本地时区与语言，Gemini 称没有价值，帖内讨论这样做是否值得。</p>
+<article class="pick" id="p109" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3338038">为啥看很多Claude教程都要把本地时区改了还要改语言？Gemini说没有价值</a></h3>
+<p class="sum">实战讨论：很多 Claude 教程让改本地时区与语言，Gemini 称没有价值，帖内讨论这样做是否值得。</p>
 </article>
 </section>
 <section class="catsec" id="cat-models" data-cat="models" data-count="13" data-name="模型动态">
-<h2><span class="no">3</span>模型动态（13 条）<a class="onlycat" data-cat="models" href="cat-models.html#2026-12-10">只看此类</a></h2>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332746">视频模型有白嫖的渠道吗？</a></h3>
-<p>回复汇总：Agnes 免费邮箱注册、虾蹬公益站、闲置 Muse 账号生成视频。</p>
+<h2><span class="dot d-models"></span>模型动态<span class="cnt">13 条</span><a class="onlycat" data-cat="models" href="cat-models.html#2026-12-10">只看此类</a></h2>
+<article class="pick" id="p21" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332746">视频模型有白嫖的渠道吗？</a></h3>
+<p class="sum">回复汇总：Agnes 免费邮箱注册、虾蹬公益站、闲置 Muse 账号生成视频。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332010">还在上学的不建议使用 AI</a></h3>
-<p>约 100 回复、2.6k 浏览的 AI 使用反思讨论。</p>
+<article class="pick" id="p24" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332010">还在上学的不建议使用 AI</a></h3>
+<p class="sum">约 100 回复、2.6k 浏览的 AI 使用反思讨论。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332897">ideogram-4.6-dev 在 HF 开放了权重</a></h3>
-<p>93 亿参数生图编辑模型，24GB 显存可跑。</p>
+<article class="pick" id="p28" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332897">ideogram-4.6-dev 在 HF 开放了权重</a></h3>
+<p class="sum">93 亿参数生图编辑模型，24GB 显存可跑。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332899">Dot 也有自己的邮箱了，速速开通</a></h3>
-<p>ChatGPT 的 Dot 新增 dotmail 邮箱，设置中开通。</p>
+<article class="pick" id="p30" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332899">Dot 也有自己的邮箱了，速速开通</a></h3>
+<p class="sum">ChatGPT 的 Dot 新增 dotmail 邮箱，设置中开通。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332963">CIA 向美国公司提供中国 AI 竞争对手情报</a></h3>
-<p>转载 NYT/WaPo，AI 行业动态。</p>
+<article class="pick" id="p32" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332963">CIA 向美国公司提供中国 AI 竞争对手情报</a></h3>
+<p class="sum">转载 NYT/WaPo，AI 行业动态。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332961">OpenAI 在 ChatGPT 中上线新的干预机制</a></h3>
-<p>情境感知、自动警告、终止对话、限制账户，与 Moonshot 合作。</p>
+<article class="pick" id="p33" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332961">OpenAI 在 ChatGPT 中上线新的干预机制</a></h3>
+<p class="sum">情境感知、自动警告、终止对话、限制账户，与 Moonshot 合作。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332904">muse 上架台湾</a></h3>
-<p>12 月 10 日凌晨上架台湾 App Store / Google Play。</p>
+<article class="pick" id="p34" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332904">muse 上架台湾</a></h3>
+<p class="sum">12 月 10 日凌晨上架台湾 App Store / Google Play。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121516">狐狸晨报 · 第 40 期</a></h3>
-<p>资讯聚合：谷歌企业版 Gemini 智能体、Anthropic 禁 Claude 破解密码学、博通 AI 芯片收入 +245% 等。</p>
+<article class="pick" id="p57" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121516">狐狸晨报 · 第 40 期</a></h3>
+<p class="sum">资讯聚合：谷歌企业版 Gemini 智能体、Anthropic 禁 Claude 破解密码学、博通 AI 芯片收入 +245% 等。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334153">御三家使用心得</a></h3>
-<p>「御三家」模型的使用心得分享。</p>
+<article class="pick" id="p63" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334153">御三家使用心得</a></h3>
+<p class="sum">「御三家」模型的使用心得分享。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334329">Qwen 4 Air GitHub 泄露</a></h3>
-<p>Qwen 4 Air 在 GitHub 泄露，OPCBench 80.11。</p>
+<article class="pick" id="p67" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334329">Qwen 4 Air GitHub 泄露</a></h3>
+<p class="sum">Qwen 4 Air 在 GitHub 泄露，OPCBench 80.11。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3335414">Codex 做视频的新大陆</a></h3>
-<p>gpt-6.2 sol max + Swift 一轮直出视频，借用 X 上 VeknQAQ 的提示词。</p>
-<p class="caution"><b>注意：</b>楼主未贴提示词原文。</p>
+<article class="pick" id="p82" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3335414">Codex 做视频的新大陆</a></h3>
+<p class="sum">gpt-6.2 sol max + Swift 一轮直出视频，借用 X 上 VeknQAQ 的提示词。</p>
+<p class="caution"><b>注意</b><span>楼主未贴提示词原文。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337630">晚点：Kimi 将发首款 Flash 模型，能用国产芯片推理</a></h3>
-<p>月之暗面近期将发布首款 Flash 模型，已有体验版，能用国产芯片推理；帖内附 K2/K3 下线与 K2 Thinking 付费计划。</p>
+<article class="pick" id="p96" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337630">晚点：Kimi 将发首款 Flash 模型，能用国产芯片推理</a></h3>
+<p class="sum">月之暗面近期将发布首款 Flash 模型，已有体验版，能用国产芯片推理；帖内附 K2/K3 下线与 K2 Thinking 付费计划。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337675">Qwen SVG：首次尝试以纯代码形式统一视觉、语言和音频生成</a></h3>
-<p>Qwen SVG 首次尝试以纯代码形式统一视觉、语言和音频生成：视觉以码绘形、语言以码书文、音频以码传声。</p>
+<article class="pick" id="p108" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337675">Qwen SVG：首次尝试以纯代码形式统一视觉、语言和音频生成</a></h3>
+<p class="sum">Qwen SVG 首次尝试以纯代码形式统一视觉、语言和音频生成：视觉以码绘形、语言以码书文、音频以码传声。</p>
 </article>
 </section>
 <section class="catsec" id="cat-tools" data-cat="tools" data-count="22" data-name="开源项目 · 工具">
-<h2><span class="no">4</span>开源项目 · 工具（22 条）<a class="onlycat" data-cat="tools" href="cat-tools.html#2026-12-10">只看此类</a></h2>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3331897">TransIME — Windows 中文整句英语输入法</a></h3>
-<p>[开源推广] Windows 中文整句英语输入法与英汉划词工具，MIT 开源 v0.1.0，全部由 Gemini 完成。</p>
+<h2><span class="dot d-tools"></span>开源项目 · 工具<span class="cnt">22 条</span><a class="onlycat" data-cat="tools" href="cat-tools.html#2026-12-10">只看此类</a></h2>
+<article class="pick" id="p8" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3331897">TransIME — Windows 中文整句英语输入法</a></h3>
+<p class="sum">[开源推广] Windows 中文整句英语输入法与英汉划词工具，MIT 开源 v0.1.0，全部由 Gemini 完成。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332678">opencode-codex-aeon-auth 二开增强版</a></h3>
-<p>独立网关、Web 后台、多号管理，修读文件报错。</p>
+<article class="pick" id="p13" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332678">opencode-codex-aeon-auth 二开增强版</a></h3>
+<p class="sum">独立网关、Web 后台、多号管理，修读文件报错。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332672">轻·生日提醒工具「惦记」</a></h3>
-<p>自制网页工具，Server 酱微信通知。</p>
+<article class="pick" id="p14" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332672">轻·生日提醒工具「惦记」</a></h3>
+<p class="sum">自制网页工具，Server 酱微信通知。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332842">live2d task 终于有了 Sota | Nanobanana3</a></h3>
-<p>一张立绘直出实时 Live2D，开源赛博桌面宠物更新，小众。</p>
+<article class="pick" id="p23" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332842">live2d task 终于有了 Sota | Nanobanana3</a></h3>
+<p class="sum">一张立绘直出实时 Live2D，开源赛博桌面宠物更新，小众。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3325889">codex dots 无限反代 gpt-6.2-astra 教程</a></h3>
-<p>基于 magpie 插件实现，无直发 key；277 回复、8.2k 浏览，本轮最热教程。</p>
-<p class="caution"><b>注意：</b>当日 14:10 轮已确认拉闸，教程已失效（见本期 3335018）。</p>
+<article class="pick stale" id="p27" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-stale">可能已失效</span></div>
+<h3><a href="https://linux.do/t/topic/3325889">codex dots 无限反代 gpt-6.2-astra 教程</a></h3>
+<p class="sum">基于 magpie 插件实现，无直发 key；277 回复、8.2k 浏览，本轮最热教程。</p>
+<p class="caution"><b>注意</b><span>当日 14:10 轮已确认拉闸，教程已失效（见本期 3335018）。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332027">拾贝记账</a></h3>
-<p>Vercel + Neon 零成本自部署记账 PWA，iOS 快捷指令自动记账。</p>
+<article class="pick" id="p37" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332027">拾贝记账</a></h3>
+<p class="sum">Vercel + Neon 零成本自部署记账 PWA，iOS 快捷指令自动记账。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3253919">Kettu：上线自建远程中继</a></h3>
-<p>Go 单文件 3MB、一条命令部署，端到端加密只转发密文。</p>
+<article class="pick" id="p39" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3253919">Kettu：上线自建远程中继</a></h3>
+<p class="sum">Go 单文件 3MB、一条命令部署，端到端加密只转发密文。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332953">OmniRoute 或 magpie 怎么选</a></h3>
-<p>2 条新回复均倾向 magpie（界面更好、支持插件）。</p>
+<article class="pick" id="p40" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332953">OmniRoute 或 magpie 怎么选</a></h3>
+<p class="sum">2 条新回复均倾向 magpie（界面更好、支持插件）。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333370">hanness 嘎嘎好用，t3code，标星 93k+</a></h3>
-<p>号称 93k 星的开源多 CLI 集成工具，无广。</p>
-<p class="caution"><b>注意：</b>正文以截图为主，仓库链接未在正文提取出。</p>
+<article class="pick" id="p44" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3333370">hanness 嘎嘎好用，t3code，标星 93k+</a></h3>
+<p class="sum">号称 93k 星的开源多 CLI 集成工具，无广。</p>
+<p class="caution"><b>注意</b><span>正文以截图为主，仓库链接未在正文提取出。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121495">你的专属多出口工具：泊口 BerthPort</a></h3>
-<p>开源 v0.1.0，把代理节点停泊到本地端口、多端口分流。</p>
+<article class="pick" id="p49" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121495">你的专属多出口工具：泊口 BerthPort</a></h3>
+<p class="sum">开源 v0.1.0，把代理节点停泊到本地端口、多端口分流。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121513">新手 shell</a></h3>
-<p>开源教学工具 newbie-shell，终端光标上方留操作说明，第一次用 Linux/macOS 不再手足无措。</p>
+<article class="pick" id="p55" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121513">新手 shell</a></h3>
+<p class="sum">开源教学工具 newbie-shell，终端光标上方留操作说明，第一次用 Linux/macOS 不再手足无措。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121523">开源项目分享：OpenGames</a></h3>
-<p>MIT 开源 TypeScript/WebGL2/Three.js 游戏引擎 + AI 编程 20 阶段验收工具链。</p>
+<article class="pick" id="p59" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121523">开源项目分享：OpenGames</a></h3>
+<p class="sum">MIT 开源 TypeScript/WebGL2/Three.js 游戏引擎 + AI 编程 20 阶段验收工具链。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3307922">Antlane 开源</a></h3>
-<p>Windows AI Agent 透明代理，防直连。</p>
+<article class="pick" id="p68" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3307922">Antlane 开源</a></h3>
+<p class="sum">Windows AI Agent 透明代理，防直连。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3308185">照片视觉身份证 + 风格蒸馏开源</a></h3>
-<p>照片视觉身份证与风格蒸馏开源项目。</p>
+<article class="pick" id="p69" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3308185">照片视觉身份证 + 风格蒸馏开源</a></h3>
+<p class="sum">照片视觉身份证与风格蒸馏开源项目。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334728">LocalMCP：网页版 AI 直连本地电脑</a></h3>
-<p>开源项目：网页版 ChatGPT / Gemini 直连本地 MCP，控制文件、终端、浏览器。</p>
+<article class="pick" id="p72" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334728">LocalMCP：网页版 AI 直连本地电脑</a></h3>
+<p class="sum">开源项目：网页版 ChatGPT / Gemini 直连本地 MCP，控制文件、终端、浏览器。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3333700">开源 dsh 工作台</a></h3>
-<p>打磨近一个月的本地优先 AI 内容创作工作台开源，可接第三方 key / base_url。</p>
+<article class="pick" id="p74" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3333700">开源 dsh 工作台</a></h3>
+<p class="sum">打磨近一个月的本地优先 AI 内容创作工作台开源，可接第三方 key / base_url。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3334508">Pi 1.9.0 支持 Google Ultra 登录</a></h3>
-<p>Pi 1.9.0 正式支持 Google Ultra 登录，疑似支持 1M 上下文。</p>
+<article class="pick" id="p79" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3334508">Pi 1.9.0 支持 Google Ultra 登录</a></h3>
+<p class="sum">Pi 1.9.0 正式支持 Google Ultra 登录，疑似支持 1M 上下文。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336539">AI 读取大量文件：Documa</a></h3>
-<p>提问帖；回复推荐开源工具 Documa（AllanYiin/Documa）：本地建文档知识地图、按需读取，无需 RAG / 向量库，300 多页 PDF 实测可用。</p>
+<article class="pick" id="p90" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3336539">AI 读取大量文件：Documa</a></h3>
+<p class="sum">提问帖；回复推荐开源工具 Documa（AllanYiin/Documa）：本地建文档知识地图、按需读取，无需 RAG / 向量库，300 多页 PDF 实测可用。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://nodeloc.com/t/topic/121609">Caddy 反向代理 + 自动 HTTPS</a></h3>
-<p>Debian/Ubuntu 下用 Caddy 给 VPS 上 Docker 应用绑域名、自动 HTTPS 的完整教程，含 127.0.0.1:端口 的坑、basic_auth 与排错；文末 TotHost 优惠码 Hi5TOT（25% off）、Hi10TOT（10% off）。</p>
+<article class="pick" id="p95" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://nodeloc.com/t/topic/121609">Caddy 反向代理 + 自动 HTTPS</a></h3>
+<p class="sum">Debian/Ubuntu 下用 Caddy 给 VPS 上 Docker 应用绑域名、自动 HTTPS 的完整教程，含 127.0.0.1:端口 的坑、basic_auth 与排错；文末 TotHost 优惠码 Hi5TOT（25% off）、Hi10TOT（10% off）。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121625">搭了个临时邮箱 tmail.pp.ua，打开即用，不用注册，没有人机验证可以让ai来用</a></h3>
-<p>临时邮箱 tmail.pp.ua，打开即用、免注册、无人机验证，可自定义前缀；只收不发，邮件 24 小时自动删。</p>
-<p class="caution"><b>注意：</b>只收不发；知道地址的人都能看到邮件，别拿它收重要邮件。</p>
+<article class="pick" id="p105" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121625">搭了个临时邮箱 tmail.pp.ua，打开即用，不用注册，没有人机验证可以让ai来用</a></h3>
+<p class="sum">临时邮箱 tmail.pp.ua，打开即用、免注册、无人机验证，可自定义前缀；只收不发，邮件 24 小时自动删。</p>
+<p class="caution"><b>注意</b><span>只收不发；知道地址的人都能看到邮件，别拿它收重要邮件。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121639">64M 小鸡一键装 sing-box VLESS + Reality，附一键脚本</a></h3>
-<p>64M 小鸡（德国 OVH，Alpine + Podman）一键装 sing-box VLESS + Reality，附踩坑复盘与一键脚本；HY2 因母鸡不支持 UDP 转发跑不起来。</p>
-<p class="caution"><b>注意：</b>11 月 12 日旧帖，今日因新回复被推；免费接码站短信公开可见，勿用于重要验证。</p>
+<article class="pick" id="p110" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/121639">64M 小鸡一键装 sing-box VLESS + Reality，附一键脚本</a></h3>
+<p class="sum">64M 小鸡（德国 OVH，Alpine + Podman）一键装 sing-box VLESS + Reality，附踩坑复盘与一键脚本；HY2 因母鸡不支持 UDP 转发跑不起来。</p>
+<p class="caution"><b>注意</b><span>11 月 12 日旧帖，今日因新回复被推；免费接码站短信公开可见，勿用于重要验证。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/117569">免费接码网站（持续更新...）</a></h3>
-<p>免费接码网站合集，共 16 个站；11 月 12 日旧帖，今日因新回复被推。</p>
-<p class="caution"><b>注意：</b>11 月 12 日旧帖，今日因新回复被推；免费接码站短信公开可见，勿用于重要验证。</p>
+<article class="pick" id="p111" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/117569">免费接码网站（持续更新...）</a></h3>
+<p class="sum">免费接码网站合集，共 16 个站；11 月 12 日旧帖，今日因新回复被推。</p>
+<p class="caution"><b>注意</b><span>11 月 12 日旧帖，今日因新回复被推；免费接码站短信公开可见，勿用于重要验证。</span></p>
 </article>
 </section>
 <section class="catsec" id="cat-infra" data-cat="infra" data-count="12" data-name="网络 · VPS · 域名">
-<h2><span class="no">5</span>网络 · VPS · 域名（12 条）<a class="onlycat" data-cat="infra" href="cat-infra.html#2026-12-10">只看此类</a></h2>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332317">115 免费送长期空间，领到了 103TB</a></h3>
-<p>18 周年礼，老用户按注册时间每年 5T，多人反馈领到 60–80T，活动到 2027-02-20，非 aff。同活动另一帖：3332573。</p>
+<h2><span class="dot d-infra"></span>网络 · VPS · 域名<span class="cnt">12 条</span><a class="onlycat" data-cat="infra" href="cat-infra.html#2026-12-10">只看此类</a></h2>
+<article class="pick" id="p6" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332317">115 免费送长期空间，领到了 103TB</a></h3>
+<p class="sum">18 周年礼，老用户按注册时间每年 5T，多人反馈领到 60–80T，活动到 2027-02-20，非 aff。同活动另一帖：3332573。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332636">免费.com 域名</a></h3>
-<p>Northwest 新号免费领一个 ≤$25 的.com，之后每年免费续费（不转出）。</p>
+<article class="pick" id="p20" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332636">免费.com 域名</a></h3>
+<p class="sum">Northwest 新号免费领一个 ≤$25 的.com，之后每年免费续费（不转出）。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3332914">TeamViewer 发现 CVSS 10.0 远程代码执行漏洞</a></h3>
-<p>CVE-2026-0770，更新至 15.84.7 修复。</p>
+<article class="pick" id="p31" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3332914">TeamViewer 发现 CVSS 10.0 远程代码执行漏洞</a></h3>
+<p class="sum">CVE-2026-0770，更新至 15.84.7 修复。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121340">FreeDns STAR 和 PERM 永久券兑换码</a></h3>
-<p>兑换码 STAR-7EED-002F、PERM-4037-EE44，有效期至 2027-01-01。</p>
-<p class="caution"><b>注意：</b>多条回复称 PERM 已被用过，楼主称一会新发。</p>
+<article class="pick" id="p46" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121340">FreeDns STAR 和 PERM 永久券兑换码</a></h3>
+<p class="sum">兑换码 STAR-7EED-002F、PERM-4037-EE44，有效期至 2027-01-01。</p>
+<p class="caution"><b>注意</b><span>多条回复称 PERM 已被用过，楼主称一会新发。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121446">一个新的 psl 域名，大家快去领取</a></h3>
-<p>dns.wwxx.uk，默认 1 年、可免费续期。</p>
-<p class="caution"><b>注意：</b>AFF 链接。</p>
+<article class="pick" id="p54" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121446">一个新的 psl 域名，大家快去领取</a></h3>
+<p class="sum">dns.wwxx.uk，默认 1 年、可免费续期。</p>
+<p class="caution"><b>注意</b><span>AFF 链接。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121520">永不失联：手机自带设置爬墙上网（免费）</a></h3>
-<p>vpngate 方案，免费使用。</p>
-<p class="caution"><b>注意：</b>仅临时/备用。</p>
+<article class="pick" id="p56" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121520">永不失联：手机自带设置爬墙上网（免费）</a></h3>
+<p class="sum">vpngate 方案，免费使用。</p>
+<p class="caution"><b>注意</b><span>仅临时/备用。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121515">Altare 验证又整花活了，这有安全风险吗？</a></h3>
-<p>免费主机新增 iPhone/iPad 描述文件验证，旧 passkey 验证已不能解锁。</p>
+<article class="pick" id="p58" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121515">Altare 验证又整花活了，这有安全风险吗？</a></h3>
+<p class="sum">免费主机新增 iPhone/iPad 描述文件验证，旧 passkey 验证已不能解锁。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121545">上海联通 0 元 70G</a></h3>
-<p>上海联通 0 元 70G 流量。</p>
+<article class="pick" id="p64" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121545">上海联通 0 元 70G</a></h3>
+<p class="sum">上海联通 0 元 70G 流量。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121578">免费域名汇总</a></h3>
-<p>6 天后可注册 loc.cc（优惠码 100 年）、fj.kg、furrydns.com（均进 PSL、可托管 CF），.CV 免费一年。</p>
+<article class="pick" id="p83" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121578">免费域名汇总</a></h3>
+<p class="sum">6 天后可注册 loc.cc（优惠码 100 年）、fj.kg、furrydns.com（均进 PSL、可托管 CF），.CV 免费一年。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">NodeLoc</span><a href="https://www.nodeloc.com/t/121588">GoLXC 永久免费 NAT VPS</a></h3>
-<p>永久免费 NAT VPS，免信用卡，邮箱即可申请；每人限 1 台，24 小时人工开通。</p>
-<p class="caution"><b>注意：</b>无独享 IPv4、禁连续 3 小时高负载；个别回复质疑真实性。</p>
+<article class="pick" id="p87" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/121588">GoLXC 永久免费 NAT VPS</a></h3>
+<p class="sum">永久免费 NAT VPS，免信用卡，邮箱即可申请；每人限 1 台，24 小时人工开通。</p>
+<p class="caution"><b>注意</b><span>无独享 IPv4、禁连续 3 小时高负载；个别回复质疑真实性。</span></p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3336693">判断住宅 IP 是不是真的</a></h3>
-<p>住宅 IP 判定四步教程：ipqc.cc 可免费查一次、自建可无限；还能检测 Claude 封号风险的 IP 特征。</p>
+<article class="pick" id="p88" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3336693">判断住宅 IP 是不是真的</a></h3>
+<p class="sum">住宅 IP 判定四步教程：ipqc.cc 可免费查一次、自建可无限；还能检测 Claude 封号风险的 IP 特征。</p>
 </article>
-<article class="pick" data-audience="all">
-<h3><span class="stamp">linux.do</span><a href="https://linux.do/t/topic/3337077">甲骨文新加坡amd放货了？</a></h3>
-<p>甲骨文新加坡 AMD 免费实例放货，有人已抢到，靠脚本轮询。</p>
-<p class="caution"><b>注意：</b>注册需绑信用卡，绑卡是关键。</p>
+<article class="pick" id="p98" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3337077">甲骨文新加坡amd放货了？</a></h3>
+<p class="sum">甲骨文新加坡 AMD 免费实例放货，有人已抢到，靠脚本轮询。</p>
+<p class="caution"><b>注意</b><span>注册需绑信用卡，绑卡是关键。</span></p>
 </article>
 </section>
-<section id="notes">
+<section class="notesec" id="notes">
 <h2>状态追踪</h2>
 <ul class="notes">
 <li><a href="https://linux.do/t/topic/3332242">codex dots 反代（3332242）：楼主称随时没、已关闭注册。</a></li>
@@ -676,14 +897,15 @@ footer .catsum{font-size:13px}
 <li>帖 121536：2×5B 已领完、楼主称已结束，承诺的 1B 账号未放出；16:33 该帖被暂时隐藏，等待管理人员复核，1B 大概率没戏。</li>
 </ul>
 </section>
-<nav class="pagenav"><span></span><a href="2026-12-11.html" data-keepcat>下一期 12月11日 ›</a></nav>
-</div>
+<nav class="pagenav"><a class="next" href="2026-12-11.html" data-keepcat><small>下一期 ›</small>12月11日</a></nav>
+</main>
 </div>
 <footer>
-<p><a href="index.html" data-keepcat>往期列表</a> · <a href="rss.xml">RSS 订阅</a></p>
+<p><a href="index.html" data-keepcat>往期目录</a> · <a href="rss.xml">RSS 订阅</a></p>
 <p>每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</p>
 </footer>
-<a class="totop" href="#" title="回到顶部">↑</a>
+</div>
+<a class="totop" href="#" title="回到顶部" aria-label="回到顶部">↑</a>
 
 <script>
 (function(){
@@ -695,12 +917,36 @@ footer .catsum{font-size:13px}
   var s=load();
   ld.checked=!!s.linuxdo; nl.checked=!!s.nodeloc;
   window.ribaoId=function(){return {linuxdo:ld.checked, nodeloc:nl.checked};};
+  window.ribaoVisible=function(aud){
+    return !aud||aud==='all'||(aud==='linuxdo'&&ld.checked)||(aud==='nodeloc'&&nl.checked);
+  };
+  window.ribaoHiddenNote=function(n){
+    var h=document.getElementById('idhidden');
+    if(h){h.hidden=n===0; h.textContent=n?('已按身份隐藏 '+n+' 条 L站 / N站专享内容，勾选对应身份即可查看'):'';}
+  };
+  var note=document.getElementById('idnote');
+  function mark(){
+    [ld,nl].forEach(function(i){var l=i.closest('label'); if(l) l.classList.toggle('on',i.checked);});
+    if(note) note.hidden=ld.checked||nl.checked;
+  }
   function onChange(){
     save({linuxdo:ld.checked, nodeloc:nl.checked});
+    mark();
     if(window.ribaoApplyAll) window.ribaoApplyAll();
   }
   ld.addEventListener('change',onChange);
   nl.addEventListener('change',onChange);
+  mark();
+})();
+</script>
+
+<script>
+(function(){
+  var t=document.querySelector('.totop');
+  if(t){
+    var f=function(){t.classList.toggle('show',window.scrollY>600);};
+    window.addEventListener('scroll',f,{passive:true}); f();
+  }
 })();
 </script>
 
@@ -711,8 +957,8 @@ footer .catsum{font-size:13px}
     if(!b) return;
     var v=b.getAttribute('data-copy')||'';
     function done(){
-      var old=b.textContent; b.textContent='已复制';
-      setTimeout(function(){b.textContent=old;},1500);
+      b.textContent='已复制'; b.classList.add('done');
+      setTimeout(function(){b.textContent='复制'; b.classList.remove('done');},1500);
     }
     function fallback(){
       var ta=document.createElement('textarea');
@@ -733,81 +979,91 @@ footer .catsum{font-size:13px}
   var params=new URLSearchParams(location.search);
   var cat=params.get('c')||'';
   var banner=document.getElementById('catbanner');
-  var links=[].slice.call(document.querySelectorAll('.side-cats a, .catnav a[data-cat]'));
-  var secs=[].slice.call(document.querySelectorAll('section.catsec, #notes'));
+  var nav=document.querySelector('.catnav');
+  var links=[].slice.call(document.querySelectorAll('.side-cats a, .catnav a'));
+  var secs=[].slice.call(document.querySelectorAll('#hl, section.catsec, #notes'));
+  function visible(aud){return window.ribaoVisible?window.ribaoVisible(aud):(!aud||aud==='all');}
+  function spot(id){
+    if(cat) return;
+    links.forEach(function(a){
+      var on=a.getAttribute('href')==='#'+id;
+      a.classList.toggle('on',on);
+      if(on&&nav&&a.parentNode===nav&&nav.scrollWidth>nav.clientWidth){
+        nav.scrollTo({left:Math.max(0,a.offsetLeft-nav.clientWidth/3),behavior:'smooth'});
+      }
+    });
+  }
   if('IntersectionObserver' in window && secs.length){
     var obs=new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(e.isIntersecting){
-          links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});
-        }
-      });
-    },{rootMargin:'-20% 0px -70% 0px'});
+      es.forEach(function(e){ if(e.isIntersecting) spot(e.target.id); });
+    },{rootMargin:'-15% 0px -75% 0px'});
     secs.forEach(function(s){obs.observe(s);});
   }
-  function idState(){return (window.ribaoId?window.ribaoId():{linuxdo:false,nodeloc:false});}
-  function pickVisible(aud,id){return aud==='all'||(aud==='linuxdo'&&id.linuxdo)||(aud==='nodeloc'&&id.nodeloc);}
   function applyAll(){
-    var id=idState();
-    var hidden=0,total=0;
-    var visByCat={};
+    var hidden=0, vis=0, visByCat={};
     document.querySelectorAll('article.pick').forEach(function(a){
-      var aud=a.dataset.audience||'all';
-      var show=pickVisible(aud,id);
-      a.hidden=!show; total++; if(!show) hidden++;
+      var show=visible(a.dataset.audience);
+      a.hidden=!show;
+      if(!show){hidden++; return;}
+      vis++;
       var sec=a.closest('section.catsec');
-      if(sec){visByCat[sec.dataset.cat]=(visByCat[sec.dataset.cat]||0)+(show?1:0);}
+      if(sec) visByCat[sec.dataset.cat]=(visByCat[sec.dataset.cat]||0)+1;
     });
-    var h=document.getElementById('idhidden');
-    if(h){h.hidden=hidden===0; h.textContent=hidden?('已按身份隐藏 '+hidden+' 条（仅 L站 / N站用户可见）'):'';}
+    if(window.ribaoHiddenNote) window.ribaoHiddenNote(hidden);
+    var st=document.getElementById('istats');
+    if(st) st.innerHTML=hidden?('<b>'+vis+'</b> 条可见 · 本期共 '+(vis+hidden)+' 条'):st.dataset.full;
+    var hl=document.getElementById('hl');
+    if(hl){
+      var max=parseInt(hl.dataset.max||'8',10), k=0;
+      hl.querySelectorAll('li[data-audience]').forEach(function(li){
+        var ok=visible(li.dataset.audience)&&k<max; li.hidden=!ok; if(ok) k++;
+      });
+      hl.hidden=k===0||!!cat;
+    }
     document.querySelectorAll('section.catsec').forEach(function(sec){
-      var c=sec.dataset.cat;
-      var catOk=!cat||c===cat;
-      var hasVis=(visByCat[c]||0)>0;
-      sec.hidden=!(catOk&&hasVis);
+      var c=sec.dataset.cat, n=visByCat[c]||0;
+      sec.hidden=!((!cat||c===cat)&&n>0);
+      var cnt=sec.querySelector('.cnt'); if(cnt) cnt.textContent=n+' 条';
     });
     var notes=document.getElementById('notes');
     if(notes) notes.hidden=!!cat;
     links.forEach(function(a){
       var c=a.getAttribute('data-cat');
-      if(c===''||c===null){
-        var li0=a.closest('li');
-        if(li0) li0.hidden=!!cat;
-        return;
-      }
-      var sec=document.querySelector('section.catsec[data-cat="'+c+'"]');
-      var vis=sec&&!sec.hidden;
-      var li=a.closest('li');
-      if(li) li.hidden=!vis; else a.style.display=vis?'':'none';
-      a.classList.toggle('on',!!cat&&c===cat);
+      var item=a.closest('li')||a;
+      if(!c){ item.hidden=!!cat || (a.getAttribute('href')==='#hl'&&(!hl||hl.hidden)); return; }
+      var n=visByCat[c]||0;
+      var num=a.querySelector('.n'); if(num) num.textContent=n;
+      item.hidden=!(n>0&&(!cat||c===cat));
+      if(cat) a.classList.toggle('on',c===cat);
     });
     if(banner){
       if(cat){
         var sec=document.querySelector('section.catsec[data-cat="'+cat+'"]');
+        var all=' <a href="'+location.pathname+'">显示全部分类</a>';
         if(sec){
-          var vis=visByCat[cat]||0, tot=parseInt(sec.dataset.count||'0',10);
-          if(vis>0) banner.innerHTML='当前只看：'+sec.dataset.name+' · '+vis+' 条 <a href="'+location.pathname+'">显示全部</a>';
-          else banner.innerHTML='当前只看：'+sec.dataset.name+' · 本期该类共 '+tot+' 条，全部已被身份筛选隐藏 <a href="'+location.pathname+'">显示全部</a>';
-        } else {
-          banner.innerHTML='本期没有该类精选 <a href="'+location.pathname+'">显示全部</a>';
-        }
+          var n=visByCat[cat]||0, tot=parseInt(sec.dataset.count||'0',10);
+          banner.innerHTML=n>0?('当前只看：'+sec.dataset.name+' · '+n+' 条'+all)
+            :('当前只看：'+sec.dataset.name+' · 本期该类共 '+tot+' 条，全部已被身份筛选隐藏'+all);
+        } else banner.innerHTML='本期没有该类精选'+all;
         banner.hidden=false;
       } else banner.hidden=true;
     }
     document.querySelectorAll('a[data-keepcat]').forEach(function(a){
       var u=new URL(a.getAttribute('href'),location.href);
       if(cat) u.searchParams.set('c',cat); else u.searchParams.delete('c');
-      a.setAttribute('href',u.pathname+u.search+u.hash);
+      a.setAttribute('href',u.pathname.split('/').pop()+u.search+u.hash);
     });
   }
   window.ribaoApplyAll=applyAll;
   document.querySelectorAll('a.onlycat').forEach(function(a){
     a.addEventListener('click',function(e){
+      if(e.metaKey||e.ctrlKey) return;
       e.preventDefault();
       cat=a.dataset.cat;
       applyAll();
       var q=new URLSearchParams(location.search); q.set('c',cat);
-      history.replaceState(null,'','?'+q.toString()+location.hash);
+      history.replaceState(null,'','?'+q.toString()+'#cat-'+cat);
+      var s=document.getElementById('cat-'+cat); if(s) s.scrollIntoView();
     });
   });
   applyAll();
