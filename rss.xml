@@ -5,8 +5,206 @@
   <link>https://huandmen.github.io/ribao/</link>
   <description>每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 23:24:35 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 23:23:50 +0800</lastBuildDate>
   <generator>ribao</generator>
+  <item>
+    <title>日报 · 12月18日 · 星期五</title>
+    <link>https://huandmen.github.io/ribao/2026-12-18.html</link>
+    <guid isPermaLink="true">https://huandmen.github.io/ribao/2026-12-18.html</guid>
+    <pubDate>Fri, 18 Dec 2026 23:08:00 +0800</pubDate>
+    <description><![CDATA[<h3>免费额度 · 公益站（24 条）</h3><ul>
+<li><a href="https://linux.do/t/topic/3381769">工艺站「23 号倒闭前最后一舞」</a> [linux.do] —— 帖称只剩 4 个未使用账号，gy.linuxdo.si 用 LINUX DO Connect 登录自建密钥，只有 deepseek-v4-1-flash-1017 <b>注意：帖内说法，未独立核实可用性；只剩 4 个未使用账号。</b></li>
+<li><a href="https://linux.do/t/topic/3381381">磐石 API 注册送 30 测试金</a> [linux.do] —— panshiapi.com 用 LinuxDO 账号首次注册送 30 测试金，青春版可领、无需充值，密钥自己注册后建 <b>注意：限时 10 天、之后恢复 3 测试金；帖内说法，未独立核实可用性。</b></li>
+<li><a href="https://linux.do/t/topic/3380997">万川 API 回归</a> [linux.do] —— chuanapi.com 回帖+进 QQ 群私信管理员领 5 刀，GPT 福利版 ×0.08、充值 9 折 <b>注意：每 UID 限一次，至 2027-01-01。</b></li>
+<li><a href="https://linux.do/t/topic/3381913">超算 MaaS 新用户 ¥0.1 得 1 亿 DSV4-1214</a> [linux.do] —— scnet.cn 新用户 ¥0.1 得 1 亿 DSV4-1214 <b>注意：门槛高：新用户、+86 手机号、实名。</b></li>
+<li><a href="https://linux.do/t/topic/3381943">hub 新渠道 #28048</a> [linux.do] —— DeepSeek 1214 + claude haiku，额度不多，回帖称倍率贵、haiku 可用 <b>注意：额度不多，回帖称倍率贵。</b></li>
+<li><a href="https://linux.do/t/topic/3375449">哈基米公益站服务恢复</a> [linux.do] —— baseurl https://www.mirtop.online/antigravity，新 key 在原帖 base64 <b>注意：08:37 起回帖反馈上游 429、09:02 称蹬不动了，可用性存疑。</b></li>
+<li><a href="https://linux.do/t/topic/3382333">早餐茶叶蛋 10B 的 deepseek</a> [linux.do] —— 类型二直发 key，NBAPI，baseurl https://apigw.asym.cc/，模型 deepseek-flash，标题称 10B 额度、key 在原帖 base64</li>
+<li><a href="https://linux.do/t/topic/3382393">luckyg 公益站终章·最后一舞</a> [linux.do] —— https://luckyg.131518.xyz 关站前最后一波，deepseek-v4.1-flash-1017 价格设 0、剩余约 180 亿 token，自己站内建密钥 <b>注意：套餐截止 12-24 蹬完关站；回帖有 503 CPU 过载反馈。</b></li>
+<li><a href="https://linux.do/t/topic/3382484">GCP 赠金可用于 agy</a> [linux.do] —— 赠金可用于 Gemini API/agy，作者称已接入成功 <b>注意：赠金需先充值 $5 才能用于 Gemini API/agy。</b></li>
+<li><a href="https://www.nodeloc.com/t/122810">GPT token 福利</a> [NodeLoc] —— 类型二公开直发 key，baseurl https://openminds.one/v1，建议用 gpt-6.1-sol，key 在原帖 <b>注意：流水线测活超时未定论、未入台账；下午追加新 key 测活 401 不可用。</b></li>
+<li><a href="https://linux.do/t/topic/3383593">蚂蚁数科 DTMaaS</a> [linux.do] —— 类型一自领，注册送 1000 Credits，DeepSeek/Kimi/GLM 等</li>
+<li><a href="https://linux.do/t/topic/3383392">NBAPI 公益站</a> [linux.do] —— nbapi.moyuhut.top，base_url https://nbapi.moyuhut.top/v1，新用户 $10，仅 deepseek-flash</li>
+<li><a href="https://www.nodeloc.com/t/122831">免费瞪 500 刀 GPT 生图 key</a> [NodeLoc] —— 类型二直发 key，lowseekai，baseurl https://api.lowseek.ai/v1，key 在原帖 <b>注意：测活超时未定论、未入台账。</b></li>
+<li><a href="https://linux.do/t/topic/3384220">发点 GPT</a> [linux.do] —— 2233.ai，baseurl https://api.2233.ai/v1，test key 明文在原帖，模型 GPT-5.5/5.4/5.4-mini/5.3-codex 等；另有 CDK 10 刀经 cdk.linux.do/receive/3384220 领</li>
+<li><a href="https://linux.do/t/topic/3384070">纪元周末福利放送 2</a> [linux.do] —— https://api.997269.xyz/ GPT 中转，周末临时邀请码免费体验、码在原帖 <b>注意：周末临时邀请码周一 9:00 失效。</b></li>
+<li><a href="https://www.nodeloc.com/t/122844">dshapi 注册送 2.1 亿 Tokens</a> [NodeLoc] —— 类型一自领，注册送 2.1 亿 Tokens 跑 deepseek-v4.1-flash，邀请码在原帖</li>
+<li><a href="https://linux.do/t/topic/3276091">位知公益站</a> [linux.do] —— 15:43 追加 19 个邀请码，free.bitwiseplus.cc，GPT-6.3 Astra，TL1+ 仅 Linux DO 登录 <b>注意：回帖称没赶上、很可能已抢完。</b></li>
+<li><a href="https://linux.do/t/topic/3385700">天机公益站首次开站</a> [linux.do] —— api.tianji.cc.cd，LV1+ 邀请码限领 1 个、注册到账 10 额度，220 个模型含 gpt-6.1-sol/gpt-6-astra <b>注意：社区分数门槛已涨到 90。</b></li>
+<li><a href="https://linux.do/t/topic/3385330">gemini-4-hydrogen 和 claude-opus-5-5 测试额度</a> [linux.do] —— 类型二直发 key，fz.aigcly.top，key 在原帖 base64</li>
+<li><a href="https://linux.do/t/topic/3385359">qwen3.8-flash 直发 key</a> [linux.do] —— Lv1 区直发 key，key 在原帖，未入台账</li>
+<li><a href="https://www.nodeloc.com/t/122867">支付宝 token 市场避坑</a> [NodeLoc] —— 支付宝 token 市场避坑提醒</li>
+<li><a href="https://linux.do/t/topic/3385131">hub 分享 deepseek-v4.1-flash 渠道 26181</a> [linux.do] —— hub 分享 deepseek-v4.1-flash 渠道 26181，今晚 24:00 关闭 <b>注意：今晚 24:00 关闭，帖内已有多人反馈 timeout。</b></li>
+<li><a href="https://linux.do/t/topic/3387001">glm5.4 周末鸡蛋</a> [linux.do] —— 限客户端，错过等 12-20 0 点 <b>注意：限客户端。</b></li>
+<li><a href="https://www.nodeloc.com/t/122907">Mistral 5 Flash 类型一领取入口</a> [NodeLoc] —— rel.kdns.fr/drop/mistral，baseurl api.vicub.com/v1，输出 $0.6/M</li>
+</ul>
+<h3>订阅 · 账号 · 额度（22 条）</h3><ul>
+<li><a href="https://linux.do/t/topic/3382082">Codex 额度消耗快与缓存命中</a> [linux.do] —— 帖称约 12-15 后缓存极易失效、间隔后首次对话命中近 0 会扣一大截，更像反代缓存问题，回帖称 sub2api v0.2.30 做 prefix caching 可解</li>
+<li><a href="https://linux.do/t/topic/3381126">GPT-6.3 Astra 三档同分别开 max/high</a> [linux.do] —— 帖称 GPT-6.3 三个主力档同为 127.5 分、别开 max/high 烧额度 <b>注意：分数来源未核实。</b></li>
+<li><a href="https://linux.do/t/topic/3381781">Gemini Ultra 第三方额度疑似刷新</a> [linux.do] —— 楼主称已用 200 刀仍可继续，值得自查</li>
+<li><a href="https://linux.do/t/topic/3381751">苹果国区换区政策更新</a> [linux.do] —— 改区大陆须 +86 号码且 90 天后才能再改，家庭组织者等待期适用于全部成员</li>
+<li><a href="https://linux.do/t/topic/3381872">Gemini Team 试用踩坑</a> [linux.do] —— 试用只能用 Hydrogen，按自然月结算实际白嫖十几天</li>
+<li><a href="https://linux.do/t/topic/3382066">日区 Gemini 完整攻略</a> [linux.do] —— Notion 攻略汇总，回帖称优惠可能已没、封得厉害 <b>注意：回帖称优惠可能已没、封得厉害。</b></li>
+<li><a href="https://linux.do/t/topic/3382104">Epic 限免《沙石镇时光》</a> [linux.do] —— Epic 限免《沙石镇时光》，领取截止 12 月 19 日 0 点 <b>注意：领取截止 12 月 19 日 0 点。</b></li>
+<li><a href="https://linux.do/t/topic/3382134">Claude 聊天应用记忆开启后弹 KYC 复盘</a> [linux.do] —— 因果未证实，聊天应用内记忆非必要别开 <b>注意：因果未证实。</b></li>
+<li><a href="https://www.nodeloc.com/t/122763">Qoder Ultimate 限时免费至 12-21</a> [NodeLoc] —— 付费个人订阅者每日自动获额度，档位选 Ultimate 即可 <b>注意：限时免费至 12-21，仅付费个人订阅者。</b></li>
+<li><a href="https://www.nodeloc.com/t/122771">ScanTap 终身版限免</a> [NodeLoc] —— 国区内购 ¥0，扫描转 PDF/OCR/签名 <b>注意：需 iOS 26+。</b></li>
+<li><a href="https://linux.do/t/topic/3382591">Gemini Team Standard 免费试用踩坑</a> [linux.do] —— Antigravity 里只有 Hydrogen 可用、非正常账户，不值得冲</li>
+<li><a href="https://www.nodeloc.com/t/122795">muse 20 个未填码号</a> [NodeLoc] —— 楼主称中午再发 20 个，https://xiaobaibot.cv/gift 每人限领 1 个，都是日本 IP 做的号 <b>注意：都是日本 IP 做的号、最好上日本 IP；每人限领 1 个。</b></li>
+<li><a href="https://linux.do/t/topic/3382904">好像发现了可以解锁 muse 邮箱的姿势</a> [linux.do] —— 楼主实测用 GPT 的 dot 登录 muse.ai 后会弹出邮箱激活选项，亲测 3 个号都解锁；在 dot 里注册 Claude 也不直接弹 KYC <b>注意：回帖有成功有失败。</b></li>
+<li><a href="https://linux.do/t/topic/3383003">马上 2027 了，发个红包庆祝一下</a> [linux.do] —— Lv2 区口令红包，口令见原帖</li>
+<li><a href="https://linux.do/t/topic/3383444">Google 学生 Pro 12 个月再送</a> [linux.do] —— 曾学生认证账号获 12 个月 Pro，绑卡扣 1 美元 <b>注意：绑卡扣 1 美元。</b></li>
+<li><a href="https://linux.do/t/topic/3384719">Stencil 推出 OMP Pass</a> [linux.do] —— 付费编程套餐 $9.89/月需季付，stencil.so/omp-pass，回帖称额度倍率不如 opencode/commandcode</li>
+<li><a href="https://www.nodeloc.com/t/122854">免费 6 个月 VPN</a> [NodeLoc] —— PopVPN 兑换码 FREE6M，dashboard.popvpn.com/redeem</li>
+<li><a href="https://linux.do/t/topic/3386459">送 32 个 MUSE 账号</a> [linux.do] —— Lv2 区，CDK 一号一用、活动至 12-21 19:35，凭据在原帖 <b>注意：活动至 12-21 19:35，CDK 一号一用。</b></li>
+<li><a href="https://linux.do/t/topic/3386762">Pocky Shop 虚拟卡开 ChatGPT Plus 教程</a> [linux.do] —— Pocky Shop 虚拟卡开 ChatGPT Plus 教程</li>
+<li><a href="https://www.nodeloc.com/t/122881">Gemini 部分功能被禁自助解禁</a> [NodeLoc] —— Gemini 部分功能被禁自助解禁（年龄验证）</li>
+<li><a href="https://www.nodeloc.com/t/122892">Muse 送 15 个未填邀请码号</a> [NodeLoc] —— 论坛账号登录限领一个，日本 IP 号 <b>注意：论坛账号登录限领一个，日本 IP 号。</b></li>
+<li><a href="https://linux.do/t/topic/3387020">Gemini Team 不能用 Neon/Carbon 的原因及解法</a> [linux.do] —— Gemini Team 不能用 Neon/Carbon 的原因及解法</li>
+</ul>
+<h3>模型动态（8 条）</h3><ul>
+<li><a href="https://linux.do/t/topic/3381305">AI Studio API 新增 MAX 思考档信号</a> [linux.do] —— ThinkingConfig.thinkingLevel 枚举新增 MAX <b>注意：未核实官方发布。</b></li>
+<li><a href="https://linux.do/t/topic/3381465">国产模型科研数据分析横评</a> [linux.do] —— Kimi K3.1 Pro 正确率 100%，DeepSeek V4.1 Flash 1214 为 99.54%</li>
+<li><a href="https://linux.do/t/topic/3381719">deepseek-flash-1217 不同 harness 对比</a> [linux.do] —— Claude desktop 成本/token 多约一半至一倍，日常更推荐 MiniMax Code</li>
+<li><a href="https://linux.do/t/topic/3381885">Kimi K3.1 Flash 灰度四项实测</a> [linux.do] —— 效率极高，能力约 dsf1017、未超 K3.1 Pro</li>
+<li><a href="https://linux.do/t/topic/3382016">Mistral 5 系列发布</a> [linux.do] —— 已上线 AI Studio，$5/$25 每百万 token、1M 上下文，纯文本</li>
+<li><a href="https://linux.do/t/topic/3382240">Claude Conjectures 发布</a> [linux.do] —— conjectures.claude.com，Anthropic 提供高达 1 亿美元资助验证</li>
+<li><a href="https://linux.do/t/topic/3384176">Grok AI 下饺子式更新</a> [linux.do] —— Grok 4.8 预计下周发布，另有 4.9、5.0 排期预告</li>
+<li><a href="https://linux.do/t/topic/3385955">Gemini Helium 计费 SKU 价格</a> [linux.do] —— Gemini Helium 计费 SKU 价格（回帖称非正式公布，为 Google Cloud 计费目录先出现 SKU）</li>
+</ul>
+<h3>开源项目 · 工具（26 条）</h3><ul>
+<li><a href="https://linux.do/t/topic/3381386">VibeCoding 别用 Typeless 类文本整理</a> [linux.do] —— 静默擦除情绪/重点/犹豫，偏差长程累积，建议只用原始转写</li>
+<li><a href="https://linux.do/t/topic/3381612">免费前端 UI 组件站</a> [linux.do] —— 121.36.88.58，称 20,749 个组件，公开 API 可取列表/源码</li>
+<li><a href="https://linux.do/t/topic/3381874">Antigravity CLI 更新至 1.6</a> [linux.do] —— 光标选历史对话、切换 Agent View，MAX effort 尚未出现</li>
+<li><a href="https://linux.do/t/topic/3381927">开源 remote-claude</a> [linux.do] —— Claude 登录海外双 ISP VPS，Mutagen 同步，github.com/makaixindalao/remote-claude，附 install.sh（文件在原帖）</li>
+<li><a href="https://linux.do/t/topic/3381925">开源 agy-powerline 3.1</a> [linux.do] —— 官方 statusLine 显示配额节奏/缓存命中/用量面板，github.com/wassim-azi/agy-powerline</li>
+<li><a href="https://linux.do/t/topic/3382021">uulan 远程工具更新</a> [linux.do] —— M4 被控 4K 144fps，传输往往低于 100Mbit/s</li>
+<li><a href="https://linux.do/t/topic/3382034">微信间谍病毒安全提醒</a> [linux.do] —— 建议安卓微信更新到 8.0.80 及以上</li>
+<li><a href="https://linux.do/t/topic/3382045">临时 root 提取 Steam TOTP 复盘</a> [linux.do] —— 内核 CVE 临时 root + frida，约半小时纳入 Bitwarden</li>
+<li><a href="https://linux.do/t/topic/3382092">企业信息采集系统首批邀请码</a> [linux.do] —— qy.ctr.cc.cd，邀请码 AD2BBA32，注册送 5 额度</li>
+<li><a href="https://www.nodeloc.com/t/122774">PlayLoader iPad 侧载教程</a> [NodeLoc] —— Swift Playgrounds 无电脑装 SideStore，仅 iPad</li>
+<li><a href="https://www.nodeloc.com/t/122782">开源 Kettu 多 Agent 工作台实测</a> [NodeLoc] —— 聚合本机 49 款编码 Agent、最多 9 屏并排，完全免费</li>
+<li><a href="https://www.nodeloc.com/t/122783">skill_toolkit 大幅更新</a> [NodeLoc] —— AST 白名单受控执行、沙箱、权限隔离，github.com/tanmoumou252/skill_toolkit</li>
+<li><a href="https://www.nodeloc.com/t/122785">Antigravity 内置中文开启脚本</a> [NodeLoc] —— 附 Antigravity-中文版.zip（文件在原帖），开启内置中文 <b>注意：更新后可能变回英文。</b></li>
+<li><a href="https://www.nodeloc.com/t/122790">umbrella 招募维护者/限制新注册</a> [NodeLoc] —— 成功率约 30%、维护者几乎走光</li>
+<li><a href="https://linux.do/t/topic/3383000">优化社区搜索功能</a> [linux.do] —— 站长公告：搜索已优化重新开放，匿名访客也可使用</li>
+<li><a href="https://www.nodeloc.com/t/122812">Colima Desk</a> [NodeLoc] —— 免费开源 Colima 原生 macOS 管理应用，github.com/manlybeachlabs/colima-desk <b>注意：macOS 26+、Apple 芯片。</b></li>
+<li><a href="https://linux.do/t/topic/3383600">ai 破解马赛克给我看麻了</a> [linux.do] —— 开源防 AI 还原马赛克工具 PhantomMask</li>
+<li><a href="https://linux.do/t/topic/3383780">开源 Linger/PolyStrata 本地跑 Qwen4-35B-A3B</a> [linux.do] —— 开源 Linger/PolyStrata 本地跑 Qwen4-35B-A3B</li>
+<li><a href="https://www.nodeloc.com/t/122849">GEO 体检复盘</a> [NodeLoc] —— 开源 honestTai/geo-console，本地零 Key、46 个 MCP 工具</li>
+<li><a href="https://linux.do/t/topic/3385563">和 Codex 把《清明上河图》做成三维动画的复盘</a> [linux.do] —— Blender 做出 1 分钟 4K 动画，抖音以版权禁播、B 站仅 42 播放</li>
+<li><a href="https://linux.do/t/topic/3385921">4070Ti 本地 AI MV 复盘</a> [linux.do] —— 4070Ti 本地 AI MV 复盘</li>
+<li><a href="https://linux.do/t/topic/3386492">开源 ruagent</a> [linux.do] —— 多 agent 编排 + 永久记忆/做梦</li>
+<li><a href="https://linux.do/t/topic/3386326">开源 Cart</a> [linux.do] —— Windows 版本管理工具</li>
+<li><a href="https://linux.do/t/topic/3386495">开源 FocusEcho</a> [linux.do] —— macOS AI 工作复盘</li>
+<li><a href="https://linux.do/t/topic/3386594">DS 关思考 + 强制截图电脑操作复盘</a> [linux.do] —— DS 关思考 + 强制截图电脑操作复盘</li>
+<li><a href="https://www.nodeloc.com/t/122890">IP2Location 远程 MCP</a> [NodeLoc] —— 类型一自领，免 Key 共享 1000 次/天、免费注册 50000 次/月</li>
+</ul>
+<h3>网络 · VPS · 域名（11 条）</h3><ul>
+<li><a href="https://linux.do/t/topic/3381018">单 VPS 多 agent 配额讨论</a> [linux.do] —— 双账号双 IP 共用文件夹可行性，回帖有同类实操</li>
+<li><a href="https://linux.do/t/topic/3381975">AWS Amplify 免费部署网站</a> [linux.do] —— 帖称每月 100GB、25 应用，不是 VPS 无 SSH</li>
+<li><a href="https://linux.do/t/topic/3382232">Muse 云浏览器法国住宅 IP 实测</a> [linux.do] —— 15 抽全是法国家宽（Orange/Free/Bouygues/SFR），窗口级 IP 没法钉死</li>
+<li><a href="https://linux.do/t/topic/3382183">爱沙尼亚 5321 号段实测</a> [linux.do] —— €5.19，X/Telegram 秒收，WhatsApp 拒发 <b>注意：WhatsApp 拒发。</b></li>
+<li><a href="https://www.nodeloc.com/t/122752">阿里云香港低价教程</a> [NodeLoc] —— CDT 香港 ECS 5 年约 ¥311.5、月 200G <b>注意：2C0.5G 规格很小需实名。</b></li>
+<li><a href="https://www.nodeloc.com/t/122798">免费域名 zone.cf</a> [NodeLoc] —— GitHub 账号满 6 个月可申请，支持自定义 NS <b>注意：GitHub 账号须满 6 个月。</b></li>
+<li><a href="https://www.nodeloc.com/t/122796">开源 CDT-ecs</a> [NodeLoc] —— 阿里云 CDT 自动开关机保活/费用统计，github.com/clawpai/CDT-ecs</li>
+<li><a href="https://linux.do/t/topic/3383474">ikuuu 订阅串</a> [linux.do] —— 今日 20:00 到期，140GB，订阅串在原帖 <b>注意：今日 20:00 到期。</b></li>
+<li><a href="https://www.nodeloc.com/t/122819">家宽真伪检测</a> [NodeLoc] —— ipwhere.net 验 NTA 实为机房 IP、用 Claude 被封</li>
+<li><a href="https://linux.do/t/topic/3384402">DMIT 再次补货</a> [linux.do] —— DMIT 再次补货，优惠码 DMIT2025CYBER30，与刚报的官网补货同一批 <b>注意：未核实库存。</b></li>
+<li><a href="https://www.nodeloc.com/t/122860">VPS 常用操作菜单脚本</a> [NodeLoc] —— 开源 johnnyliat/vpsdazi，新机优化+脚本合集+运维菜单 <b>注意：AI 搓的五万多行、root 一键安装，运行前务必审代码。</b></li>
+</ul>
+<h3>精选评论</h3>
+<p>《Codex 额度消耗快与缓存命中》的精选评论：</p><ul>
+<li><b>IkedaTeresa</b>：更新一下反代就好了（附AI概览称Wei-Shaw/sub2api v0.2.30起对Codex请求做prompt prefix caching优化，帖内转述未核实） <a href="https://linux.do/t/topic/3382082/3">原文</a></li>
+<li><b>mintaqrua</b>：官方订阅 无反代 没有遇到这个问题 <a href="https://linux.do/t/topic/3382082/5">原文</a></li>
+<li><b>Fibsion</b>：你这个是整体，我整体命中也很高的。问题在于，在首次对话就扣一大截。 <a href="https://linux.do/t/topic/3382082/6">原文</a></li>
+</ul>
+<p>《单 VPS 多 agent 配额讨论》的精选评论：</p><ul>
+<li><b>yueyue123</b>：可以的，我就是这么干的</li>
+</ul>
+<p>《Kimi K3.1 Flash 灰度四项实测》的精选评论：</p><ul>
+<li><b>Langanpaibian</b>：如果token效率很高的话，会不会也是用的Loop？ <a href="https://linux.do/t/topic/3381885/2">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;<b>ruojin</b>：回复 @Langanpaibian：如果用loop的话，感觉无法避免雷霆大思考，但是这个模型完全不雷霆思考，我全程开的max强度 <a href="https://linux.do/t/topic/3381885/3">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Langanpaibian</b>：回复 @ruojin：如果使用Loop的话，不应该能避免雷霆大思考吗？当然，GLM5.4是个特例。 <a href="https://linux.do/t/topic/3381885/4">原文</a></li>
+</ul>
+<p>《Antigravity CLI 更新至 1.6》的精选评论：</p><ul>
+<li><b>Noel2</b>：据说又要点亮新元素了，增加了max思考级别 <a href="https://linux.do/t/topic/3381874/2">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;<b>zanshi</b>：回复 @Noel2：还没有MAX effort <a href="https://linux.do/t/topic/3381874/3">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Noel2</b>：回复 @zanshi：貌似新模型才有，exe二进制已经内置 <a href="https://linux.do/t/topic/3381874/4">原文</a></li>
+</ul>
+<p>《Mistral 5 系列发布》的精选评论：</p><ul>
+<li><b>kkk1</b>：这个价格有点贵了 <a href="https://linux.do/t/topic/3382016/4">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;<b>cba</b>：回复 @kkk1：5系列暂时是纯文本模型，不支持图片输入 <a href="https://linux.do/t/topic/3382016/5">原文</a></li>
+</ul>
+<p>《日区 Gemini 完整攻略》的精选评论：</p><ul>
+<li><b>diana7</b>：日区学生优惠好像已经没了？之前看到有人说</li>
+<li><b>Cybovore</b>：日区现在好像封的厉害</li>
+</ul>
+<p>《Claude 聊天应用记忆开启后弹 KYC 复盘》的精选评论：</p><ul>
+<li><b>kk1633</b>：Claude从来都记得我是哪里人，做什么工作；没问题，我几天前也开了看一下，没事啊</li>
+<li><b>stardeep</b>：我一直开着，有什么功能就开什么功能……日常跳kyc很正常的</li>
+<li><b>Lilo</b>：可能只是碰上了，我一直没开记忆，环境管理也非常到位了，还是莫名就弹了</li>
+</ul>
+<p>《Muse 云浏览器法国住宅 IP 实测》的精选评论：</p><ul>
+<li><b>Alex.ai</b>：我的muse出口就是我自己连他的那个ip <a href="https://linux.do/t/topic/3382232/2">原文</a></li>
+<li><b>jaysam</b>：我发现跟我挂的梯子有关，挂那个国家，muse就开的哪个国家的家宽 <a href="https://linux.do/t/topic/3382232/3">原文</a></li>
+<li><b>user1796（安澜）</b>：我去，还真是，我就是法国节点，我等一下去试试其他节点 <a href="https://linux.do/t/topic/3382232/4">原文</a></li>
+</ul>
+<p>《爱沙尼亚 5321 号段实测》的精选评论：</p><ul>
+<li><b>gazere</b>：我之前贪便宜买的红号 57，激活等了三天左右，除了 ChatGPT 风控，其他都正常收码。ChatGPT 走 WhatsApp <a href="https://linux.do/t/topic/3382183/2">原文</a></li>
+<li><b>scy999（鬃狮哥）</b>：试了好多好多个，好像只有英国的注册最丝滑，别的都有收不到的 <a href="https://linux.do/t/topic/3382183/3">原文</a></li>
+<li><b>L1AN9</b>：5319的，TG注册要费用就没搞，谷歌、X、whatsapp、都可以注册 <a href="https://linux.do/t/topic/3382183/4">原文</a></li>
+</ul>
+<p>《好像发现了可以解锁 muse 邮箱的姿势》的精选评论：</p><ul>
+<li><b>zy0</b>：有点抽象，我重新在网页打开后，突然就有邮箱选项了，可以创建邮箱了 <a href="https://linux.do/t/topic/3382904/6">原文</a></li>
+<li><b>Rsun08</b>：感谢佬友，已经成功激活，没有出现提示的话，就输入，help me activate my muse.ai mail <a href="https://linux.do/t/topic/3382904/7">原文</a></li>
+<li><b>adu</b>：我一个号本来啥都没用，在mac版app上登入狂蹬2星期后，陆续就出现了mailbox 和 voice <a href="https://linux.do/t/topic/3382904/10">原文</a></li>
+</ul>
+<p>《Google 学生 Pro 12 个月再送》的精选评论：</p><ul>
+<li><b>WAN8</b>：我也收到邮件了，但是还要验证学生资格 <a href="https://linux.do/t/topic/3383444/4">原文</a></li>
+<li><b>AJC</b>：我没让我验证，直接绑定支付方式订阅 <a href="https://linux.do/t/topic/3383444/6">原文</a></li>
+<li><b>weidada</b>：之前学生认证一年pro到期前免费续费，后提示重新认证、pro掉了，再开变plus后plus也掉了；现在有学生资格但没有免费pro或plus了 <a href="https://linux.do/t/topic/3383444/9">原文</a></li>
+</ul>
+<p>《ai 破解马赛克给我看麻了》的精选评论：</p><ul>
+<li><b>lucky_6</b>：我选择以后直接拿实心大白框放隐私内容上。 <a href="https://linux.do/t/topic/3383600/7">原文</a></li>
+<li><b>trustyboy</b>：问题主要是微信类的马赛克只能打一层，如果支持二次涂抹，估计就没法破了 <a href="https://linux.do/t/topic/3383600/9">原文</a></li>
+<li><b>oneKnow</b>：等AI能把爱泼斯坦档案的涂抹破了再喊我 <a href="https://linux.do/t/topic/3383600/10">原文</a></li>
+</ul>
+<p>《Stencil 推出 OMP Pass》的精选评论：</p><ul>
+<li><b>Thinler</b>：9.89/mo的价格需要季付才有，月付要14.99了，看起来额度没有那几家go套餐多，不知道实际体验如何 <a href="https://linux.do/t/topic/3384719/9">原文</a></li>
+<li><b>Lynricsy</b>：额度倍率看起来是不如opencode和commandcode的（楼主自评） <a href="https://linux.do/t/topic/3384719/12">原文</a></li>
+<li><b>Alex_Johnson</b>：看标的dsf的速度有400tok/s，如果能做到的话和ollama竞争力差不多了 <a href="https://linux.do/t/topic/3384719/15">原文</a></li>
+</ul>
+<p>《和 Codex 把《清明上河图》做成三维动画的复盘》的精选评论：</p><ul>
+<li><b>YakumoReddo</b>：不是热点（B站上6.3 astra已经过了热点推流了），同题材作品太多，最主要的是，你交保护费（引流费）了没有？</li>
+<li><b>zhiping</b>：这就是IP的作用，你做的东西跟卡兹克做的就算是一模一样的效果播放量也上不去，只能你自己花钱推流。</li>
+<li><b>Sundong</b>：打磨空间还是挺大的，转场太生硬、开头减大分；平台特别会通过5秒留存去推流，不如把23秒到29秒处放到开头。</li>
+</ul>
+<p>《Gemini Helium 计费 SKU 价格》的精选评论：</p><ul>
+<li><b>luiaye</b>：这还不算正式公布吧，是Google Cloud计费目录里先出现了Helium的SKU，输入$1.50、输出$7.50、缓存读取$0.075，和现在的Hydrogen一样的。 <a href="https://linux.do/t/topic/3385955/9">原文</a></li>
+<li><b>840814743</b>：比Hydrogen更强，比Neon稍弱，价格最便宜，这个定位不错呀 <a href="https://linux.do/t/topic/3385955/13">原文</a></li>
+</ul>
+<p>《开源 ruagent》的精选评论：</p><ul>
+<li><b>jungle</b>：这个想法挺有意思的，之前一直希望Muse之类的工具能实现跨会话记忆、做梦、知识蒸馏 <a href="https://linux.do/t/topic/3386492/2">原文</a></li>
+</ul>
+<p>《开源 Cart》的精选评论：</p><ul>
+<li><b>SherkeyXD</b>：佬觉得对比 mise vfox 这类比较成熟的管理工具有啥优势吗，看下来似乎只是又一个新的轮子 <a href="https://linux.do/t/topic/3386326/4">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;<b>rayChan</b>：回复 @SherkeyXD：mise在Windows兼容性一般、activate首次打开终端常等3000+ms；Cart有GUI、低内存、自定义工具、自动注入JAVA_HOME等环境变量 <a href="https://linux.do/t/topic/3386326/5">原文</a></li>
+</ul>
+<p>《DS 关思考 + 强制截图电脑操作复盘》的精选评论：</p><ul>
+<li><b>yunze</b>：这太猛了，我之前用DS V3.2做电脑操作，因为思考太慢了放弃了，换了Gemini和GLM，这下DS也能用了 <a href="https://linux.do/t/topic/3386594/5">原文</a></li>
+<li><b>linan</b>：关了思考，智商不会下降吗 <a href="https://linux.do/t/topic/3386594/6">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;<b>xingkonggege</b>：回复 @linan：实测智商足够，截图识别很强，操作指令也准 <a href="https://linux.do/t/topic/3386594/7">原文</a></li>
+</ul>
+<p>《Gemini Team 不能用 Neon/Carbon 的原因及解法》的精选评论：</p><ul>
+<li><b>cool_cola</b>：感谢分享，很大概率是这个问题（追问楼主改的是组织设置还是账号设置） <a href="https://linux.do/t/topic/3387020/2">原文</a></li>
+<li><b>Totoria</b>：我的付费 workspace 不让买 Gemini Team，提示该域名不是在 workspace 买的 <a href="https://linux.do/t/topic/3387020/4">原文</a></li>
+<li>&nbsp;&nbsp;&nbsp;&nbsp;<b>kun775</b>：回复 @Totoria：是的，我另一个账号的域名就不行，估计是老域名不行，我用新域名就可以了。 <a href="https://linux.do/t/topic/3387020/6">原文</a></li>
+</ul>
+<h3>状态追踪</h3><ul>
+<li><a href="https://www.nodeloc.com/t/122810">NodeLoc GPT token 福利（122810）下午追加新 key，openminds.one/v1 测活 401 不可用、未入公益台账。</a></li>
+</ul>]]></description>
+  </item>
   <item>
     <title>日报 · 12月17日 · 星期四</title>
     <link>https://huandmen.github.io/ribao/2026-12-17.html</link>
