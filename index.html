@@ -12,15 +12,16 @@
 <style>
 :root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1d1a15;--ink2:#3e382f;--muted:#746d60;--faint:#a39b8b;--line:#e6dfcf;--line2:#d5cbb6;
 --accent:#a8322a;--accent-ink:#fff;--accent-soft:#f5e3dd;--warn:#8f540c;--warn-bg:#fbf0db;--ok:#2b6a3b;--ok-bg:#e1efe1;--bad:#9a2f2a;--bad-bg:#f6e0dd;
---code:#f1ebdf;
+--ld:#1e5d89;--ld-bg:#e2edf6;--nl:#674393;--nl-bg:#ede5f6;--code:#f1ebdf;
+--c-free:#b8452f;--c-nodes:#0f766e;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
 --shadow:0 1px 2px rgba(70,50,20,.05),0 6px 18px rgba(70,50,20,.06);
 --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;
 --sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
 --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#ece5d6;--ink2:#d2cab9;--muted:#a19988;--faint:#6f685b;--line:#2d2922;--line2:#3e382e;
 --accent:#e36b5f;--accent-ink:#1a0e0c;--accent-soft:#3a211d;--warn:#e3a957;--warn-bg:#31260f;--ok:#7fc78f;--ok-bg:#15301d;--bad:#ef8b81;--bad-bg:#3a1c19;
---code:#26221b;
---shadow:none}}
+--ld:#82b8e2;--ld-bg:#15293a;--nl:#bb9de8;--nl-bg:#291f3b;--code:#26221b;
+--c-free:#e0745e;--c-nodes:#2dd4bf;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:3.5rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -42,8 +43,7 @@ details[open]>summary .chev{transform:translateY(2px) rotate(225deg)}
 .topnav a{display:inline-flex;align-items:center;min-height:36px;color:var(--muted);white-space:nowrap}
 .topnav a:hover{color:var(--ink);text-decoration:none}
 .ihead{padding:1.75rem 0 1rem}
-.ihead h1,.latest h2{margin:0;font:700 clamp(28px,7.5vw,36px)/1.25 var(--serif)}
-.latest h2 a{color:var(--ink)}
+.ihead h1{margin:0;font:700 clamp(28px,7.5vw,36px)/1.25 var(--serif)}
 .stats{margin:.5rem 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .stats b{font-weight:400}
 .idbar{font-size:14px;color:var(--muted)}
@@ -60,19 +60,7 @@ details[open]>summary .chev{transform:translateY(2px) rotate(225deg)}
 .tabs a.on{border-color:var(--accent);color:var(--ink);font-weight:600}
 .tabs .n{font-size:12px;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
 .banner{margin:2.5rem 0;text-align:center;font-size:14px;color:var(--muted)}
-.hl{padding-top:1.75rem}
-.hl h2{margin:0;font:700 18px/1.5 var(--serif)}
-.hl ol{list-style:none;margin:.25rem 0 0;padding:0}
-.hl li{border-bottom:1px solid var(--line)}
-.hl li a{display:block;padding:.875rem 0;color:var(--ink)}
-.hl li a:hover{text-decoration:none}
-.hl li b{display:block;font-size:17px;line-height:1.5;font-weight:600;overflow-wrap:anywhere;text-underline-offset:4px}
-.hl li a:hover b{text-decoration:underline}
-.hl .why{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:.25rem;font-size:14px;line-height:1.7;color:var(--muted);overflow-wrap:anywhere}
-.latest .hl{padding-top:.5rem}
-.latest .hl .why{-webkit-line-clamp:1;word-break:break-all}
 .fl{flex:none;font-size:12px;font-weight:600;white-space:nowrap}
-.why .fl{margin-right:.9rem}
 .f-ok{color:var(--ok)}.f-hot{color:var(--warn)}.f-dead{color:var(--muted)}
 .catsec,.catgroup{padding-top:2.5rem}
 .catsec h2,.catgroup h2{display:flex;align-items:baseline;gap:.5rem;margin:0;padding-bottom:.5rem;border-bottom:2px solid var(--ink);font:700 18px/1.5 var(--serif)}
@@ -136,103 +124,158 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 .totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line2);border-radius:50%;background:var(--card);color:var(--ink2);box-shadow:var(--shadow);font-size:18px;opacity:0;pointer-events:none;transition:opacity .2s}
 .totop.show{opacity:1;pointer-events:auto}
 .totop:hover{text-decoration:none;color:var(--accent)}
-.sitehead{display:flex;align-items:baseline;padding:1.75rem 0 .75rem;border-bottom:2px solid var(--ink)}
-.sitehead h1{margin:0;font:700 24px/1 var(--serif);letter-spacing:.2em}
-.sitehead a{margin-left:auto;font-size:14px;color:var(--muted)}
-.latest{padding-top:1.75rem}
-.btn{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:1rem;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px}
+
+.wrap{max-width:44rem;padding:0 16px}
+.kicker{margin:0;font-size:13px;letter-spacing:.15em;color:var(--muted)}
+.stats{margin:0;font-size:14px;color:var(--muted)}
+.stats b{color:var(--ink);font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.chip{flex:none;display:inline-flex;align-items:center;gap:.35rem;min-height:34px;padding:0 .85rem;border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--ink2);font-size:14px;white-space:nowrap}
+.chip:hover{border-color:var(--faint);text-decoration:none}
+.chip .n{font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip.on .n{color:inherit;opacity:.7}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.d-free{background:var(--c-free)}.d-nodes{background:var(--c-nodes)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.hl{padding:1rem 1.1rem;margin:1.25rem 0 .5rem}
+.hl h2,.latest .hlh{margin:0 0 .35rem;font:700 17px/1.4 var(--serif)}
+.hl ol{list-style:none;margin:0;padding:0;counter-reset:hl}
+.hl li{display:grid;grid-template-columns:1.4em minmax(0,1fr);gap:.4rem;padding:.55rem 0;border-top:1px solid var(--line)}
+.hl li:first-child{border-top:0}
+.hl li::before{counter-increment:hl;content:counter(hl);font:700 16px/1.55 var(--serif);color:var(--accent)}
+.hl li a{color:var(--ink);font-weight:600;line-height:1.55}
+.hl .why{display:flex;gap:.35rem;align-items:center;margin-top:.15rem;font-size:13px;color:var(--muted);min-width:0}
+.hl .why span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.tag{display:inline-flex;align-items:center;height:20px;padding:0 .45rem;border-radius:5px;font-size:12px;line-height:1;font-weight:600;white-space:nowrap}
+.t-ld{color:var(--ld);background:var(--ld-bg)}
+.t-nl{color:var(--nl);background:var(--nl-bg)}
+.t-aud{color:var(--accent);background:var(--accent-soft)}
+.t-api{color:var(--ok);background:var(--ok-bg)}
+.t-hot{color:var(--warn);background:var(--warn-bg)}
+.t-stale{color:var(--muted);background:var(--code)}
+.sitehead{padding:1.75rem 0 .25rem}
+.sitehead .row{display:flex;align-items:center;gap:.75rem}
+.sitehead h1{margin:0;font:700 32px/1.1 var(--serif);letter-spacing:.2em}
+.sitehead .rss{margin-left:auto}
+.sitehead p{margin:.45rem 0 0;font-size:14px;color:var(--muted)}
+.latest{padding:1.2rem 1.2rem 1.25rem;margin:.25rem 0 0}
+.latest h2{margin:.2rem 0 .3rem;font:700 clamp(28px,7.5vw,38px)/1.2 var(--serif)}
+.latest h2 a{color:var(--ink)}
+.catgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin:1rem 0}
+.catgrid a{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.55rem .15rem .5rem;border-radius:10px;background:var(--bg);color:var(--ink2);font-size:12px}
+.catgrid a:hover{text-decoration:none;outline:1px solid var(--line2)}
+.catgrid b{font:700 21px/1.2 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
+.catgrid .lbl{display:inline-flex;align-items:center;gap:.25rem}
+.catgrid a.zero{opacity:.45}
+.latest .hl{margin:0;padding:0;border:0;box-shadow:none;background:transparent}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:1rem;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px}
 .btn:hover{text-decoration:none;filter:brightness(1.05)}
-.catlinks{display:flex;flex-wrap:wrap;gap:0 1.25rem;margin-top:.75rem}
-.catlinks a{display:inline-flex;align-items:center;gap:.25rem;min-height:40px;font-size:14px;color:var(--ink2)}
-.catlinks b{font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
-.archive{margin-top:3rem}
-.archead{display:flex;align-items:center;gap:.75rem;padding-bottom:.4rem}
-.archead h2{margin:0;font:700 18px/1.5 var(--serif)}
-.result{margin-left:auto;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.result a{margin-left:.6rem}
-.filter{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
-.filter>summary{display:flex;align-items:center;justify-content:space-between;min-height:44px}
-.filter>summary:hover{color:var(--ink)}
-.chips,.ranges{display:flex;flex-wrap:wrap;gap:.25rem;margin:0 0 .5rem -.6rem}
-.chip{display:inline-flex;align-items:center;min-height:36px;padding:0 .6rem;border-radius:6px;color:var(--ink2)}
-.chip:hover{background:var(--card);text-decoration:none}
-.chip.on{background:var(--ink);color:var(--bg)}
-.dates{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding-bottom:.9rem}
-.dates input{height:38px;padding:0 .5rem;border:1px solid var(--line2);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
-.month h3{margin:1.5rem 0 .25rem;font-size:14px;font-weight:400;color:var(--muted)}
-.dayrow{display:flex;align-items:center;gap:.75rem;min-height:48px;border-bottom:1px solid var(--line);color:var(--ink)}
-.dayrow .d{width:5.5em}
-.dayrow small,.dcount{font-size:14px;color:var(--muted)}
-.dcount{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+.archead{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:2.25rem 0 .5rem}
+.archead h2{margin:0;font:700 20px var(--serif)}
+.result{font-size:13px;color:var(--muted);text-align:right}
+.result a{margin-left:.35rem}
+.chips{display:flex;gap:.4rem;overflow-x:auto;margin:0 -16px;padding:.25rem 16px .4rem;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.datef{margin:.25rem 0 .5rem;font-size:14px}
+.datef>summary{display:inline-flex;align-items:center;min-height:34px;color:var(--muted);cursor:pointer;list-style:none}
+.datef>summary::-webkit-details-marker{display:none}
+.datef>summary::after{content:"▾";margin-left:.3rem;font-size:11px}
+.datef[open]>summary::after{content:"▴"}
+.datef .ranges{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0 .6rem}
+.datef .dates{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;color:var(--muted)}
+.datef input[type=date]{height:38px;padding:0 .5rem;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.month{margin:.75rem 0 0}
+.month>summary{display:flex;align-items:baseline;justify-content:space-between;padding:.55rem 0;border-bottom:2px solid var(--ink);font:700 16px var(--serif);cursor:pointer;list-style:none}
+.month>summary::-webkit-details-marker{display:none}
+.month>summary .mmeta{font:400 13px var(--sans);color:var(--muted)}
+.dayrow{display:grid;grid-template-columns:2.75rem minmax(0,1fr) auto;align-items:center;gap:.85rem;min-height:64px;padding:.6rem 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.dayrow:hover{text-decoration:none}
+.dayrow:hover .dlabel{color:var(--accent)}
+.dnum{font:700 28px/1 var(--serif);text-align:center;font-variant-numeric:tabular-nums}
+.dmain{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.dlabel{font-size:15px}
+.dlabel small{margin-left:.35rem;font-size:12px;color:var(--faint)}
+.dbar{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden}
+.dbar i{display:block;height:100%;transition:opacity .15s}
+.c-free{background:var(--c-free)}.c-nodes{background:var(--c-nodes)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
+.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=nodes] .dbar i:not(.c-nodes),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
+.dcount{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:14px}
+@media (min-width:560px){.catgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="sitehead"><h1>日报</h1><a href="rss.xml">RSS 订阅</a></header>
-<section class="latest">
-<h2><a href="2026-12-24.html">12月24日 · 星期四</a></h2>
-<p class="stats">第 15 期 · <span id="hero-meta" data-total="90" data-full="&lt;b&gt;90&lt;/b&gt; 条"><b>90</b> 条</span></p>
+<header class="sitehead">
+<div class="row"><h1>日报</h1><a class="chip rss" href="rss.xml">RSS 订阅</a></div>
+<p>每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</p>
+</header>
 <details class="idbar"><summary><span>我的身份：<span id="idnow">游客</span><span id="idhidden" hidden></span></span><i class="chev" aria-hidden="true"></i></summary><div class="idpills"><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客，只看游客也能用的内容</span></div></details>
+<section class="latest card">
+<p class="kicker">最新一期 · 第 15 期</p>
+<h2><a href="2026-12-24.html">12月24日 · 星期四</a></h2>
+<p class="stats" id="hero-meta" data-total="90" data-full="&lt;b&gt;90&lt;/b&gt; 条精选 · linux.do 65 · NodeLoc 25"><b>90</b> 条精选 · linux.do 65 · NodeLoc 25</p>
+<nav class="catgrid" id="hero-cats" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 1}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 4}}" aria-label="本期分类"><a href="2026-12-24.html?c=free" data-cat="free" data-count="28"><b>28</b><span class="lbl"><span class="dot d-free"></span>免费</span></a><a href="2026-12-24.html?c=nodes" data-cat="nodes" data-count="2"><b>2</b><span class="lbl"><span class="dot d-nodes"></span>节点</span></a><a href="2026-12-24.html?c=subs" data-cat="subs" data-count="16"><b>16</b><span class="lbl"><span class="dot d-subs"></span>订阅</span></a><a href="2026-12-24.html?c=models" data-cat="models" data-count="6"><b>6</b><span class="lbl"><span class="dot d-models"></span>模型</span></a><a href="2026-12-24.html?c=tools" data-cat="tools" data-count="22"><b>22</b><span class="lbl"><span class="dot d-tools"></span>工具</span></a><a href="2026-12-24.html?c=infra" data-cat="infra" data-count="16"><b>16</b><span class="lbl"><span class="dot d-infra"></span>网络</span></a></nav>
 <div class="hl">
-<ol id="hero-hl" data-max="3">
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1342"><b>【福利】免费分享高速 DeepSeek V4.1 Flash 公益 API</b><span class="why"><span class="fl f-ok">API</span>类型二直发 key，baseurl https://api-cdn.f-api.site/v1，模型 deepseek-v4.1-flash，称 200 tok/s，额度/有效期未写、先到先得，禁倒卖刷量</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1377"><b>30分钟10亿token，可用DS，GLM，Kimi</b><span class="why"><span class="fl f-ok">API</span>楼主直发共享 key，baseurl https://ai.morris.xin/v1，可用 deepseek-v4.1-flash、deepseek-v4.1、glm-5.4、glm-5.4-flash、kimi-k3.2、kimi-k3.2-flash</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1373"><b>快开门，老乡送温暖（deepseek）-第二弹</b><span class="why"><span class="fl f-ok">API</span>deepseek 直发 key，baseurl https://sub2api.autorun.fun，回帖称实测约 108t/s</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1374"><b>【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 昨天晚上工作没了</b><span class="why"><span class="fl f-ok">API</span>直发 key，baseurl https://cc.autorun.fun，标题称 glm5.3 超高速 200t/s、配额 200（单位未写）</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1341"><b>晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5</b><span class="why"><span class="fl f-hot">限时</span>hub 新增 0.01 倍率渠道 deepseek-1214（channels/28330）与 opus-4-5（channels/28331），并发 10，自己建密钥，称量少先到先得</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1372"><b>NBAPI公益站 今天速度不错 给目前所有在使用的佬 所有人增加30$！猛蹬！！</b><span class="why"><span class="fl f-hot">限时</span>站方给目前所有在用用户每人自动增加 $30、无需兑换码，已在用应该自动到账；新用户经 LINUX DO Connect 登录，帖内未直接给站点链接、未写模型</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1390"><b>大肥鱼随缘浮上来了，继续1017，随时下沉</b><span class="why"><span class="fl f-hot">限时</span>新一轮 CDK 发 key，CDK 领取 https://cdk.linux.do/receive/3421142 ，帖称约 100 份、随时下沉，回帖已有「领到了」</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1395"><b>12/24 小特公益生图福利继续，名额有限只有50个</b><span class="why"><span class="fl f-hot">限时</span>公益生图 API 福利 50 名额先到先得，帖内 CDK 兑换后自建密钥</span></a></li>
-<li data-audience="all"><a href="2026-12-24.html#p1401"><b>200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！</b><span class="why"><span class="fl f-hot">限时</span>Devin 注册后连接 ChatGPT 自动到账 200 美元额度，app.devin.ai 注册后 Settings &gt; Connections 连接 ChatGPT，免绑卡</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1404"><b>【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭</b><span class="why"><span class="fl f-hot">限时</span>鸟站 birdman.us.ci 全站加 10 刀、新开 100 名额，DeepSeek/Grok 4.7/Party 分组额度将过期；已有账号登录领取，新用户经 LD 士多购买链接 https://ldstore.2bgame.dpdns.org/products/2 自带 10 刀兑换码、注册再送 5 刀</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1418"><b>Fireworks Nexus使用Github注册无需接码，有10个一周免费Pro邀请</b><span class="why"><span class="fl f-hot">限时</span>类型一需自己注册建密钥：Fireworks Nexus 用 GitHub 教育邮箱注册免接码，Pro价$8/月，楼主放10个一周免费Pro邀请，DeepSeek ultrafast需手动填模型id</span></a></li>
-<li data-audience="all"><a href="2026-12-24.html#p1422"><b>OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6</b><span class="why"><span class="fl f-hot">限时</span>OpenHands 联合 micro1 申请 $100 额度：先在 app.all-hands.dev 注册，再到 openhands.dev/freetokens 填邮箱、GitHub 用户名与使用计划并同意共享 agent 轨迹，审核后邮件通知、楼主称无到期；自行在 settings/api-keys 建密钥，baseurl https://llm-proxy.app.all-hands.dev，实测含 gpt-6.3-astra、claude-opus-5-6、Gemini、DeepSeek 等。</span></a></li>
-<li data-audience="linuxdo" hidden><a href="2026-12-24.html#p1339"><b>分享一个机场订阅 还有300G</b><span class="why"><span class="fl f-ok">节点</span>300G 机场订阅直接分享，先到先得、可能已被用。</span></a></li>
-<li data-audience="all"><a href="2026-12-24.html#p1369"><b>RecoveryFox × WonderFox 圣诞限时免费送正版软件</b><span class="why"><span class="fl f-hot">限时</span>RecoveryFox × WonderFox 圣诞限时 5 款正版软件免费领取</span></a></li>
-<li data-audience="nodeloc" hidden><a href="2026-12-24.html#p1379"><b>MultCloud 3 个月会员</b><span class="why"><span class="fl f-hot">限时</span>直发激活码 H8SFCGV5OR406N9F，MultCloud 3 个月会员</span></a></li>
-<li data-audience="all" hidden><a href="2026-12-24.html#p1380"><b>Noxc 5个域名价格改为免费</b><span class="why"><span class="fl f-hot">限时</span>aurora.quest、ember.homes、velvet.cyou、crystal.cyou、neon.cyou 五个后缀在 Noxc 改免费</span></a></li>
-<li data-audience="all" hidden><a href="2026-12-24.html#p1393"><b>今日ai资讯</b><span class="why"><span class="fl f-hot">限时</span>12-23 模型动态汇总：智谱 GLM-5.4 开放权重（754B/百万上下文）、OpenAI Agents API 预置编码智能体、Google Antigravity 远程智能体开放免费档，均附来源链接</span></a></li>
-<li data-audience="nodeloc" hidden><a href="2026-12-24.html#p1402"><b>【官方公告】🚀 1024Proxy 试用名额开放：动态住宅 IP 免费 CDK，免实名，即兑即用</b><span class="why"><span class="fl f-hot">限时</span>官方 15:17 新放一轮 10 个 100MB 动态住宅 IP CDK，先到先得；https://www.1024proxy.com 注册后 CDK 兑换页粘贴：NL100MB-S7W3M9、NL100MB-Q4K8X2、NL100MB-H6D1P5、NL100MB-Z9R4T7、NL100MB-B3N6V8、NL100MB-Y2C5J9、NL100MB-F8L1W4、NL100MB-M5Q7D3、NL100MB-X1G9H6、NL100MB-P4S2K8</span></a></li>
-<li data-audience="all" hidden><a href="2026-12-24.html#p1412"><b>搓了个集成探针、网站监控、在线SSH和订阅管理的新工具（无需服务器），欢迎体验~</b><span class="why"><span class="fl f-hot">限时</span>LunaProbe 17:20 更新：服务器费用管理与到期提醒、订阅管理板块、优化加载，github.com/MarSeventh/LunaProbe</span></a></li>
-<li data-audience="nodeloc" hidden><a href="2026-12-24.html#p1417"><b>圣诞节活动：fj.kg在Noxc的价格改为0NL</b><span class="why"><span class="fl f-hot">限时</span>fj.kg 域名在 Noxc 限时 0NL 至 12/26 08:00</span></a></li>
-<li data-audience="all" hidden><a href="2026-12-24.html#p1420"><b>【开源自荐】我的ai额度娘，监督你的ai使用节奏！</b><span class="why"><span class="fl f-hot">限时</span>macOS菜单栏桌宠聚合Claude/Codex/Antigravity额度与重置倒计时、额度不足提醒，仓库 github.com/chd44/claude-quota-pet</span></a></li>
-<li data-audience="all" hidden><a href="2026-12-24.html#p1428"><b>Noxc积分系统下线补偿来了！</b><span class="why"><span class="fl f-hot">限时</span>Noxc 管理员称积分系统下线补偿「我给每个人+50个配额了」（免费域名配额，帖内未写领取步骤/到期，帖主自述未核实）</span></a></li>
+<p class="hlh">本期重点</p>
+<ol id="hero-hl" data-max="5">
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1342">【福利】免费分享高速 DeepSeek V4.1 Flash 公益 API</a><div class="why"><span class="tag t-api">含 API</span><span>类型二直发 key，baseurl https://api-cdn.f-api.site/v1，模型 deepseek-v4.1-flash，称 200 tok/s，额度/有效期未写、先到先得，禁倒卖刷量</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1377">30分钟10亿token，可用DS，GLM，Kimi</a><div class="why"><span class="tag t-api">含 API</span><span>楼主直发共享 key，baseurl https://ai.morris.xin/v1，可用 deepseek-v4.1-flash、deepseek-v4.1、glm-5.4、glm-5.4-flash、kimi-k3.2、kimi-k3.2-flash</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1373">快开门，老乡送温暖（deepseek）-第二弹</a><div class="why"><span class="tag t-api">含 API</span><span>deepseek 直发 key，baseurl https://sub2api.autorun.fun，回帖称实测约 108t/s</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1374">【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 昨天晚上工作没了</a><div class="why"><span class="tag t-api">含 API</span><span>直发 key，baseurl https://cc.autorun.fun，标题称 glm5.3 超高速 200t/s、配额 200（单位未写）</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1341">晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5</a><div class="why"><span class="tag t-hot">限时</span><span>hub 新增 0.01 倍率渠道 deepseek-1214（channels/28330）与 opus-4-5（channels/28331），并发 10，自己建密钥，称量少先到先得</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1372">NBAPI公益站 今天速度不错 给目前所有在使用的佬 所有人增加30$！猛蹬！！</a><div class="why"><span class="tag t-hot">限时</span><span>站方给目前所有在用用户每人自动增加 $30、无需兑换码，已在用应该自动到账；新用户经 LINUX DO Connect 登录，帖内未直接给站点链接、未写模型</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1390">大肥鱼随缘浮上来了，继续1017，随时下沉</a><div class="why"><span class="tag t-hot">限时</span><span>新一轮 CDK 发 key，CDK 领取 https://cdk.linux.do/receive/3421142 ，帖称约 100 份、随时下沉，回帖已有「领到了」</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1395">12/24 小特公益生图福利继续，名额有限只有50个</a><div class="why"><span class="tag t-hot">限时</span><span>公益生图 API 福利 50 名额先到先得，帖内 CDK 兑换后自建密钥</span></div></div></li>
+<li data-audience="all"><div><a href="2026-12-24.html#p1401">200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！</a><div class="why"><span class="tag t-hot">限时</span><span>Devin 注册后连接 ChatGPT 自动到账 200 美元额度，app.devin.ai 注册后 Settings &gt; Connections 连接 ChatGPT，免绑卡</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1404">【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭</a><div class="why"><span class="tag t-hot">限时</span><span>鸟站 birdman.us.ci 全站加 10 刀、新开 100 名额，DeepSeek/Grok 4.7/Party 分组额度将过期；已有账号登录领取，新用户经 LD 士多购买链接 https://ldstore.2bgame.dpdns.org/products/2 自带 10 刀兑换码、注册再送 5 刀</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1418">Fireworks Nexus使用Github注册无需接码，有10个一周免费Pro邀请</a><div class="why"><span class="tag t-hot">限时</span><span>类型一需自己注册建密钥：Fireworks Nexus 用 GitHub 教育邮箱注册免接码，Pro价$8/月，楼主放10个一周免费Pro邀请，DeepSeek ultrafast需手动填模型id</span></div></div></li>
+<li data-audience="all"><div><a href="2026-12-24.html#p1422">OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6</a><div class="why"><span class="tag t-hot">限时</span><span>OpenHands 联合 micro1 申请 $100 额度：先在 app.all-hands.dev 注册，再到 openhands.dev/freetokens 填邮箱、GitHub 用户名与使用计划并同意共享 agent 轨迹，审核后邮件通知、楼主称无到期；自行在 settings/api-keys 建密钥，baseurl https://llm-proxy.app.all-hands.dev，实测含 gpt-6.3-astra、claude-opus-5-6、Gemini、DeepSeek 等。</span></div></div></li>
+<li data-audience="linuxdo" hidden><div><a href="2026-12-24.html#p1339">分享一个机场订阅 还有300G</a><div class="why"><span class="tag t-hot">限时</span><span>300G 机场订阅直接分享，先到先得、可能已被用。</span></div></div></li>
+<li data-audience="all"><div><a href="2026-12-24.html#p1369">RecoveryFox × WonderFox 圣诞限时免费送正版软件</a><div class="why"><span class="tag t-hot">限时</span><span>RecoveryFox × WonderFox 圣诞限时 5 款正版软件免费领取</span></div></div></li>
+<li data-audience="nodeloc" hidden><div><a href="2026-12-24.html#p1379">MultCloud 3 个月会员</a><div class="why"><span class="tag t-hot">限时</span><span>直发激活码 H8SFCGV5OR406N9F，MultCloud 3 个月会员</span></div></div></li>
+<li data-audience="all"><div><a href="2026-12-24.html#p1380">Noxc 5个域名价格改为免费</a><div class="why"><span class="tag t-hot">限时</span><span>aurora.quest、ember.homes、velvet.cyou、crystal.cyou、neon.cyou 五个后缀在 Noxc 改免费</span></div></div></li>
+<li data-audience="all"><div><a href="2026-12-24.html#p1393">今日ai资讯</a><div class="why"><span class="tag t-hot">限时</span><span>12-23 模型动态汇总：智谱 GLM-5.4 开放权重（754B/百万上下文）、OpenAI Agents API 预置编码智能体、Google Antigravity 远程智能体开放免费档，均附来源链接</span></div></div></li>
+<li data-audience="nodeloc" hidden><div><a href="2026-12-24.html#p1402">【官方公告】🚀 1024Proxy 试用名额开放：动态住宅 IP 免费 CDK，免实名，即兑即用</a><div class="why"><span class="tag t-hot">限时</span><span>官方 15:17 新放一轮 10 个 100MB 动态住宅 IP CDK，先到先得；https://www.1024proxy.com 注册后 CDK 兑换页粘贴：NL100MB-S7W3M9、NL100MB-Q4K8X2、NL100MB-H6D1P5、NL100MB-Z9R4T7、NL100MB-B3N6V8、NL100MB-Y2C5J9、NL100MB-F8L1W4、NL100MB-M5Q7D3、NL100MB-X1G9H6、NL100MB-P4S2K8</span></div></div></li>
+<li data-audience="all" hidden><div><a href="2026-12-24.html#p1412">搓了个集成探针、网站监控、在线SSH和订阅管理的新工具（无需服务器），欢迎体验~</a><div class="why"><span class="tag t-hot">限时</span><span>LunaProbe 17:20 更新：服务器费用管理与到期提醒、订阅管理板块、优化加载，github.com/MarSeventh/LunaProbe</span></div></div></li>
+<li data-audience="nodeloc" hidden><div><a href="2026-12-24.html#p1417">圣诞节活动：fj.kg在Noxc的价格改为0NL</a><div class="why"><span class="tag t-hot">限时</span><span>fj.kg 域名在 Noxc 限时 0NL 至 12/26 08:00</span></div></div></li>
+<li data-audience="all" hidden><div><a href="2026-12-24.html#p1420">【开源自荐】我的ai额度娘，监督你的ai使用节奏！</a><div class="why"><span class="tag t-hot">限时</span><span>macOS菜单栏桌宠聚合Claude/Codex/Antigravity额度与重置倒计时、额度不足提醒，仓库 github.com/chd44/claude-quota-pet</span></div></div></li>
+<li data-audience="all" hidden><div><a href="2026-12-24.html#p1428">Noxc积分系统下线补偿来了！</a><div class="why"><span class="tag t-hot">限时</span><span>Noxc 管理员称积分系统下线补偿「我给每个人+50个配额了」（免费域名配额，帖内未写领取步骤/到期，帖主自述未核实）</span></div></div></li>
 </ol>
 </div>
-<a class="btn" href="2026-12-24.html">阅读本期</a>
-<nav class="catlinks" id="hero-cats" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 1}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 4}}" aria-label="本期分类"><a href="2026-12-24.html?c=free" data-cat="free" data-count="28">免费<b>28</b></a><a href="2026-12-24.html?c=nodes" data-cat="nodes" data-count="2">节点<b>2</b></a><a href="2026-12-24.html?c=subs" data-cat="subs" data-count="16">订阅<b>16</b></a><a href="2026-12-24.html?c=models" data-cat="models" data-count="6">模型<b>6</b></a><a href="2026-12-24.html?c=tools" data-cat="tools" data-count="22">工具<b>22</b></a><a href="2026-12-24.html?c=infra" data-cat="infra" data-count="16">网络<b>16</b></a></nav>
+<a class="btn" href="2026-12-24.html">阅读本期 →</a>
 </section>
 <section class="archive">
-<div class="archead"><h2>往期</h2><span class="result" id="result" aria-live="polite"></span></div>
-<noscript><style>.ranges,.dates,.idbar{display:none}</style></noscript>
-<details class="filter"><summary>按分类或日期筛选<i class="chev" aria-hidden="true"></i></summary>
-<nav class="chips" aria-label="按分类筛选"><a class="chip" href="index.html" data-cat="">全部</a><a class="chip" href="cat-free.html" data-cat="free">免费</a><a class="chip" href="cat-nodes.html" data-cat="nodes">节点</a><a class="chip" href="cat-subs.html" data-cat="subs">订阅</a><a class="chip" href="cat-models.html" data-cat="models">模型</a><a class="chip" href="cat-tools.html" data-cat="tools">工具</a><a class="chip" href="cat-infra.html" data-cat="infra">网络</a></nav>
-<div class="ranges"><a class="chip" href="#" data-range="all">不限日期</a><a class="chip" href="#" data-range="7">近 7 天</a><a class="chip" href="#" data-range="30">近 30 天</a><a class="chip" href="#" data-range="month">本月</a></div>
+<div class="archead"><h2>往期</h2><span class="result" id="result" aria-live="polite">15 期 · 1404 条</span></div>
+<nav class="chips" aria-label="按分类筛选"><a class="chip" href="index.html" data-cat="">全部</a><a class="chip" href="cat-free.html" data-cat="free"><span class="dot d-free"></span>免费</a><a class="chip" href="cat-nodes.html" data-cat="nodes"><span class="dot d-nodes"></span>节点</a><a class="chip" href="cat-subs.html" data-cat="subs"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html" data-cat="models"><span class="dot d-models"></span>模型</a><a class="chip" href="cat-tools.html" data-cat="tools"><span class="dot d-tools"></span>工具</a><a class="chip" href="cat-infra.html" data-cat="infra"><span class="dot d-infra"></span>网络</a></nav>
+<noscript><style>.datef{display:none}</style></noscript>
+<details class="datef"><summary>按日期筛选</summary>
+<div class="ranges"><a class="chip" href="#" data-range="7">近 7 天</a><a class="chip" href="#" data-range="30">近 30 天</a><a class="chip" href="#" data-range="month">本月</a><a class="chip" href="#" data-range="all">全部</a></div>
 <div class="dates"><input type="date" id="from" min="2026-12-10" max="2026-12-24" aria-label="开始日期"> 至 <input type="date" id="to" min="2026-12-10" max="2026-12-24" aria-label="结束日期"></div>
 </details>
-<div class="month" id="m-2026-12">
-<a class="dayrow" href="2026-12-24.html" data-d="2026-12-24" data-free="28" data-nodes="2" data-subs="16" data-models="6" data-tools="22" data-infra="16" data-total="90" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 1}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 4}}"><span class="d">12月24日</span><small>星期四</small><span class="dcount">90 条</span></a>
-<a class="dayrow" href="2026-12-23.html" data-d="2026-12-23" data-free="25" data-nodes="0" data-subs="28" data-models="4" data-tools="15" data-infra="13" data-total="85" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 16, &quot;nodeloc&quot;: 2}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}, &quot;infra&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 4}}"><span class="d">12月23日</span><small>星期三</small><span class="dcount">85 条</span></a>
-<a class="dayrow" href="2026-12-22.html" data-d="2026-12-22" data-free="26" data-nodes="0" data-subs="25" data-models="9" data-tools="18" data-infra="11" data-total="89" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 19, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 1}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}}"><span class="d">12月22日</span><small>星期二</small><span class="dcount">89 条</span></a>
-<a class="dayrow" href="2026-12-21.html" data-d="2026-12-21" data-free="22" data-nodes="0" data-subs="18" data-models="7" data-tools="29" data-infra="14" data-total="90" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 18, &quot;nodeloc&quot;: 3}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 5, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 6, &quot;nodeloc&quot;: 1}}"><span class="d">12月21日</span><small>星期一</small><span class="dcount">90 条</span></a>
-<a class="dayrow" href="2026-12-20.html" data-d="2026-12-20" data-free="26" data-nodes="0" data-subs="27" data-models="2" data-tools="20" data-infra="18" data-total="93" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 21, &quot;nodeloc&quot;: 1}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 0}}"><span class="d">12月20日</span><small>星期日</small><span class="dcount">93 条</span></a>
-<a class="dayrow" href="2026-12-19.html" data-d="2026-12-19" data-free="26" data-nodes="0" data-subs="31" data-models="7" data-tools="13" data-infra="14" data-total="91" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 18, &quot;nodeloc&quot;: 4}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}}"><span class="d">12月19日</span><small>星期六</small><span class="dcount">91 条</span></a>
-<a class="dayrow" href="2026-12-18.html" data-d="2026-12-18" data-free="24" data-nodes="0" data-subs="22" data-models="8" data-tools="26" data-infra="11" data-total="91" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 15, &quot;nodeloc&quot;: 3}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 2}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}}"><span class="d">12月18日</span><small>星期五</small><span class="dcount">91 条</span></a>
-<a class="dayrow" href="2026-12-17.html" data-d="2026-12-17" data-free="24" data-nodes="0" data-subs="28" data-models="8" data-tools="20" data-infra="20" data-total="100" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 8, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 5, &quot;nodeloc&quot;: 3}}"><span class="d">12月17日</span><small>星期四</small><span class="dcount">100 条</span></a>
-<a class="dayrow" href="2026-12-16.html" data-d="2026-12-16" data-free="27" data-nodes="0" data-subs="16" data-models="9" data-tools="19" data-infra="14" data-total="85" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 2}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 6, &quot;nodeloc&quot;: 2}}"><span class="d">12月16日</span><small>星期三</small><span class="dcount">85 条</span></a>
-<a class="dayrow" href="2026-12-15.html" data-d="2026-12-15" data-free="17" data-nodes="0" data-subs="8" data-models="9" data-tools="12" data-infra="5" data-total="51" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 10, &quot;nodeloc&quot;: 1}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 2}}"><span class="d">12月15日</span><small>星期二</small><span class="dcount">51 条</span></a>
-<a class="dayrow" href="2026-12-14.html" data-d="2026-12-14" data-free="24" data-nodes="0" data-subs="18" data-models="11" data-tools="21" data-infra="17" data-total="91" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 2}}"><span class="d">12月14日</span><small>星期一</small><span class="dcount">91 条</span></a>
-<a class="dayrow" href="2026-12-13.html" data-d="2026-12-13" data-free="25" data-nodes="0" data-subs="21" data-models="8" data-tools="27" data-infra="13" data-total="94" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 5}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 4}}"><span class="d">12月13日</span><small>星期日</small><span class="dcount">94 条</span></a>
-<a class="dayrow" href="2026-12-12.html" data-d="2026-12-12" data-free="26" data-nodes="0" data-subs="47" data-models="12" data-tools="20" data-infra="21" data-total="126" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 4}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 7}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 1}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 7}}"><span class="d">12月12日</span><small>星期六</small><span class="dcount">126 条</span></a>
-<a class="dayrow" href="2026-12-11.html" data-d="2026-12-11" data-free="25" data-nodes="0" data-subs="46" data-models="14" data-tools="20" data-infra="12" data-total="117" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 10, &quot;nodeloc&quot;: 3}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 3}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 1}}"><span class="d">12月11日</span><small>星期五</small><span class="dcount">117 条</span></a>
-<a class="dayrow" href="2026-12-10.html" data-d="2026-12-10" data-free="35" data-nodes="0" data-subs="29" data-models="13" data-tools="22" data-infra="12" data-total="111" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 12, &quot;nodeloc&quot;: 1}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}}"><span class="d">12月10日</span><small>星期四</small><span class="dcount">111 条</span></a>
-</div>
+<details class="month" id="m-2026-12" open>
+<summary>2026 年 12 月<span class="mmeta">15 期 · 1404 条</span></summary>
+<a class="dayrow" href="2026-12-24.html" data-d="2026-12-24" data-free="28" data-nodes="2" data-subs="16" data-models="6" data-tools="22" data-infra="16" data-total="90" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 1}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 4}}"><span class="dnum">24</span><span class="dmain"><span class="dlabel">星期四<small>第 15 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:28" title="免费 28"></i><i class="c-nodes" style="flex-grow:2" title="节点 2"></i><i class="c-subs" style="flex-grow:16" title="订阅 16"></i><i class="c-models" style="flex-grow:6" title="模型 6"></i><i class="c-tools" style="flex-grow:22" title="工具 22"></i><i class="c-infra" style="flex-grow:16" title="网络 16"></i></span></span><span class="dcount">90 条</span></a>
+<a class="dayrow" href="2026-12-23.html" data-d="2026-12-23" data-free="25" data-nodes="0" data-subs="28" data-models="4" data-tools="15" data-infra="13" data-total="85" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 16, &quot;nodeloc&quot;: 2}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}, &quot;infra&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 4}}"><span class="dnum">23</span><span class="dmain"><span class="dlabel">星期三<small>第 14 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:25" title="免费 25"></i><i class="c-subs" style="flex-grow:28" title="订阅 28"></i><i class="c-models" style="flex-grow:4" title="模型 4"></i><i class="c-tools" style="flex-grow:15" title="工具 15"></i><i class="c-infra" style="flex-grow:13" title="网络 13"></i></span></span><span class="dcount">85 条</span></a>
+<a class="dayrow" href="2026-12-22.html" data-d="2026-12-22" data-free="26" data-nodes="0" data-subs="25" data-models="9" data-tools="18" data-infra="11" data-total="89" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 19, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 1}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}}"><span class="dnum">22</span><span class="dmain"><span class="dlabel">星期二<small>第 13 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:26" title="免费 26"></i><i class="c-subs" style="flex-grow:25" title="订阅 25"></i><i class="c-models" style="flex-grow:9" title="模型 9"></i><i class="c-tools" style="flex-grow:18" title="工具 18"></i><i class="c-infra" style="flex-grow:11" title="网络 11"></i></span></span><span class="dcount">89 条</span></a>
+<a class="dayrow" href="2026-12-21.html" data-d="2026-12-21" data-free="22" data-nodes="0" data-subs="18" data-models="7" data-tools="29" data-infra="14" data-total="90" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 18, &quot;nodeloc&quot;: 3}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 5, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 6, &quot;nodeloc&quot;: 1}}"><span class="dnum">21</span><span class="dmain"><span class="dlabel">星期一<small>第 12 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:22" title="免费 22"></i><i class="c-subs" style="flex-grow:18" title="订阅 18"></i><i class="c-models" style="flex-grow:7" title="模型 7"></i><i class="c-tools" style="flex-grow:29" title="工具 29"></i><i class="c-infra" style="flex-grow:14" title="网络 14"></i></span></span><span class="dcount">90 条</span></a>
+<a class="dayrow" href="2026-12-20.html" data-d="2026-12-20" data-free="26" data-nodes="0" data-subs="27" data-models="2" data-tools="20" data-infra="18" data-total="93" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 21, &quot;nodeloc&quot;: 1}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 0}}"><span class="dnum">20</span><span class="dmain"><span class="dlabel">星期日<small>第 11 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:26" title="免费 26"></i><i class="c-subs" style="flex-grow:27" title="订阅 27"></i><i class="c-models" style="flex-grow:2" title="模型 2"></i><i class="c-tools" style="flex-grow:20" title="工具 20"></i><i class="c-infra" style="flex-grow:18" title="网络 18"></i></span></span><span class="dcount">93 条</span></a>
+<a class="dayrow" href="2026-12-19.html" data-d="2026-12-19" data-free="26" data-nodes="0" data-subs="31" data-models="7" data-tools="13" data-infra="14" data-total="91" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 18, &quot;nodeloc&quot;: 4}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 1}}"><span class="dnum">19</span><span class="dmain"><span class="dlabel">星期六<small>第 10 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:26" title="免费 26"></i><i class="c-subs" style="flex-grow:31" title="订阅 31"></i><i class="c-models" style="flex-grow:7" title="模型 7"></i><i class="c-tools" style="flex-grow:13" title="工具 13"></i><i class="c-infra" style="flex-grow:14" title="网络 14"></i></span></span><span class="dcount">91 条</span></a>
+<a class="dayrow" href="2026-12-18.html" data-d="2026-12-18" data-free="24" data-nodes="0" data-subs="22" data-models="8" data-tools="26" data-infra="11" data-total="91" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 15, &quot;nodeloc&quot;: 3}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 2}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}}"><span class="dnum">18</span><span class="dmain"><span class="dlabel">星期五<small>第 9 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:24" title="免费 24"></i><i class="c-subs" style="flex-grow:22" title="订阅 22"></i><i class="c-models" style="flex-grow:8" title="模型 8"></i><i class="c-tools" style="flex-grow:26" title="工具 26"></i><i class="c-infra" style="flex-grow:11" title="网络 11"></i></span></span><span class="dcount">91 条</span></a>
+<a class="dayrow" href="2026-12-17.html" data-d="2026-12-17" data-free="24" data-nodes="0" data-subs="28" data-models="8" data-tools="20" data-infra="20" data-total="100" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 8, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 5, &quot;nodeloc&quot;: 3}}"><span class="dnum">17</span><span class="dmain"><span class="dlabel">星期四<small>第 8 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:24" title="免费 24"></i><i class="c-subs" style="flex-grow:28" title="订阅 28"></i><i class="c-models" style="flex-grow:8" title="模型 8"></i><i class="c-tools" style="flex-grow:20" title="工具 20"></i><i class="c-infra" style="flex-grow:20" title="网络 20"></i></span></span><span class="dcount">100 条</span></a>
+<a class="dayrow" href="2026-12-16.html" data-d="2026-12-16" data-free="27" data-nodes="0" data-subs="16" data-models="9" data-tools="19" data-infra="14" data-total="85" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 2}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 6, &quot;nodeloc&quot;: 2}}"><span class="dnum">16</span><span class="dmain"><span class="dlabel">星期三<small>第 7 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:27" title="免费 27"></i><i class="c-subs" style="flex-grow:16" title="订阅 16"></i><i class="c-models" style="flex-grow:9" title="模型 9"></i><i class="c-tools" style="flex-grow:19" title="工具 19"></i><i class="c-infra" style="flex-grow:14" title="网络 14"></i></span></span><span class="dcount">85 条</span></a>
+<a class="dayrow" href="2026-12-15.html" data-d="2026-12-15" data-free="17" data-nodes="0" data-subs="8" data-models="9" data-tools="12" data-infra="5" data-total="51" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 10, &quot;nodeloc&quot;: 1}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 2}}"><span class="dnum">15</span><span class="dmain"><span class="dlabel">星期二<small>第 6 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:17" title="免费 17"></i><i class="c-subs" style="flex-grow:8" title="订阅 8"></i><i class="c-models" style="flex-grow:9" title="模型 9"></i><i class="c-tools" style="flex-grow:12" title="工具 12"></i><i class="c-infra" style="flex-grow:5" title="网络 5"></i></span></span><span class="dcount">51 条</span></a>
+<a class="dayrow" href="2026-12-14.html" data-d="2026-12-14" data-free="24" data-nodes="0" data-subs="18" data-models="11" data-tools="21" data-infra="17" data-total="91" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 0}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 1}, &quot;models&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 2}}"><span class="dnum">14</span><span class="dmain"><span class="dlabel">星期一<small>第 5 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:24" title="免费 24"></i><i class="c-subs" style="flex-grow:18" title="订阅 18"></i><i class="c-models" style="flex-grow:11" title="模型 11"></i><i class="c-tools" style="flex-grow:21" title="工具 21"></i><i class="c-infra" style="flex-grow:17" title="网络 17"></i></span></span><span class="dcount">91 条</span></a>
+<a class="dayrow" href="2026-12-13.html" data-d="2026-12-13" data-free="25" data-nodes="0" data-subs="21" data-models="8" data-tools="27" data-infra="13" data-total="94" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 5}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 2, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 1, &quot;nodeloc&quot;: 4}}"><span class="dnum">13</span><span class="dmain"><span class="dlabel">星期日<small>第 4 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:25" title="免费 25"></i><i class="c-subs" style="flex-grow:21" title="订阅 21"></i><i class="c-models" style="flex-grow:8" title="模型 8"></i><i class="c-tools" style="flex-grow:27" title="工具 27"></i><i class="c-infra" style="flex-grow:13" title="网络 13"></i></span></span><span class="dcount">94 条</span></a>
+<a class="dayrow" href="2026-12-12.html" data-d="2026-12-12" data-free="26" data-nodes="0" data-subs="47" data-models="12" data-tools="20" data-infra="21" data-total="126" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 17, &quot;nodeloc&quot;: 4}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 7}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 3, &quot;nodeloc&quot;: 1}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 7}}"><span class="dnum">12</span><span class="dmain"><span class="dlabel">星期六<small>第 3 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:26" title="免费 26"></i><i class="c-subs" style="flex-grow:47" title="订阅 47"></i><i class="c-models" style="flex-grow:12" title="模型 12"></i><i class="c-tools" style="flex-grow:20" title="工具 20"></i><i class="c-infra" style="flex-grow:21" title="网络 21"></i></span></span><span class="dcount">126 条</span></a>
+<a class="dayrow" href="2026-12-11.html" data-d="2026-12-11" data-free="25" data-nodes="0" data-subs="46" data-models="14" data-tools="20" data-infra="12" data-total="117" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 10, &quot;nodeloc&quot;: 3}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 4, &quot;nodeloc&quot;: 3}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 1}}"><span class="dnum">11</span><span class="dmain"><span class="dlabel">星期五<small>第 2 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:25" title="免费 25"></i><i class="c-subs" style="flex-grow:46" title="订阅 46"></i><i class="c-models" style="flex-grow:14" title="模型 14"></i><i class="c-tools" style="flex-grow:20" title="工具 20"></i><i class="c-infra" style="flex-grow:12" title="网络 12"></i></span></span><span class="dcount">117 条</span></a>
+<a class="dayrow" href="2026-12-10.html" data-d="2026-12-10" data-free="35" data-nodes="0" data-subs="29" data-models="13" data-tools="22" data-infra="12" data-total="111" data-aud="{&quot;free&quot;: {&quot;linuxdo&quot;: 12, &quot;nodeloc&quot;: 1}, &quot;nodes&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;subs&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;models&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;tools&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}, &quot;infra&quot;: {&quot;linuxdo&quot;: 0, &quot;nodeloc&quot;: 0}}"><span class="dnum">10</span><span class="dmain"><span class="dlabel">星期四<small>第 1 期</small></span><span class="dbar"><i class="c-free" style="flex-grow:35" title="免费 35"></i><i class="c-subs" style="flex-grow:29" title="订阅 29"></i><i class="c-models" style="flex-grow:13" title="模型 13"></i><i class="c-tools" style="flex-grow:22" title="工具 22"></i><i class="c-infra" style="flex-grow:12" title="网络 12"></i></span></span><span class="dcount">111 条</span></a>
+</details>
 <p class="empty" id="empty" hidden>没有符合条件的日报</p>
-<button type="button" class="morebtn" id="moredays" hidden></button>
 </section>
 <footer>
-<p>内容来自公开论坛帖子的精选整理，每条附原帖链接。</p>
+<p>分类汇总：<a href="cat-free.html">免费</a> · <a href="cat-nodes.html">节点</a> · <a href="cat-subs.html">订阅</a> · <a href="cat-models.html">模型</a> · <a href="cat-tools.html">工具</a> · <a href="cat-infra.html">网络</a></p>
+<p><a href="rss.xml">RSS 订阅</a> · 内容来自公开论坛帖子的精选整理，每条附原帖链接。</p>
 </footer>
 </div>
 <script type="application/json" id="catnames">{"free": "免费", "nodes": "节点", "subs": "订阅", "models": "模型", "tools": "工具", "infra": "网络"}</script>
@@ -285,11 +328,10 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 (function(){
   var rows=[].slice.call(document.querySelectorAll('.dayrow'));
   if(!rows.length) return;
-  var SHOWN=7, SLACK=2, showAll=false;
   var latest=rows[0].dataset.d;
+  var archive=document.querySelector('.archive');
   var result=document.getElementById('result');
   var fromEl=document.getElementById('from'), toEl=document.getElementById('to');
-  var moreDays=document.getElementById('moredays');
   var CATNAMES=JSON.parse(document.getElementById('catnames').textContent);
   var state={from:'',to:'',cat:''};
   var params=new URLSearchParams(location.search);
@@ -324,6 +366,7 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
       a.classList.toggle('on',state.from===r[0]&&state.to===r[1]);
     });
     document.querySelectorAll('.chips [data-cat]').forEach(function(a){a.classList.toggle('on',a.dataset.cat===state.cat);});
+    if(archive){ if(state.cat) archive.dataset.cat=state.cat; else delete archive.dataset.cat; }
   }
   function applyHero(){
     var cats=document.getElementById('hero-cats');
@@ -333,16 +376,18 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
         var c=a.dataset.cat, base=parseInt(a.dataset.count||'0',10);
         var v=Math.max(0,base-restricted(aud,c));
         a.querySelector('b').textContent=v;
-        a.hidden=v===0;
+        a.classList.toggle('zero',v===0);
       });
-      var hid=restricted(aud,'');
-      if(window.ribaoHiddenNote) window.ribaoHiddenNote(hid);
       var meta=document.getElementById('hero-meta');
-      if(meta) meta.innerHTML=hid>0?('<b>'+(parseInt(meta.dataset.total||'0',10)-hid)+'</b> 条'):meta.dataset.full;
+      if(meta){
+        var hid=restricted(aud,'');
+        var vis=parseInt(meta.dataset.total||'0',10)-hid;
+        meta.innerHTML=hid>0?('<b>'+vis+'</b> 条可见 · 已按身份隐藏 '+hid+' 条'):meta.dataset.full;
+      }
     }
     var hl=document.getElementById('hero-hl');
     if(hl){
-      var max=parseInt(hl.dataset.max||'3',10), k=0;
+      var max=parseInt(hl.dataset.max||'5',10), k=0;
       hl.querySelectorAll('li[data-audience]').forEach(function(li){
         var ok=visible(li.dataset.audience)&&k<max; li.hidden=!ok; if(ok) k++;
       });
@@ -350,26 +395,34 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
     }
   }
   function apply(){
-    var filtered=!!(state.cat||state.from||state.to), on=[];
+    var shown=0,total=0,hidden=0;
     rows.forEach(function(r){
-      var d=r.dataset.d, vc=visCount(r,state.cat);
+      var d=r.dataset.d;
       var inRange=(!state.from||d>=state.from)&&(!state.to||d<=state.to);
-      // The latest issue already leads the page; it is listed as a filter result only.
-      var ok=inRange&&vc>0&&(filtered||d!==latest);
+      var vc=visCount(r,state.cat);
+      var base=parseInt((state.cat?r.dataset[state.cat]:r.dataset.total)||'0',10);
+      var ok=inRange&&vc>0;
       r.hidden=!ok;
-      if(!ok) return;
-      on.push(r);
-      r.querySelector('.dcount').textContent=(state.cat?CATNAMES[state.cat]+' ':'')+vc+' 条';
-      r.href=d+'.html'+(state.cat?('?c='+state.cat):'');
+      if(ok){
+        shown++; total+=vc; hidden+=base-vc;
+        r.querySelector('.dcount').textContent=state.cat?(CATNAMES[state.cat]+' '+vc+' 条'):(vc+' 条');
+        r.href=d+'.html'+(state.cat?('?c='+state.cat):'');
+      }
     });
-    var fold=!filtered&&!showAll&&on.length>SHOWN+SLACK;
-    if(fold) on.slice(SHOWN).forEach(function(r){r.hidden=true;});
-    moreDays.hidden=!fold;
-    moreDays.textContent='更早的 '+(on.length-SHOWN)+' 期';
-    document.querySelectorAll('.month').forEach(function(m){m.hidden=!m.querySelector('.dayrow:not([hidden])');});
+    document.querySelectorAll('.month').forEach(function(m){
+      var vis=[].slice.call(m.querySelectorAll('.dayrow')).filter(function(r){return !r.hidden;});
+      m.hidden=!vis.length;
+      if(vis.length&&(state.cat||state.from||state.to)) m.open=true;
+      var mm=m.querySelector('.mmeta');
+      if(mm){var n=0; vis.forEach(function(r){n+=visCount(r,state.cat);}); mm.textContent=vis.length+' 期 · '+n+' 条';}
+    });
     applyHero();
-    document.getElementById('empty').hidden=on.length>0||!filtered;
-    result.innerHTML=filtered?((state.cat?CATNAMES[state.cat]+' · ':'')+on.length+' 期<a href="#" id="clear">清除</a>'):'';
+    var empty=document.getElementById('empty');
+    if(empty) empty.hidden=shown>0;
+    var filtered=state.cat||state.from||state.to;
+    var txt=shown?(shown+' 期 · '+total+' 条'):'没有符合条件的日报';
+    if(state.cat&&shown) txt='只看'+CATNAMES[state.cat]+' · '+txt;
+    result.innerHTML=txt+(filtered?' <a href="#" id="clear">清除</a>':'');
     var clear=document.getElementById('clear');
     if(clear) clear.addEventListener('click',function(e){e.preventDefault();state.from='';state.to='';state.cat='';fromEl.value='';toEl.value='';apply();markUI();});
     sync();
@@ -383,7 +436,6 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
     history.replaceState(null,'',s?('?'+s):location.pathname);
   }
   window.ribaoApplyAll=apply;
-  moreDays.addEventListener('click',function(){showAll=true;apply();});
   document.querySelectorAll('[data-range]').forEach(function(a){
     a.addEventListener('click',function(e){
       e.preventDefault();
@@ -402,7 +454,7 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
       apply();markUI();
     });
   });
-  if(state.cat||state.from||state.to) document.querySelector('.filter').open=true;
+  if(state.from||state.to){var df=document.querySelector('.datef'); if(df) df.open=true;}
   fromEl.value=state.from; toEl.value=state.to;
   apply();markUI();
 })();
