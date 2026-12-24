@@ -13,7 +13,7 @@
 :root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1d1a15;--ink2:#3e382f;--muted:#746d60;--faint:#a39b8b;--line:#e6dfcf;--line2:#d5cbb6;
 --accent:#a8322a;--accent-ink:#fff;--accent-soft:#f5e3dd;--warn:#8f540c;--warn-bg:#fbf0db;--ok:#2b6a3b;--ok-bg:#e1efe1;--bad:#9a2f2a;--bad-bg:#f6e0dd;
 --ld:#1e5d89;--ld-bg:#e2edf6;--nl:#674393;--nl-bg:#ede5f6;--code:#f1ebdf;
---c-free:#b8452f;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
+--c-free:#b8452f;--c-nodes:#0f766e;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
 --shadow:0 1px 2px rgba(70,50,20,.05),0 6px 18px rgba(70,50,20,.06);
 --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;
 --sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
@@ -21,7 +21,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#ece5d6;--ink2:#d2cab9;--muted:#a19988;--faint:#6f685b;--line:#2d2922;--line2:#3e382e;
 --accent:#e36b5f;--accent-ink:#1a0e0c;--accent-soft:#3a211d;--warn:#e3a957;--warn-bg:#31260f;--ok:#7fc78f;--ok-bg:#15301d;--bad:#ef8b81;--bad-bg:#3a1c19;
 --ld:#82b8e2;--ld-bg:#15293a;--nl:#bb9de8;--nl-bg:#291f3b;--code:#26221b;
---c-free:#e0745e;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
+--c-free:#e0745e;--c-nodes:#2dd4bf;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:3.75rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -57,7 +57,7 @@ a:hover{text-decoration:underline}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chip.on .n{color:inherit;opacity:.7}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
-.d-free{background:var(--c-free)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
+.d-free{background:var(--c-free)}.d-nodes{background:var(--c-nodes)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .hl{padding:1rem 1.1rem;margin:1.25rem 0 .5rem}
 .hl h2,.latest .hlh{margin:0 0 .35rem;font:700 17px/1.4 var(--serif)}
@@ -200,8 +200,8 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 .dlabel small{margin-left:.35rem;font-size:12px;color:var(--faint)}
 .dbar{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden}
 .dbar i{display:block;height:100%;transition:opacity .15s}
-.c-free{background:var(--c-free)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
-.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
+.c-free{background:var(--c-free)}.c-nodes{background:var(--c-nodes)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
+.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=nodes] .dbar i:not(.c-nodes),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
 .dcount{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:14px}
 .cathead{padding:1.5rem 0 .25rem}
@@ -214,10 +214,103 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <header class="cathead">
 <p class="kicker">分类汇总</p>
 <h1><span class="dot d-subs" style="width:12px;height:12px;vertical-align:middle;margin-right:.4rem"></span>订阅 · 账号 · 额度</h1>
-<p class="stats" id="cat-meta" data-total="364" data-issues="14" data-full="&lt;b&gt;364&lt;/b&gt; 条 · 14 期"><b>364</b> 条 · 14 期</p>
+<p class="stats" id="cat-meta" data-total="380" data-issues="15" data-full="&lt;b&gt;380&lt;/b&gt; 条 · 15 期"><b>380</b> 条 · 15 期</p>
 </header>
 <div class="idbar"><span class="idlabel">我的身份</span><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客</span><span class="idhidden" id="idhidden" hidden></span></div>
-<nav class="chips" aria-label="切换分类"><a class="chip" href="cat-free.html"><span class="dot d-free"></span>免费</a><a class="chip on" href="cat-subs.html"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html"><span class="dot d-models"></span>模型</a><a class="chip" href="cat-tools.html"><span class="dot d-tools"></span>工具</a><a class="chip" href="cat-infra.html"><span class="dot d-infra"></span>网络</a></nav>
+<nav class="chips" aria-label="切换分类"><a class="chip" href="cat-free.html"><span class="dot d-free"></span>免费</a><a class="chip" href="cat-nodes.html"><span class="dot d-nodes"></span>节点</a><a class="chip on" href="cat-subs.html"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html"><span class="dot d-models"></span>模型</a><a class="chip" href="cat-tools.html"><span class="dot d-tools"></span>工具</a><a class="chip" href="cat-infra.html"><span class="dot d-infra"></span>网络</a></nav>
+<section class="catgroup">
+<h2 id="2026-12-24"><a href="2026-12-24.html?c=subs#cat-subs">12月24日 · 星期四</a><span class="cnt"><span class="gcount">16</span> 条</span></h2>
+<article class="pick" id="p1344" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418555">grok bot 假期额度翻倍</a></h3>
+<p class="sum">帖内截图称 Grok Bot 假期额度翻倍至 1 月 4 日</p>
+</article>
+<article class="pick" id="p1350" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3417577">gpt plus一个月兑换，GeeksforGeeks 印度活动</a></h3>
+<p class="sum">直发兑换链接 https://chatgpt.com/promo/plus-1-month-free?promo_campaign=GeeksforGeeks ，回帖称不需绑卡、可能需印度节点</p>
+<p class="caution"><b>注意</b><span>已被点 19 次可能已被领</span></p>
+</article>
+<article class="pick" id="p1357" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3418121">手把手教你过 Antigravity客户端身份验证</a></h3>
+<p class="sum">网页端登录后从 Google 账号完成手机验证再回客户端</p>
+</article>
+<article class="pick" id="p1360" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418105">有人领到这个月Google AI Ultra的100刀赠金吗</a></h3>
+<p class="sum">多人反馈 Google AI Ultra 本月 100 刀赠金已到账，有人称这次要手动激活</p>
+<details class="comments"><summary>精选评论 4 条</summary><div class="clist"><div class="c"><p><span class="who">NightTroy</span>：拿到了，在AI studio的billing里面有显示<a class="orig" href="https://linux.do/t/topic/3418105/2" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">sun9527</span>：前几天就到了吧，看下 console.cloud.google.com/billing/credits<a class="orig" href="https://linux.do/t/topic/3418105/3" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">skyping</span>：到了，这次要手动激活好像<a class="orig" href="https://linux.do/t/topic/3418105/8" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">kevinkkk</span>：还没收到，楼主什么时候收到的<a class="orig" href="https://linux.do/t/topic/3418105/9" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+<article class="pick" id="p1361" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418215">Google AI Ultra 第三方登录可以在 openclaw.app 看用量</a></h3>
+<p class="sum">100 刀/月为 5x 用量，可在 openclaw.app 看用量百分比</p>
+</article>
+<article class="pick" id="p1362" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418292">谷歌美区学生认证已被清退</a></h3>
+<p class="sum">真实学生账号亦被清退且无邮件通知，依赖学生权益者注意</p>
+</article>
+<article class="pick" id="p1368" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/123921">Visible免费试用15天</a></h3>
+<p class="sum">无限流量+真实美国号、免绑卡，需支持 eSIM 真机</p>
+<p class="caution"><b>注意</b><span>作者写卡失败，成功率未验证</span></p>
+</article>
+<article class="pick" id="p1369" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/123911">RecoveryFox × WonderFox 圣诞限时免费送正版软件</a></h3>
+<p class="sum">RecoveryFox × WonderFox 圣诞限时 5 款正版软件免费领取</p>
+</article>
+<article class="pick" id="p1375" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418631">日区学生认证复活了！刚成功上车，保姆级教程分享</a></h3>
+<p class="sum">经 TG Bot（2.8 美元）走学生认证后切日区、720 日元/月；附文件：Verification-Exporter-Extension.zip</p>
+<p class="caution"><b>注意</b><span>失败勿连续重试、间隔 8~10 小时，Mastercard 绑卡较易过</span></p>
+</article>
+<article class="pick" id="p1379" data-audience="nodeloc">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-aud">N站专享</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/123949">MultCloud 3 个月会员</a></h3>
+<p class="sum">直发激活码 H8SFCGV5OR406N9F，MultCloud 3 个月会员</p>
+<p class="caution"><b>注意</b><span>帖内未写兑换入口/到期日/是否限新用户</span></p>
+</article>
+<article class="pick stale" id="p1381" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-stale">可能已失效</span></div>
+<h3><a href="https://linux.do/t/topic/3420145">gemini app 的一些榨干额度的技巧（持续更新，欢迎讨论补充）</a></h3>
+<p class="sum">标题写 Gemini、正文实际是 Muse 额度技巧合集：@文件引用代替粘贴全文、/focus 模式、/model 切小模型省额度、定期开新会话、长任务拆分；楼主称已用完 1.5 亿 token 额度</p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">lychee</span>：新注册的Muse已经没多少额度了吧 都是靠邀请拿额度</p></div><div class="c"><p><span class="who">zzzh</span>：新用户只有1亿token，写点东西很快就没了</p></div></div></details>
+</article>
+<article class="pick" id="p1383" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3420090">现在新注册的muse只有3次邀请了</a></h3>
+<p class="sum">新注册 Muse 邀请次数由 5 次降至 3 次（楼主及回帖互证），影响靠邀请攒额度的做法</p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">yangzheng2000</span>：以前是5次，现在改成3次了？？？？？？</p></div><div class="c"><p><span class="who">wuyiyiyi</span>：我前几天注册还有5次，今天一看也变3次了</p></div></div></details>
+</article>
+<article class="pick" id="p1397" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3421519">IOS google土区黑五坠落的佬，可以用谷歌新号刷下219里拉三个月的优惠，我一次成功了</a></h3>
+<p class="sum">土区新号 219 里拉/三月优惠实测，楼主称一次成功</p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">scrapy</span>：称该优惠很看运气</p></div><div class="c"><p><span class="who">HB4Daemon</span>：称自己直接拿到 PRO</p></div></div></details>
+</article>
+<article class="pick" id="p1403" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/124000">（免费薅美国手机号）Visible官方免费试用注册（15天，无需信用卡，无需自动续订）</a></h3>
+<p class="sum">Visible 15 天免费试用美国手机号，visible.com 免费试用页注册，可选 eSIM 或实体卡</p>
+<p class="caution"><b>注意</b><span>需邮箱+姓名+美国地址+IMEI，eSIM 需兼容设备</span></p>
+</article>
+<article class="pick" id="p1409" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3422644">谷歌的清退学信网学生还是终于来了，退款了，佬友们还有没有其他谷歌学生认证的方案</a></h3>
+<p class="sum">学信网学生认证被谷歌清退并退款的实测信号，楼主征集替代方案，可见回复未见可执行新方案</p>
+</article>
+<article class="pick" id="p1421" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/124061">Replit 圣诞活动：企业邮箱新注册送 2 个月 Pro（原价 $100/月，不绑卡）</a></h3>
+<p class="sum">企业邮箱新注册Replit送2个月Pro（原价$100/月）、不绑卡，活动链接 https://replit.com/refer/happy-holidays-2025</p>
+<p class="caution"><b>注意</b><span>需企业邮箱新注册，回复有人已领到；资格以活动页为准</span></p>
+</article>
+</section>
 <section class="catgroup">
 <h2 id="2026-12-23"><a href="2026-12-23.html?c=subs#cat-subs">12月23日 · 星期三</a><span class="cnt"><span class="gcount">28</span> 条</span></h2>
 <article class="pick" id="p1255" data-audience="all">

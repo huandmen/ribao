@@ -13,7 +13,7 @@
 :root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1d1a15;--ink2:#3e382f;--muted:#746d60;--faint:#a39b8b;--line:#e6dfcf;--line2:#d5cbb6;
 --accent:#a8322a;--accent-ink:#fff;--accent-soft:#f5e3dd;--warn:#8f540c;--warn-bg:#fbf0db;--ok:#2b6a3b;--ok-bg:#e1efe1;--bad:#9a2f2a;--bad-bg:#f6e0dd;
 --ld:#1e5d89;--ld-bg:#e2edf6;--nl:#674393;--nl-bg:#ede5f6;--code:#f1ebdf;
---c-free:#b8452f;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
+--c-free:#b8452f;--c-nodes:#0f766e;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
 --shadow:0 1px 2px rgba(70,50,20,.05),0 6px 18px rgba(70,50,20,.06);
 --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;
 --sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
@@ -21,7 +21,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#ece5d6;--ink2:#d2cab9;--muted:#a19988;--faint:#6f685b;--line:#2d2922;--line2:#3e382e;
 --accent:#e36b5f;--accent-ink:#1a0e0c;--accent-soft:#3a211d;--warn:#e3a957;--warn-bg:#31260f;--ok:#7fc78f;--ok-bg:#15301d;--bad:#ef8b81;--bad-bg:#3a1c19;
 --ld:#82b8e2;--ld-bg:#15293a;--nl:#bb9de8;--nl-bg:#291f3b;--code:#26221b;
---c-free:#e0745e;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
+--c-free:#e0745e;--c-nodes:#2dd4bf;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:3.75rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -57,7 +57,7 @@ a:hover{text-decoration:underline}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chip.on .n{color:inherit;opacity:.7}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
-.d-free{background:var(--c-free)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
+.d-free{background:var(--c-free)}.d-nodes{background:var(--c-nodes)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .hl{padding:1rem 1.1rem;margin:1.25rem 0 .5rem}
 .hl h2,.latest .hlh{margin:0 0 .35rem;font:700 17px/1.4 var(--serif)}
@@ -200,8 +200,8 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 .dlabel small{margin-left:.35rem;font-size:12px;color:var(--faint)}
 .dbar{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden}
 .dbar i{display:block;height:100%;transition:opacity .15s}
-.c-free{background:var(--c-free)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
-.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
+.c-free{background:var(--c-free)}.c-nodes{background:var(--c-nodes)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
+.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=nodes] .dbar i:not(.c-nodes),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
 .dcount{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:14px}
 .cathead{padding:1.5rem 0 .25rem}
@@ -224,7 +224,7 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <li><a href="#notes">状态追踪<span class="n">9</span></a></li>
 </ul>
 <h4>12 月</h4>
-<div class="cal"><span class="wd">一</span><span class="wd">二</span><span class="wd">三</span><span class="wd">四</span><span class="wd">五</span><span class="wd">六</span><span class="wd">日</span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><a href="2026-12-10.html" data-keepcat>10</a><a href="2026-12-11.html" data-keepcat>11</a><a href="2026-12-12.html" data-keepcat>12</a><a href="2026-12-13.html" data-keepcat>13</a><a href="2026-12-14.html" data-keepcat>14</a><a href="2026-12-15.html" data-keepcat>15</a><a href="2026-12-16.html" data-keepcat>16</a><a href="2026-12-17.html" data-keepcat>17</a><a href="2026-12-18.html" data-keepcat>18</a><span class="cur">19</span><a href="2026-12-20.html" data-keepcat>20</a><a href="2026-12-21.html" data-keepcat>21</a><a href="2026-12-22.html" data-keepcat>22</a><a href="2026-12-23.html" data-keepcat>23</a><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+<div class="cal"><span class="wd">一</span><span class="wd">二</span><span class="wd">三</span><span class="wd">四</span><span class="wd">五</span><span class="wd">六</span><span class="wd">日</span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><a href="2026-12-10.html" data-keepcat>10</a><a href="2026-12-11.html" data-keepcat>11</a><a href="2026-12-12.html" data-keepcat>12</a><a href="2026-12-13.html" data-keepcat>13</a><a href="2026-12-14.html" data-keepcat>14</a><a href="2026-12-15.html" data-keepcat>15</a><a href="2026-12-16.html" data-keepcat>16</a><a href="2026-12-17.html" data-keepcat>17</a><a href="2026-12-18.html" data-keepcat>18</a><span class="cur">19</span><a href="2026-12-20.html" data-keepcat>20</a><a href="2026-12-21.html" data-keepcat>21</a><a href="2026-12-22.html" data-keepcat>22</a><a href="2026-12-23.html" data-keepcat>23</a><a href="2026-12-24.html" data-keepcat>24</a><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
 <h4>翻页</h4>
 <div class="pn"><a href="2026-12-18.html" data-keepcat>‹ 上一期 12月18日</a><a href="2026-12-20.html" data-keepcat>下一期 12月20日 ›</a></div>
 </aside>

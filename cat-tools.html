@@ -13,7 +13,7 @@
 :root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1d1a15;--ink2:#3e382f;--muted:#746d60;--faint:#a39b8b;--line:#e6dfcf;--line2:#d5cbb6;
 --accent:#a8322a;--accent-ink:#fff;--accent-soft:#f5e3dd;--warn:#8f540c;--warn-bg:#fbf0db;--ok:#2b6a3b;--ok-bg:#e1efe1;--bad:#9a2f2a;--bad-bg:#f6e0dd;
 --ld:#1e5d89;--ld-bg:#e2edf6;--nl:#674393;--nl-bg:#ede5f6;--code:#f1ebdf;
---c-free:#b8452f;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
+--c-free:#b8452f;--c-nodes:#0f766e;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
 --shadow:0 1px 2px rgba(70,50,20,.05),0 6px 18px rgba(70,50,20,.06);
 --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;
 --sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
@@ -21,7 +21,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#ece5d6;--ink2:#d2cab9;--muted:#a19988;--faint:#6f685b;--line:#2d2922;--line2:#3e382e;
 --accent:#e36b5f;--accent-ink:#1a0e0c;--accent-soft:#3a211d;--warn:#e3a957;--warn-bg:#31260f;--ok:#7fc78f;--ok-bg:#15301d;--bad:#ef8b81;--bad-bg:#3a1c19;
 --ld:#82b8e2;--ld-bg:#15293a;--nl:#bb9de8;--nl-bg:#291f3b;--code:#26221b;
---c-free:#e0745e;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
+--c-free:#e0745e;--c-nodes:#2dd4bf;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:3.75rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -57,7 +57,7 @@ a:hover{text-decoration:underline}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chip.on .n{color:inherit;opacity:.7}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
-.d-free{background:var(--c-free)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
+.d-free{background:var(--c-free)}.d-nodes{background:var(--c-nodes)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .hl{padding:1rem 1.1rem;margin:1.25rem 0 .5rem}
 .hl h2,.latest .hlh{margin:0 0 .35rem;font:700 17px/1.4 var(--serif)}
@@ -200,8 +200,8 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 .dlabel small{margin-left:.35rem;font-size:12px;color:var(--faint)}
 .dbar{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden}
 .dbar i{display:block;height:100%;transition:opacity .15s}
-.c-free{background:var(--c-free)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
-.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
+.c-free{background:var(--c-free)}.c-nodes{background:var(--c-nodes)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
+.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=nodes] .dbar i:not(.c-nodes),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
 .dcount{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:14px}
 .cathead{padding:1.5rem 0 .25rem}
@@ -214,10 +214,134 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <header class="cathead">
 <p class="kicker">分类汇总</p>
 <h1><span class="dot d-tools" style="width:12px;height:12px;vertical-align:middle;margin-right:.4rem"></span>开源项目 · 工具</h1>
-<p class="stats" id="cat-meta" data-total="282" data-issues="14" data-full="&lt;b&gt;282&lt;/b&gt; 条 · 14 期"><b>282</b> 条 · 14 期</p>
+<p class="stats" id="cat-meta" data-total="304" data-issues="15" data-full="&lt;b&gt;304&lt;/b&gt; 条 · 15 期"><b>304</b> 条 · 15 期</p>
 </header>
 <div class="idbar"><span class="idlabel">我的身份</span><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客</span><span class="idhidden" id="idhidden" hidden></span></div>
-<nav class="chips" aria-label="切换分类"><a class="chip" href="cat-free.html"><span class="dot d-free"></span>免费</a><a class="chip" href="cat-subs.html"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html"><span class="dot d-models"></span>模型</a><a class="chip on" href="cat-tools.html"><span class="dot d-tools"></span>工具</a><a class="chip" href="cat-infra.html"><span class="dot d-infra"></span>网络</a></nav>
+<nav class="chips" aria-label="切换分类"><a class="chip" href="cat-free.html"><span class="dot d-free"></span>免费</a><a class="chip" href="cat-nodes.html"><span class="dot d-nodes"></span>节点</a><a class="chip" href="cat-subs.html"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html"><span class="dot d-models"></span>模型</a><a class="chip on" href="cat-tools.html"><span class="dot d-tools"></span>工具</a><a class="chip" href="cat-infra.html"><span class="dot d-infra"></span>网络</a></nav>
+<section class="catgroup">
+<h2 id="2026-12-24"><a href="2026-12-24.html?c=tools#cat-tools">12月24日 · 星期四</a><span class="cnt"><span class="gcount">22</span> 条</span></h2>
+<article class="pick" id="p1353" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3112925">极致轻量多 Agent 协作工具 agent-collab</a></h3>
+<p class="sum">v0.6.0 已支持 dsh，与原生 subagent 实测对比更快更省</p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">VictorQuqi</span>：新版本v0.6.0现已支持dsh（deepseek harness）！欢迎体验反馈～<a class="orig" href="https://linux.do/t/topic/3112925/49" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">VictorQuqi</span>：原生 subagent：8m46s / $3.24 / 58 工具调用；agent-collab：6m50s / $3.19 / 53 工具调用（对比数据仅供参考）<a class="orig" href="https://linux.do/t/topic/3112925/47" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+<article class="pick" id="p1354" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3417605">【开源推广】ProbeBox</a></h3>
+<p class="sum">开源 Agent 安全体检工具，7 个可复现检查+攻击链复现</p>
+</article>
+<article class="pick" id="p1355" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3417951">[开源推广] rime rag</a></h3>
+<p class="sum">小狼毫雾凇拼音 RAG 插件，ur 触发本地术语库检索</p>
+</article>
+<article class="pick" id="p1356" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418319">分享一个重构项目的提示词</a></h3>
+<p class="sum">面向 AI 编程工具的重构提示词模板：先审计出计划、小步重构、每阶段跑测试</p>
+</article>
+<article class="pick" id="p1358" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418276">以防你不知道，反重力触发审查后可能删已生成文件</a></h3>
+<p class="sum">Antigravity 触发审查后可能在未告知情况下删除已生成文件，重要产出及时备份/纳入版本管理</p>
+<p class="caution"><b>注意</b><span>重要产出及时备份/纳入版本管理</span></p>
+</article>
+<article class="pick" id="p1364" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/123929">七万星的DSH GO仓库被Github删除</a></h3>
+<p class="sum">七万星 DSH GO 仓库被 GitHub 删除，帖内为截图、无正文细节</p>
+</article>
+<article class="pick" id="p1370" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/123925">反重力app官方支持简体中文了</a></h3>
+<p class="sum">Antigravity app 官方支持简体中文，帖内仅截图</p>
+</article>
+<article class="pick" id="p1376" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/123936">Manus的Cue彻底开放，免邀请码免手机号了！</a></h3>
+<p class="sum">Manus Cue 入口 https://cue.manus.im/ 免邀请码免手机号开放</p>
+<p class="caution"><b>注意</b><span>回帖提醒新注册可能没有 Cue</span></p>
+</article>
+<article class="pick" id="p1382" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3420170">开源 Muse小助手：给 AI 智能体当手的 Windows 常驻助手，管理员权限点击、打字、截图、执行命令</a></h3>
+<p class="sum">开源 Windows 常驻助手（GitHub：mobaiit/muse-helper），给智能体管理员权限的点击/打字/截图/执行命令能力</p>
+<p class="caution"><b>注意</b><span>管理员权限风险需自行评估</span></p>
+</article>
+<article class="pick" id="p1391" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3420925">【开源推广】榨干网页版 Gemini 额度！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台</a></h3>
+<p class="sum">开源 GeminiOffice-Mod，零 API 费、Win 单文件 EXE，支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续（仓库 github.com/Cola-Echo/GeminiOffice-Mod）</p>
+<p class="caution"><b>注意</b><span>评论提醒有封号风险</span></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">qiuchen9528</span>：这玩意儿容易被封号吧<a class="orig" href="https://linux.do/t/topic/3420925/4" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+<article class="pick" id="p1398" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/123993">做了个轻量浏览器插件「链迹」，彻底解决刷论坛/视频站自带已读变色失效</a></h3>
+<p class="sum">轻量浏览器插件「链迹」解决论坛/视频站已读变色失效，刷帖实用</p>
+</article>
+<article class="pick" id="p1400" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3421833">【开源推广】GPT降智号有救啦！！！变废为宝！！</a></h3>
+<p class="sum">开源 Magpie 插件把 Devin 的 claude-opus-5.6 反代为本地 OpenAI 兼容接口 http://127.0.0.1:19090/v1，可接 OpenCode/Cursor/Cherry Studio（GitHub ethan-010203/magpie-devin-cloud）</p>
+<p class="caution"><b>注意</b><span>反代属灰色用法，帖内有封号担忧，未验证可用性（Lv2 区）</span></p>
+</article>
+<article class="pick" id="p1405" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3422336">【开源推广】TodoLite 一款由C++开发的精简待办事项托盘工具</a></h3>
+<p class="sum">TodoLite 1M/运行 3M、零遥测、本地存储、全局热键、Markdown，开源可直接取用（github.com/Dustray/TodoLite，Release v1.0.1）</p>
+</article>
+<article class="pick" id="p1412" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/122176">搓了个集成探针、网站监控、在线SSH和订阅管理的新工具（无需服务器），欢迎体验~</a></h3>
+<p class="sum">LunaProbe 17:20 更新：服务器费用管理与到期提醒、订阅管理板块、优化加载，github.com/MarSeventh/LunaProbe</p>
+</article>
+<article class="pick" id="p1413" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3423150">lazyclash，终端里的 Mihomo 客户端</a></h3>
+<p class="sum">clashctl 作者新开源的终端 TUI 客户端，测延迟/切节点/查连接可鼠标可键盘，目前仅 Linux、称后续适配 Windows/macOS</p>
+</article>
+<article class="pick" id="p1414" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/124037">AI-Ranklist：并排比较 GPT API 中转站的价格和测试指标</a></h3>
+<p class="sum">目录 ai-ranklist.com 收录 150 家面向国内用户的 GPT 中转站（楼主称），可并排比价格倍率/测试通过率/缓存命中率</p>
+<p class="caution"><b>注意</b><span>部分数字未经逐站核验，需同模型短请求核对实际扣费</span></p>
+</article>
+<article class="pick" id="p1419" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3423786">做了个给人类和 Agent 共用的轻量邮件客户端：Pigeon（Rust + 外置 WebUI，树莓派双 Gmail 约 19MB 内存）</a></h3>
+<p class="sum">开源MIT轻量邮件客户端Pigeon：Rust单二进制+外置WebUI、IMAP/SMTP/Gmail OAuth、CLI/HTTP API/SKILL.md供Agent用，树莓派双Gmail约19MB，仓库 github.com/fingergohappy/pigeon</p>
+</article>
+<article class="pick" id="p1420" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://linux.do/t/topic/3423765">【开源自荐】我的ai额度娘，监督你的ai使用节奏！</a></h3>
+<p class="sum">macOS菜单栏桌宠聚合Claude/Codex/Antigravity额度与重置倒计时、额度不足提醒，仓库 github.com/chd44/claude-quota-pet</p>
+</article>
+<article class="pick" id="p1423" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3424093">用 Rust 给 Windows 11 写了个桌面美化工具：Dock、顶栏、灵动岛、内置12 种布局</a></h3>
+<p class="sum">DeskGlaze：Rust + Win32 原生 Win11 桌面改造工具，无 Electron/WebView，楼主称安装包 &lt;1MB、内存 &lt;50MB；含 Dock、顶栏、灵动岛、12 种布局、窗口边框发光、桌面小组件、全局毛玻璃等，v0.1.0，仓库 github.com/DeskGlaze/DeskGlaze。</p>
+</article>
+<article class="pick" id="p1424" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3424010">【开源推广】实现Muse接入微信的同时有极快的回复速度”的新话题的反馈</a></h3>
+<p class="sum">CC2WeChat（github.com/Cerbur/CC2WeChat）基于微信官方 ClawBot ilink 协议接入 Muse，独立 Agent 会话+流式输出优化首响约 5 秒，支持图片/语音/文件、多模型切换、子 Agent、定时任务；v1.0.2 修会话标题、/new、多 Bot 等问题。</p>
+<p class="caution"><b>注意</b><span>ClawBot 仅部分微信用户开通/需邀请，未开通暂时用不了</span></p>
+<details class="comments"><summary>精选评论 4 条</summary><div class="clist"><div class="c"><p><span class="who">springyyds</span>：ClawBot有时候收不到消息，隔了几小时突然又恢复<a class="orig" href="https://linux.do/t/topic/3424010/2" rel="nofollow noopener">原文</a></p><div class="kids"><div class="c"><p><span class="who">Cerber</span>：目前没办法，腾讯的服务不稳定<a class="orig" href="https://linux.do/t/topic/3424010/3" rel="nofollow noopener">原文</a></p></div></div></div><div class="c"><p><span class="who">Temin</span>：ClawBot官方的服务也只是给一部分用户开通了，没开通的用户好像还用不了<a class="orig" href="https://linux.do/t/topic/3424010/5" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">Cerber</span>：（回复 #4）这个是需要邀请的，如果你的微信没有这个选项说明还没有被邀请，暂时用不了<a class="orig" href="https://linux.do/t/topic/3424010/6" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+<article class="pick" id="p1426" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3424417">【开源推广】一款极致轻量化的Rust + cpui 的mail 客户端，后台8M，前台23M</a></h3>
+<p class="sum">开源 mini-mail（dreamlonglll/mini-mail）：Rust+Cpui+Blitz 原生渲染无 webview，帖主自述后台常驻 8.4M、前台 23M、自用添加 9 个邮箱，支持 PC+Server+App 三端，Server 绑账号后 App/PC 添加 Server（可多个）以在国内访问 Gmail 等，需国外 VPS 做 Server（帖主自述未核实）</p>
+</article>
+<article class="pick" id="p1427" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3424407">各位用DeepSeek api的都接什么客户端？不想用claude cli了</a></h3>
+<p class="sum">DeepSeek harness 之外的客户端选择讨论：回复给出 pi（称比 dsh 省 token、插件少）与 opencode（称体验好于 dsh）两个具体替代，均为回帖者自述未核实</p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">blacksein</span>：用的pi 感觉比在dsh里用省不少token（装的插件少）<a class="orig" href="https://linux.do/t/topic/3424407/2" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">AAAAAAAAA</span>：感觉opencode也是个不错的选择吧。总体上，我觉得opencode和claudecode的体验比dsh好不少。<a class="orig" href="https://linux.do/t/topic/3424407/3" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+</section>
 <section class="catgroup">
 <h2 id="2026-12-23"><a href="2026-12-23.html?c=tools#cat-tools">12月23日 · 星期三</a><span class="cnt"><span class="gcount">15</span> 条</span></h2>
 <article class="pick" id="p1258" data-audience="all">

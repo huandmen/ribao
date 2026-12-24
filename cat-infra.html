@@ -13,7 +13,7 @@
 :root{--bg:#f5f1e8;--card:#fffdf8;--ink:#1d1a15;--ink2:#3e382f;--muted:#746d60;--faint:#a39b8b;--line:#e6dfcf;--line2:#d5cbb6;
 --accent:#a8322a;--accent-ink:#fff;--accent-soft:#f5e3dd;--warn:#8f540c;--warn-bg:#fbf0db;--ok:#2b6a3b;--ok-bg:#e1efe1;--bad:#9a2f2a;--bad-bg:#f6e0dd;
 --ld:#1e5d89;--ld-bg:#e2edf6;--nl:#674393;--nl-bg:#ede5f6;--code:#f1ebdf;
---c-free:#b8452f;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
+--c-free:#b8452f;--c-nodes:#0f766e;--c-subs:#c58b1b;--c-models:#3f6fa3;--c-tools:#3c8758;--c-infra:#7a5aa6;
 --shadow:0 1px 2px rgba(70,50,20,.05),0 6px 18px rgba(70,50,20,.06);
 --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;
 --sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
@@ -21,7 +21,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#14120e;--card:#1d1a15;--ink:#ece5d6;--ink2:#d2cab9;--muted:#a19988;--faint:#6f685b;--line:#2d2922;--line2:#3e382e;
 --accent:#e36b5f;--accent-ink:#1a0e0c;--accent-soft:#3a211d;--warn:#e3a957;--warn-bg:#31260f;--ok:#7fc78f;--ok-bg:#15301d;--bad:#ef8b81;--bad-bg:#3a1c19;
 --ld:#82b8e2;--ld-bg:#15293a;--nl:#bb9de8;--nl-bg:#291f3b;--code:#26221b;
---c-free:#e0745e;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
+--c-free:#e0745e;--c-nodes:#2dd4bf;--c-subs:#e2b04a;--c-models:#79a5d8;--c-tools:#6dbb87;--c-infra:#a98bd6;--shadow:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:3.75rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -57,7 +57,7 @@ a:hover{text-decoration:underline}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chip.on .n{color:inherit;opacity:.7}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
-.d-free{background:var(--c-free)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
+.d-free{background:var(--c-free)}.d-nodes{background:var(--c-nodes)}.d-subs{background:var(--c-subs)}.d-models{background:var(--c-models)}.d-tools{background:var(--c-tools)}.d-infra{background:var(--c-infra)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .hl{padding:1rem 1.1rem;margin:1.25rem 0 .5rem}
 .hl h2,.latest .hlh{margin:0 0 .35rem;font:700 17px/1.4 var(--serif)}
@@ -200,8 +200,8 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 .dlabel small{margin-left:.35rem;font-size:12px;color:var(--faint)}
 .dbar{display:flex;gap:2px;height:6px;border-radius:3px;overflow:hidden}
 .dbar i{display:block;height:100%;transition:opacity .15s}
-.c-free{background:var(--c-free)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
-.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
+.c-free{background:var(--c-free)}.c-nodes{background:var(--c-nodes)}.c-subs{background:var(--c-subs)}.c-models{background:var(--c-models)}.c-tools{background:var(--c-tools)}.c-infra{background:var(--c-infra)}
+.archive[data-cat=free] .dbar i:not(.c-free),.archive[data-cat=nodes] .dbar i:not(.c-nodes),.archive[data-cat=subs] .dbar i:not(.c-subs),.archive[data-cat=models] .dbar i:not(.c-models),.archive[data-cat=tools] .dbar i:not(.c-tools),.archive[data-cat=infra] .dbar i:not(.c-infra){opacity:.18}
 .dcount{font-size:14px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:1.5rem 0;text-align:center;color:var(--muted);font-size:14px}
 .cathead{padding:1.5rem 0 .25rem}
@@ -214,10 +214,104 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <header class="cathead">
 <p class="kicker">分类汇总</p>
 <h1><span class="dot d-infra" style="width:12px;height:12px;vertical-align:middle;margin-right:.4rem"></span>网络 · VPS · 域名</h1>
-<p class="stats" id="cat-meta" data-total="195" data-issues="14" data-full="&lt;b&gt;195&lt;/b&gt; 条 · 14 期"><b>195</b> 条 · 14 期</p>
+<p class="stats" id="cat-meta" data-total="211" data-issues="15" data-full="&lt;b&gt;211&lt;/b&gt; 条 · 15 期"><b>211</b> 条 · 15 期</p>
 </header>
 <div class="idbar"><span class="idlabel">我的身份</span><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客</span><span class="idhidden" id="idhidden" hidden></span></div>
-<nav class="chips" aria-label="切换分类"><a class="chip" href="cat-free.html"><span class="dot d-free"></span>免费</a><a class="chip" href="cat-subs.html"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html"><span class="dot d-models"></span>模型</a><a class="chip" href="cat-tools.html"><span class="dot d-tools"></span>工具</a><a class="chip on" href="cat-infra.html"><span class="dot d-infra"></span>网络</a></nav>
+<nav class="chips" aria-label="切换分类"><a class="chip" href="cat-free.html"><span class="dot d-free"></span>免费</a><a class="chip" href="cat-nodes.html"><span class="dot d-nodes"></span>节点</a><a class="chip" href="cat-subs.html"><span class="dot d-subs"></span>订阅</a><a class="chip" href="cat-models.html"><span class="dot d-models"></span>模型</a><a class="chip" href="cat-tools.html"><span class="dot d-tools"></span>工具</a><a class="chip on" href="cat-infra.html"><span class="dot d-infra"></span>网络</a></nav>
+<section class="catgroup">
+<h2 id="2026-12-24"><a href="2026-12-24.html?c=infra#cat-infra">12月24日 · 星期四</a><span class="cnt"><span class="gcount">16</span> 条</span></h2>
+<article class="pick" id="p1345" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418432">甲骨文是不是放水了，本月第二个龟壳了</a></h3>
+<p class="sum">Oracle 免费实例本月第二个账号开通成功、用国内借记卡，疑似放水</p>
+</article>
+<article class="pick" id="p1346" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418469">佬友们，aws的quick一定要记得关</a></h3>
+<p class="sum">AWS QuickSight 试用未关被扣 $2.34，试用后记得关</p>
+<p class="caution"><b>注意</b><span>试用未关会被扣费</span></p>
+</article>
+<article class="pick" id="p1347" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3417821">oracle 抢到了2c12g 来还愿一波</a></h3>
+<p class="sum">PAYG 后仍可抢免费规格、新加坡区、刷机脚本约 20 分钟、AI 监控 OCPU 防超额；回帖提醒现为 2C12G</p>
+<details class="comments"><summary>精选评论 3 条</summary><div class="clist"><div class="c"><p><span class="who">xwc</span>：PAYG 是 2C12G,有部分旧文件是还是写4C24G<a class="orig" href="https://linux.do/t/topic/3417821/3" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">ssdys</span>：我升级以后开的是4c24，到底能开四还是开二，这个目前不确定。用了一个多月了，我也没有登陆控制台，反正也没收到扣费邮件和账单。<a class="orig" href="https://linux.do/t/topic/3417821/4" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">lingdada</span>：我前几个月开的新加坡我记得不用抢啊直接开了以后升级 4c24g，都挂那吃灰好几个月了<a class="orig" href="https://linux.do/t/topic/3417821/11" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+<article class="pick" id="p1351" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3418361">想薅印度plus可以gcp开一个印度节点</a></h3>
+<p class="sum">GCP 开印度节点，需信用卡、约 2.7 元流量费、注意删机，与印度 Plus 兑换配套</p>
+<p class="caution"><b>注意</b><span>需信用卡，注意删机</span></p>
+</article>
+<article class="pick" id="p1359" data-audience="linuxdo">
+<div class="pmeta"><span class="tag t-ld">linux.do</span><span class="tag t-aud">L站专享</span></div>
+<h3><a href="https://linux.do/t/topic/3418278">🚨 iPhone 用户尽快更新系统</a></h3>
+<p class="sum">iOS 26.2 修复 WebKit 漏洞，旧系统经不可信代理可能被破获 TLS</p>
+</article>
+<article class="pick" id="p1363" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3418308">华为云新加坡 Flexus L 2C1G 用了一个月</a></h3>
+<p class="sum">1888 元/3 年实测，适合建站/反代，缺点 1G 内存紧、续费贵</p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">1888</span>：华为云有个活动，通过活动链接升级，可以免费升级4c8g30M带宽，用到25年12月。升级后不影响原有到期时间，可以叠加使用<a class="orig" href="https://linux.do/t/topic/3418308/2" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">gaojinshun</span>：1888还是太贵了，华为有活动的时候几百块钱 3年2h4g<a class="orig" href="https://linux.do/t/topic/3418308/3" rel="nofollow noopener">原文</a></p></div></div></details>
+</article>
+<article class="pick" id="p1366" data-audience="nodeloc">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-aud">N站专享</span></div>
+<h3><a href="https://www.nodeloc.com/t/123880">美国26区最新安排和免费申领无限制小鸡</a></h3>
+<p class="sum">UlziX 美国 26 区 1.10 离线，原质量区用户可工单退剩余价值+加赠 20%（封顶 10 元），申请方式仅节点成员可见</p>
+</article>
+<article class="pick" id="p1371" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/123918">Linux 在 GPU 服务器上只看到九块盘</a></h3>
+<p class="sum">10 盘 RAID10 一块被误识别为启动盘的排障经验</p>
+</article>
+<article class="pick" id="p1380" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/123943">Noxc 5个域名价格改为免费</a></h3>
+<p class="sum">aurora.quest、ember.homes、velvet.cyou、crystal.cyou、neon.cyou 五个后缀在 Noxc 改免费</p>
+<p class="caution"><b>注意</b><span>帖内未写限量与续费价</span></p>
+</article>
+<article class="pick" id="p1386" data-audience="all">
+<div class="pmeta"><span class="tag t-ld">linux.do</span></div>
+<h3><a href="https://linux.do/t/topic/3420267">eos现在放机器了，最大可以开16核+16G+300G的VPS</a></h3>
+<p class="sum">eos 现开放创建，最大 16 核+16G+300G、€0，帖称选最大规格成功率更高、仅 netcup 现有客户可开</p>
+<p class="caution"><b>注意</b><span>评论称 stock 仍在，也有人称无法登录/无库存（未核实）</span></p>
+</article>
+<article class="pick" id="p1402" data-audience="nodeloc">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-aud">N站专享</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/123950">【官方公告】🚀 1024Proxy 试用名额开放：动态住宅 IP 免费 CDK，免实名，即兑即用</a></h3>
+<p class="sum">官方 15:17 新放一轮 10 个 100MB 动态住宅 IP CDK，先到先得；https://www.1024proxy.com 注册后 CDK 兑换页粘贴：NL100MB-S7W3M9、NL100MB-Q4K8X2、NL100MB-H6D1P5、NL100MB-Z9R4T7、NL100MB-B3N6V8、NL100MB-Y2C5J9、NL100MB-F8L1W4、NL100MB-M5Q7D3、NL100MB-X1G9H6、NL100MB-P4S2K8</p>
+<p class="caution"><b>注意</b><span>先到先得</span></p>
+</article>
+<article class="pick" id="p1410" data-audience="nodeloc">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-aud">N站专享</span></div>
+<h3><a href="https://www.nodeloc.com/t/124022">【云舵】全面取消付费服务，全部采用NL能量支付</a></h3>
+<p class="sum">云舵套餐改用 NL 能量兑换，细节在帖内链接旧帖 123379，本轮未点开核实</p>
+</article>
+<article class="pick" id="p1411" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/124027">「快讯」BERO开门活动</a></h3>
+<p class="sum">BERO 开门活动：七天时长、2o 余额、webspace 三选一</p>
+<p class="caution"><b>注意</b><span>须已有实例、充过一次钱、注册早于 12.1 且无特价活动机，未核实商家</span></p>
+</article>
+<article class="pick" id="p1417" data-audience="nodeloc">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-aud">N站专享</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/124039">圣诞节活动：fj.kg在Noxc的价格改为0NL</a></h3>
+<p class="sum">fj.kg 域名在 Noxc 限时 0NL 至 12/26 08:00</p>
+<p class="caution"><b>注意</b><span>回帖提示部分域名已不可用、站点较卡</span></p>
+</article>
+<article class="pick" id="p1425" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span></div>
+<h3><a href="https://www.nodeloc.com/t/124074">TransFur.io已接手FreeDNS！</a></h3>
+<p class="sum">免费二级域名服务 FreeDNS.my 交由 TransFur.io 运营，目前已关闭注册、正在迁移服务器数据，迁移完成后尽快重新开放；已有域名用户需关注迁移影响。</p>
+<p class="caution"><b>注意</b><span>迁移中暂停注册，API 是否需改楼主未明确答复</span></p>
+<details class="comments"><summary>精选评论 4 条</summary><div class="clist"><div class="c"><p><span class="who">Furry</span>：（回复 #5）我正在联系DNSHE</p></div><div class="c"><p><span class="who">kevin387</span>：（回复 #5）我会尽量尝试保留</p></div><div class="c"><p><span class="who">Furry</span>：（回复 #7）额 继续保留呗，只是服务器改了一下 平台不变嘛</p><div class="kids"><div class="c"><p><span class="who">user94</span>：我要改api吗还是按照原有的请求</p></div></div></div></div></details>
+</article>
+<article class="pick" id="p1428" data-audience="all">
+<div class="pmeta"><span class="tag t-nl">NodeLoc</span><span class="tag t-hot">限时</span></div>
+<h3><a href="https://www.nodeloc.com/t/124081">Noxc积分系统下线补偿来了！</a></h3>
+<p class="sum">Noxc 管理员称积分系统下线补偿「我给每个人+50个配额了」（免费域名配额，帖内未写领取步骤/到期，帖主自述未核实）</p>
+</article>
+</section>
 <section class="catgroup">
 <h2 id="2026-12-23"><a href="2026-12-23.html?c=infra#cat-infra">12月23日 · 星期三</a><span class="cnt"><span class="gcount">13</span> 条</span></h2>
 <article class="pick" id="p1256" data-audience="linuxdo">
