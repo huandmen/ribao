@@ -46,10 +46,15 @@ details[open]>summary .chev{transform:translateY(2px) rotate(225deg)}
 .ihead h1{margin:0;font:700 clamp(28px,7.5vw,36px)/1.25 var(--serif)}
 .stats{margin:.5rem 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .stats b{font-weight:400}
-.idbar{font-size:14px;color:var(--muted)}
-.idbar>summary{display:inline-flex;align-items:center;gap:.5rem;min-height:36px}
-.idbar>summary:hover{color:var(--ink)}
-.idpills{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;padding:.25rem 0 .5rem}
+.sitehead h1,.ihead h1{-webkit-user-select:none;user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.idmodal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center}
+.idmask{position:absolute;inset:0;background:rgba(20,16,10,.45)}
+.idsheet{position:relative;background:var(--card);color:var(--ink);border:1px solid var(--line2);border-radius:14px;padding:1rem 1.1rem;width:min(22rem,calc(100vw - 2rem));box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.idhead{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:15px}
+.idclose{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:var(--bg);color:var(--muted);font-size:20px;line-height:1;cursor:pointer}
+.idclose:hover{color:var(--ink)}
+.idpills{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;padding:.5rem 0 0}
+@media (max-width:640px){.idmodal{align-items:flex-end}.idsheet{width:100%;border-radius:16px 16px 0 0;padding-bottom:calc(1rem + env(safe-area-inset-bottom))}}
 .idpill{display:inline-flex;align-items:center;gap:.45rem;min-height:36px;color:var(--ink);cursor:pointer}
 .idpill input{width:16px;height:16px;margin:0;accent-color:var(--accent)}
 .idnote{font-size:13px}
@@ -146,7 +151,7 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <header class="ihead">
 <h1>12月11日 · 星期五</h1>
 <p class="stats">第 2 期 · <span id="istats" data-full="&lt;b&gt;117&lt;/b&gt; 条"><b>117</b> 条</span></p>
-<details class="idbar"><summary><span>我的身份：<span id="idnow">游客</span><span id="idhidden" hidden></span></span><i class="chev" aria-hidden="true"></i></summary><div class="idpills"><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客，只看游客也能用的内容</span></div></details>
+<div class="idmodal" id="idmodal" hidden role="dialog" aria-modal="true" aria-label="我的身份"><div class="idmask" data-idclose></div><div class="idsheet"><div class="idhead"><span>我的身份：<span id="idnow">游客</span><span id="idhidden" hidden></span></span><button type="button" class="idclose" data-idclose aria-label="关闭">×</button></div><div class="idpills"><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客，只看游客也能用的内容</span></div></div></div>
 </header>
 <div id="body">
 <nav class="tabs" aria-label="本期分类"><a class="on" href="2026-12-11.html" data-cat="">全部</a><a href="?c=free#cat-free" data-cat="free">免费<span class="n">25</span></a><a href="?c=subs#cat-subs" data-cat="subs">订阅<span class="n">46</span></a><a href="?c=models#cat-models" data-cat="models">模型<span class="n">14</span></a><a href="?c=tools#cat-tools" data-cat="tools">工具<span class="n">20</span></a><a href="?c=infra#cat-infra" data-cat="infra">网络<span class="n">12</span></a></nav>
@@ -1112,6 +1117,23 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
   ld.addEventListener('change',onChange);
   nl.addEventListener('change',onChange);
   mark();
+  var modal=document.getElementById('idmodal');
+  var title=document.querySelector('h1');
+  var clicks=0,lastClick=0;
+  if(title&&modal){
+    title.addEventListener('click',function(){
+      var t=Date.now();
+      if(t-lastClick>2000) clicks=0;
+      lastClick=t; clicks++;
+      if(clicks>=5){clicks=0; modal.hidden=false;}
+    });
+    modal.querySelectorAll('[data-idclose]').forEach(function(el){
+      el.addEventListener('click',function(){modal.hidden=true;});
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'&&!modal.hidden) modal.hidden=true;
+    });
+  }
 })();
 </script>
 
