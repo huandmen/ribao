@@ -5,14 +5,14 @@
   <link>https://huandmen.github.io/ribao/</link>
   <description>每天一期：linux.do 与 NodeLoc 双站精选，按分类归档。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 26 Dec 2026 17:29:33 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 23:29:34 +0800</lastBuildDate>
   <generator>ribao</generator>
   <item>
     <title>日报 · 2026-12-26 日报</title>
     <link>https://huandmen.github.io/ribao/2026-12-26.html</link>
     <guid isPermaLink="true">https://huandmen.github.io/ribao/2026-12-26.html</guid>
     <pubDate>Sat, 26 Dec 2026 23:08:00 +0800</pubDate>
-    <description><![CDATA[<h3>免费额度 · 公益站（16 条）</h3><ul>
+    <description><![CDATA[<h3>免费额度 · 公益站（27 条）</h3><ul>
 <li><a href="https://linux.do/t/topic/3431219">【公益影视】IceTV小范围开放注册啦，200个名额</a> [linux.do] —— 公益影视站IceTV小范围开放注册200个名额，帖内称需L站登录，名额有限（福利羊毛Lv1受限区，未注册）【仅L站】</li>
 <li><a href="https://www.nodeloc.com/t/124280">千问办公 28+98 会员免费领</a> [NodeLoc] —— 免费领取千问办公28天+98天会员，领取入口 qwenwork.cn/benefit（帖内短链跳转目标，未点击领取）</li>
 <li><a href="https://linux.do/t/topic/3431591">深夜给大家发福利，白嫖的大模型节点,API KEY直接接入</a> [linux.do] —— Sybil大模型节点线索：截图模型含gpt-5.5/5.6系列、deepseek-v4、glm-5.3、kimi-k2.7-code、qwen3.7、claude opus/sonnet/haiku/fable、gemini-3.5-flash等标注ALL FREE，称Free until Jan 1/七天乐；但帖内无站点链接/baseurl/明文key，NodeLoc同帖（nodeloc.com/t/124281）key为会员隐藏内容，未获取、未入台账，仅作线索</li>
@@ -29,14 +29,27 @@
 <li><a href="https://linux.do/t/topic/3433362">免费领100美刀api额度，opus5.6和astra6.3可用</a> [linux.do] —— 类型一需自己注册建密钥：帖称OpenHands与micro1活动注册送$100 API额度（截图称不过期），实测gpt-6.3-astra、opus-5.6可调，另有Gemini、DeepSeek等；正文无文字直链，入口在截图内；回帖有人质疑注册未到账 <b>注意：入口链接在帖内截图中、未能逐字确认，请从原帖截图进入；已有回帖称注册两个号都未到账，到账存疑，勿绑卡</b></li>
 <li><a href="https://linux.do/t/topic/3433302">12/26 小特公益生图福利10000共享额度，名额有限只有50个</a> [linux.do] —— 类型一需自己注册兑换：api.ark717.com注册后在「个人设置-模型广场-生图模型-立即兑换」输入兑换码 XTTU20261226，领10000共享生图额度，模型gpt-image-2，仅50个名额先到先得【仅L站】 <b>注意：作者称不定期发放、不保证，兑换后无法补发/退款，勿多号（福利羊毛Lv1受限区）</b></li>
 <li><a href="https://www.nodeloc.com/t/124330">Kiro 节日送 10000 积分亲测到账，现在订 Pro 只要三四美元（分享一下别上头）</a> [NodeLoc] —— Kiro节日活动送10000积分、楼主亲测到账，现订Pro只要三四美元（回帖亦称刚充确实三块多、10000分够用好几天）；具体领取入口/有效期帖内未文字说明 <b>注意：领取入口与有效期帖内未以文字给出（截图为主），请从原帖进入；Pro低价以结算页为准，楼主提醒别上头</b></li>
+<li><a href="https://linux.do/t/topic/3434284">【Kesearch】Keenable搜索公益号池！几乎无限制额度！搜索质量远超Tavily。每天1W次搜索！快来给你的codex、dsh或者muse接入~</a> [linux.do] —— 类型一需自己注册建密钥：Kesearch（search.kesearch.kannaduki.dev）Keenable搜索公益号池，仅支持L站登录、每账号1个key、注册后去个人中心获取，免费用户plus套餐0 LDC，帖称每天10000次搜索、可用至2027-01-31，可给Codex/DSH/Muse接入；教程帖3433935【仅L站】</li>
+<li><a href="https://www.nodeloc.com/t/124358">ChatGPT Business 插件送额度实测：已到账 5500 点，附领取顺序和坑</a> [NodeLoc] —— 实测ChatGPT Business装官方/合作插件得workspace点数，作者称装2个插件到账5500点（约值550美元）；需workspace管理员权限，先装官方/合作插件各1个、等弹窗确认点数再装下一个，不要同名反复装，点数在workspace维度注意到期；插件入口在Business后台、未装过才有激励提示</li>
+<li><a href="https://linux.do/t/topic/3434612">deepseek-v4.1-flash-1017、hy4.1-flash、 glm-5.3-flash、Qwen3.8-Flash，限12并发，当前已开放</a> [linux.do] —— 类型二直发key：api.ark717.com，模型deepseek-v4.1-flash-1017、hy4.1-flash、glm-5.3-flash、Qwen3.8-Flash，限12并发，当前已开放；楼主称先来先得、能用多久算多久（福利羊毛Lv2受限区）【仅L站】 <b>注意：Lv2受限区直发key，未入公益台账；公共key可能被蹬爆失效，勿传敏感数据</b></li>
+<li><a href="https://linux.do/t/topic/3434589">gpt free账号 可用来反代生图 一共200个 不够再补</a> [linux.do] —— 200个GPT free账号可用于反代生图，作者19:57补充已补100个；帖内附件gpt-free-accounts-200-20261226.txt或CDK领取 https://cdk.linux.do/receive/fd7b07e7-14fd-46f0-b1a4-c4d54f03cc3e ，掉线/被踢找作者补【仅L站】 <b>注意：账号为公开分享、存活未核实；作者提醒别短时间多次生图、别改密码、别绑2fa/手机；附件直链未下载验证，请从原帖获取</b></li>
+<li><a href="https://linux.do/t/topic/3434720">赠送2周grok bot，免费领</a> [linux.do] —— CDK免费领2周Grok Bot：https://cdk.linux.do/receive/4dc9b9ab-3f6d-4a03-9bd9-6b5eb7bda8aa ，作者称需有tg账号、先到先得，评论称不消耗LDC【仅L站】 <b>注意：是否绑卡正文未确认（有回帖询问未见答复），领取前看清条款</b></li>
+<li><a href="https://linux.do/t/topic/3434953">【Kesearch】 500个plus月卡CDK 0LDC，快来领取！</a> [linux.do] —— 500个Kesearch plus月卡CDK以0 LDC放出，CDK商品 https://cdk.linux.do/product/7 ，使用入口 https://search.keenable.ai/ ；数量有限先到先得，帖内未写明有效期/额度细则（福利羊毛Lv1受限区）【仅L站】</li>
+<li><a href="https://linux.do/t/topic/3434795">Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！</a> [linux.do] —— 新用户0美元升Kiro Pro拿10790 credit实测帖，楼主称国卡+国址+直连可拿下，截图显示Pro「100% off」、Total Due Today $0.00；与今日已收NodeLoc Kiro 10000积分帖（124330）同主题，本帖为linux.do新帖且额度10790 <b>注意：正文以截图为主、未写详细步骤，回帖已有人问是否还有效，时效以结算页为准</b></li>
+<li><a href="https://linux.do/t/topic/3435180">【ImageDance公益生图站】主打Seedream系列 加了几个视频模型 部分模型支持NSFW</a> [linux.do] —— ImageDance公益生图/视频站（ld.imgdance.com），主打Seedream系列并新增视频模型，部分模型支持NSFW；需用LDC兑换积分换额度（8.8 LDC=50积分、38.8 LDC=200积分，福利羊毛Lv1区）【仅L站】</li>
+<li><a href="https://www.nodeloc.com/t/124398">🚨 新姿势：一个购物车搞定无限免费域名（.com、.tech、.app、.xyz、.online 等等）！</a> [NodeLoc] —— IONOS免费域名活动新姿势：一个购物车可批量拿.com/.tech/.app/.xyz/.online等多个后缀域名，帖内已有回复确认可用；需信用卡验证，注意续费价与自动续费 <b>注意：需信用卡验证（帖称至少$1验证），注意续费价格与自动续费；未替用户注册</b></li>
+<li><a href="https://linux.do/t/topic/3433228">免费领取了一个一年的 .com 域名</a> [linux.do] —— Domains Made Simple（https://www.domainsmadesimple.com/）称免费领一年 .com；回帖多称需绑卡、有人付款时价格变高未成功，谨慎 <b>注意：回帖多称需绑卡，有人付款时价格变高未成功，谨慎</b></li>
+<li><a href="https://www.nodeloc.com/t/124337">ai中转站，据说每日十亿 tokens 1214</a> [NodeLoc] —— 类型一需自己注册：FreeCode https://freecode.sh/r/BB9C85F6（带 AFF），称每日十亿 tokens/1214 模型；额度规则、模型清单、有效期未说明，回帖质疑智力表现，谨慎 <b>注意：额度规则、模型清单、有效期未说明，回帖质疑智力表现，谨慎</b></li>
 </ul>
-<h3>免费节点（4 条）</h3><ul>
+<h3>免费节点（6 条）</h3><ul>
 <li><a href="https://linux.do/t/topic/3431584">免费订阅，包快的，速刷</a> [linux.do] —— 楼主分享10条免费订阅链接，称总共666G、有专线；未写到期时间，回帖估计人多可能明天中午就不能用（Lv1受限区）【仅L站】</li>
 <li><a href="https://linux.do/t/topic/3432545">每日节点261226</a> [linux.do] —— 当日免费节点直发4条链接（流量/到期原帖未说明，每日节点时效短），已同步私人面板与日报免费节点分类，Lv1受限区不进公益台账【仅L站】</li>
 <li><a href="https://linux.do/t/topic/3432761">【Doingの公益节点】我的13岁生日~发点邀请码</a> [linux.do] —— Doing公益节点放出50个邀请码，经L站CDK领取，帖称使用后自动为长期免费用户，站点node.doing1024.xyz；先到先得（福利羊毛Lv2区）【仅L站】 <b>注意：CDK领取链接逐字地址未能确认，请从原帖内链接进入领取；每人限领数量帖内未写明</b></li>
 <li><a href="https://www.nodeloc.com/t/124348">维多利亚面板大更新：全新界面 + 全新农场，最后一次发放 邀请码了</a> [NodeLoc] —— 维多利亚代理订阅面板大更新（全新界面+农场玩法，可用能量兑换），主楼称最后一次发放邀请码，邀请码仅节点成员可见【仅N站】 <b>注意：邀请码仅节点成员可见、数量/时效未核实，未加入节点未领取</b></li>
+<li><a href="https://linux.do/t/topic/3434563">长期维护订阅节点 又又更新啦 12台oracle 其他9台 总计21台永久免费 不限量 不限时 不限设备</a> [linux.do] —— 21台免费节点更新（12台Oracle+9台其他），楼主称永久免费、不限量/不限时/不限设备；附文件：direct45b_clash.txt、direct45b_vless.txt（帖内附件）【仅L站】 <b>注意：节点以附件文件分享、正文无节点串，未解码入节点分类；楼主自称永久免费未核实（福利羊毛Lv1受限区）</b></li>
+<li><a href="https://www.nodeloc.com/t/124403">发个不限量的家宽节点（明天早上9点半关）</a> [NodeLoc] —— 限时免费东京家宽节点2条（HY2+VLESS），帖称10TB流量、不限量使用，标题写12-27早上9点半关、正文写10点关，请提前自取；已同步公益台账、私人面板与日报免费节点分类，到期自动删除</li>
 </ul>
-<h3>订阅 · 账号 · 额度（10 条）</h3><ul>
+<h3>订阅 · 账号 · 额度（16 条）</h3><ul>
 <li><a href="https://linux.do/t/topic/3431356">关于 Google AI Pro 首季优惠（$4.99/月）的触发路径与实测记录</a> [linux.do] —— 实测记录Google AI Pro首季$4.99/月优惠的触发路径与条件，可复现性强（福利羊毛Lv2受限区）【仅L站】</li>
 <li><a href="https://linux.do/t/topic/3431474">关于 Google AI Pro 首季优惠（$4.99/月）的触发路径与实测记录</a> [linux.do] —— iOS端触发Google AI Pro首季$4.99/月（原价$19.99/月，3个月后恢复）实测：美区Apple ID地区与支付方式匹配、订阅状态干净，Gemini App设置里升级出现首季价再走Apple内购；没刷出可杀后台/换网络/等几小时，勿频繁切区换号，下单前核对价格周期与续费价（同题Lv2帖3431356的公开版，楼主称原帖曾被举报） <b>注意：优惠资格由Google/Apple判定，不保证人人有；切区/换号/用他人支付方式可能触发风控；到期前在iOS订阅管理关自动续费</b></li>
 <li><a href="https://linux.do/t/topic/3431524">Gemini Pro港区 IOS 40HKD 详细教程!</a> [linux.do] —— 港区Apple ID在iOS App内订阅Google AI Pro约40 HKD/月（作者称原价158 HKD），可用微信/支付宝经AlipayHK付款；回帖补充美区账号可直接改区到香港保留数据，但需先取消全部订阅并清零余额；另有回帖称印度区约38元人民币/月。订阅自动续费需自行取消</li>
@@ -47,27 +60,40 @@
 <li><a href="https://linux.do/t/topic/3433849">教大家怎么看学生优惠资格有没有掉（附个人实测</a> [linux.do] —— Google近期清算学生优惠、有人未收到邮件但资格已掉；自查法：登录账号打开帖内accounts.google.com链接，点「购买学生套餐」弹出验证学生身份=资格已掉，直接跳付款页=没掉。附7例实测表（Bot/手搓+学信网/日本英国学生证等组合的Pro与资格存续情况）与公开投票，可立即自查</li>
 <li><a href="https://linux.do/t/topic/3433784">Plus白嫖到了，Team没嫖到</a> [linux.do] —— ChatGPT官方Plus 1个月免费promo链接 https://chatgpt.com/?promo_campaign=plus-1-month-free#pricing ，楼主称Plus嫖到、Team没嫖到；回帖反馈资格因账号而异 <b>注意：并非人人可复制，与账号资格有关（老账号/已订阅等受限，具体门槛未核实）；时效未标注，以结算页为准</b></li>
 <li><a href="https://linux.do/t/topic/3433345">muse的注册难度是不是降低了，刚刚用app随便注册成功几个</a> [linux.do] —— 楼主称刚用app随便注册成功几个muse账号，疑注册难度降低【仅L站】 <b>注意：具体app路径/成功条件（邮箱/手机号/地区）未核实，回帖成功失败并存（搞七捻三Lv1区）</b></li>
+<li><a href="https://linux.do/t/topic/3434350">国内自己注册订阅Claude，稳定使用不封号真的不难</a> [linux.do] —— Claude自注册/KYC/环境一致性实战经验：作者称对照试验封多号后新号稳定用两个多月，要点为护照KYC、干净住宅IP、IP与语言/时区/地区一致、固定IP、注册后先免费养号再订阅、勿一上来Max；回帖有反例称干净环境一年多仍被封，稳定性存争议</li>
+<li><a href="https://linux.do/t/topic/3434530">【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒</a> [linux.do] —— 楼主亲测用企业邮箱+Google Workspace域名验证+美国企业地址开通ChatGPT Business：1个标准席位首月0美元、1个灵活席位2.5折，附完整步骤；免费席位仅1个标准席位、灵活席位付费，付款方式需境外卡或外币卡 <b>注意：楼主自称亲测、未独立核实；第二个月自动续费，开通后建议关自动续费；试用期邀请成员可能触发扣费，勿勾Codex Credits自动充值</b></li>
+<li><a href="https://linux.do/t/topic/3434906">半小时速通bybit卡和一个月ChatGPT Business试用</a> [linux.do] —— Bybit卡开通+ChatGPT Business一个月试用的半小时实测路径：楼主称卡本身免费、无需充值消费即可开通但要KYC；试用入口 https://chatgpt.com/promo/business ，Bybit邀请 https://www.bybit.com/invite?ref=9G8M3O <b>注意：Bybit卡需KYC；Business试用是否绑卡帖内未展开，邀请链接为楼主的</b></li>
+<li><a href="https://www.nodeloc.com/t/124390">Google 开放 Antigravity Ultra 6 个月免费申请（限科研人员）</a> [NodeLoc] —— Antigravity Ultra 6个月免费申请，权益含最高使用额度+Gemini 4 Argon权限+Science插件（30+生命科学数据库）；面向高校师生/非营利及国家实验室研究员，申请 https://antigravity.google/use-cases/science ，需机构邮箱、实验室主页、ORCID或Google Scholar并用3-4句话说明研究内容，每周审核、不保证通过</li>
+<li><a href="https://linux.do/t/topic/3435313">GPT 0元 team 活动</a> [linux.do] —— 类型一需自己开通：ChatGPT Team官方活动链接 https://chatgpt.com/promo/teams/1free （promo_code=1free），楼主称目前可正常开通、免费使用一个月，提醒及时取消订阅避免扣款；需绑卡开通试用（福利羊毛Lv2区）【仅L站】 <b>注意：回帖反馈不一：有人称绑卡不给免费试用直接扣费$25、有人提示付款失败、也有人称刚成功订阅；开通前看清结算页金额，到期前取消</b></li>
+<li><a href="https://linux.do/t/topic/3433292">Grok 免费试用 14 天</a> [linux.do] —— iOS 端 Grok Premium 免费试用 14 天，楼主称已订阅/未订阅均可领，回帖称安卓无，应用内领取无直链</li>
 </ul>
-<h3>模型动态（4 条）</h3><ul>
+<h3>模型动态（5 条）</h3><ul>
 <li><a href="https://linux.do/t/topic/3431579">codex 即将重置</a> [linux.do] —— 截图显示Tibo称Codex额度重置将于今天太平洋时间下午1点前完成，即北京时间约12-26 05:00前；同站另一帖标题亦称北京时间凌晨5点重置，可互证，时效性强</li>
 <li><a href="https://linux.do/t/topic/3431682">Tibo：12月27日早上8点再次重置（北京时间）</a> [linux.do] —— 楼主转述 Tibo 称 Codex 额度将于北京时间 12月27日早上8点再次重置（楼主称/未核实，帖内仅一张截图，无文字出处链接）；同期多帖称今日额度已重置</li>
 <li><a href="https://linux.do/t/topic/3431708">GPT的重置 慢吞吞还是来了 明早继续重置 速蹬!</a> [linux.do] —— 楼主12-26 07:36贴图称GPT额度重置已开始、可用，并预告明早（12-27）8点继续重置，时效性强；与今日已收3431682 Tibo称12-27 08:00再次重置互证</li>
 <li><a href="https://linux.do/t/topic/3431850">关于Token效率性价比的一点思路，海量消耗时Gemini效率是完成ds5~10倍任务量</a> [linux.do] —— 海量文档标注实测对比DeepSeek与Gemini 3 Flash，楼主称后者成本约其1/5~1/10、效率高5~10倍；选型思路：小任务用DS，大批量大上下文用Gemini Flash</li>
+<li><a href="https://www.nodeloc.com/t/124315">想在nl开一个国模公益站 应该做哪些准备呢🤩</a> [NodeLoc] —— 楼主筹备在NodeLoc开国产模型公益站（智谱/千问/豆包/MiniMax），计划能量换余额；新回复给出千问coding plan活动凑额度的落地建议与上游跑路风险提醒【仅N站】 <b>注意：12-26 22:53楼主更新：已定方案1NL:1CNY、能量换余额、不支持CNY兑换；站点地址/兑换方式尚未公布，后续公布再补</b></li>
 </ul>
-<h3>开源项目 · 工具（6 条）</h3><ul>
+<h3>开源项目 · 工具（9 条）</h3><ul>
 <li><a href="https://linux.do/t/topic/3431327">[开源] AntiCode — 轻量 Antigravity 桌面客户端：直连官方 language_server 可远程互联</a> [linux.do] —— 开源轻量Antigravity桌面客户端AntiCode，直连官方language_server，支持远程互联/多机管理，GitHub mayland/AntiCode</li>
 <li><a href="https://linux.do/t/topic/3431507">uulan v1.1.0 发布，主要围绕功能更新</a> [linux.do] —— 开源远程桌面工具uulan（github.com/uulan-project/uulan）v1.1.0新增远程终端模式（支持Vim/Nano等全屏TUI、窗口缩放同步、自动重启会话）、双端版本显示与更新检查、主题色选择器与窗口尺寸记忆；原有双向文件传输、剪贴板同步、托盘与自动启动</li>
 <li><a href="https://linux.do/t/topic/3431605">Orca 这类编排软件为什么还挺火？值不值得折腾？顺带分享自己经验</a> [linux.do] —— Orca多agent编排实战经验：适合单人/小团队并行跑代码审查、需求拆解、测试用例等只读/分析任务；先固定工作区/分支/验收标准再并行，提前设token预算上限，用worktree隔离各agent，避免返工与额度失控</li>
 <li><a href="https://linux.do/t/topic/3431684">mole最新神秘版本</a> [linux.do] —— 楼主称分享 mole 最新“神秘版本”，带自动升级功能、永久有效且“不用再破解”（楼主称/未核实）；帖内蓝奏云链接 https://liangweisheng.lanzoue.com/ij8zS3jxxnzi ，提取码 227s，文件大小 34.4 M <b>注意：网盘文件来源与安全性未验证，下载前自行核查</b></li>
 <li><a href="https://www.nodeloc.com/t/124308">星球开发文档来啦！</a> [NodeLoc] —— 官方发布NodeLoc Planet星球开发文档（docs.nodeloc.com/planets/dev/introduction），适合关注星球/能量生态开发的人</li>
 <li><a href="https://linux.do/t/topic/3433140">被 ds1214 删库了，告诫大家慎用 danger-full-access</a> [linux.do] —— 踩坑复盘：让ds1214审计清理脚本，审计称可安全执行（默认只读预览、白名单、不递归等），楼主据此告诫慎用danger-full-access；回帖共识：删除改移动、强模型复审、权限别给太高、先备份、脚本默认dry-run</li>
+<li><a href="https://linux.do/t/topic/3434099">【开源推广】Dashboard：基于 zashboard 的 Windows mihomo / sing-box 桌面管理面板</a> [linux.do] —— 开源Windows下mihomo/sing-box桌面管理面板（Tauri+Vue3，github.com/Awlcly/dashboard），支持系统托盘、订阅管理、规则/节点切换、流量统计、WebDAV同步、链式代理、TUN模式</li>
+<li><a href="https://linux.do/t/topic/3435204">欢迎大家体验magpie-rust！！！</a> [linux.do] —— 开源magpie的Rust重写版，本地部署后可为Claude Code/Codex/OpenCode统一管理API Key接入，帖内称Windows下亦可正常使用；仅GitHub项目链接，无帖内直下文件</li>
+<li><a href="https://linux.do/t/topic/3435558">【开源推广】类似 Cursor diff 的 VS Code 扩展：AI 改的代码逐块看、逐块同意（Second Glance）</a> [linux.do] —— 开源VS Code扩展Second Glance（MIT，github.com/isCopyman/second-glance）：把AI agent改的代码拆成逐块diff逐块接受/拒绝，支持Claude Code、Codex等多agent，含代码地图、文件变更统计、冲突块提示、深色主题；Marketplace可装</li>
 </ul>
-<h3>网络 · VPS · 域名（5 条）</h3><ul>
+<h3>网络 · VPS · 域名（8 条）</h3><ul>
 <li><a href="https://www.nodeloc.com/t/124268">折腾几十台小鸡攒下来的习惯：新 VPS 到手 10 分钟初始化防坑清单</a> [NodeLoc] —— 新VPS到手10分钟初始化防坑清单：SSH密钥/端口、Swap、UFW与Docker绕过、BBR、日志限额，实战经验型</li>
 <li><a href="https://www.nodeloc.com/t/124299">Botkeep 圣诞免费托管 3 个月，免绑卡，1 月 2 日截止</a> [NodeLoc] —— Botkeep（botkeep.ai）圣诞活动免费托管OpenClaw 3个月、免绑卡，帖称2027-01-02截止；领取：注册后在Billing订阅Basic、优惠码栏填CHRISTMAS、卡信息留空直接订阅，楼主称未绑卡 <b>注意：评论区有人反馈不能免费托管、要3刀多一个月，楼主未回复确认；价格以结算页为准，勿绑卡试</b></li>
 <li><a href="https://www.nodeloc.com/t/124298">分享下十几年购买小鸡的踩坑心得。</a> [NodeLoc] —— 十几年买小鸡踩坑复盘：点名gullo（128M普遍$2/年、黑五$1/年、无swap、线路一般）、无聊云56idc（1T流量、CPU负载波动、母鸡故障免费迁移）、UlziX（楼主称质量/态度最差建议拉黑，个人经历）、独角鲸（月付、$0.01测试机起）；结论：非口碑商家不年付能月付就月付、买前多论坛搜口碑、低需求多买便宜NAT轮换、按需流量（楼主月用不到100G）</li>
 <li><a href="https://linux.do/t/topic/3432621">【无门槛】pc.place新用户送$3 ，免费开一个月1GB/1核机器，月流量50GB超出降速不断网，可做节点</a> [linux.do] —— 帖称pc.place注册送$3（无门槛、未提邀请码/绑卡），最低配1GB内存/1核月付$3刚好开一个月，月流量50GB、超限降速不断网，可选美西等地区、称可支付宝充值，可做节点；附文件：install-vless-ws-node.zip（VLESS-WS节点一键脚本，帖内附件） <b>注意：商家未核实；帖内注册链接带ref且逐字地址未能确认，请从原帖进入注册；帖在福利羊毛Lv1区</b></li>
 <li><a href="https://www.nodeloc.com/t/124294">移动光猫在记录你上了哪些网站？查了2020和2024两版固件</a> [NodeLoc] —— 固件实查移动光猫「软探针」cmccdpi/HguDpi记录域名+MAC+时间+DNS并以明文http上报（2020版2.2.2与2024版4.3.2均未调用AES加密模块，上报服务器由32增至94条），并给出TUN/加密DNS/自备路由等缓解办法，信息量高</li>
+<li><a href="https://linux.do/t/topic/3434144">nubobot免费用云电脑</a> [linux.do] —— 免费4核4G云电脑（nubobot.com/zh/download），帖称免绑卡、需开节点访问、港澳地区不可用、国内IP可能访问不了、每账号限1台；未注明免费时长/到期（福利羊毛Lv1受限区）【仅L站】</li>
+<li><a href="https://linux.do/t/topic/3434551">分享一些小鸡</a> [linux.do] —— 楼主公开分享两台境外1核1G机器（日本、新加坡，均带IPv6，称用IPv6可能速度更好）的root凭据供使用，凭据见原帖；公开共用、随时可能被改密或封禁 <b>注意：公开帖多人共用、存活未核实，勿放任何私人数据/密钥；楼主提醒勿乱搞、不要开魔法以防被封</b></li>
+<li><a href="https://linux.do/t/topic/3434837">佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，</a> [linux.do] —— Altare Always Free免费服务器1台（4G/1.25核/15G NVMe），免绑卡、无手机验证，邮箱注册+验证码即可，入口 https://console.altare.cloud/signup ；楼主称理论上厂商不塌可一直用 <b>注意：商家未核实，流量/地区限制帖内未写明；注册前看清条款</b></li>
 </ul>
 <h3>精选评论</h3>
 <p>《关于 Google AI Pro 首季优惠（$4.99/月）的触发路径与实测记录》的精选评论：</p><ul>
@@ -114,6 +140,29 @@
 <li><b>Wilfred</b>：前天刚刚让ds出脚本，删除历史报表。执行前肯定要交给更强的模型做审计，然后再执行。 <a href="https://linux.do/t/topic/3433140/7">原文</a></li>
 <li><b>wjh520</b>：确实，提示词一定要准，权限一定不要给太高，做任何项目让他先写备份 <a href="https://linux.do/t/topic/3433140/9">原文</a></li>
 <li><b>yidinghe</b>：我的做法是要求所有脚本必须默认 dry-run，写完后模型自测一遍。从没出过脚本打滑的问题。 <a href="https://linux.do/t/topic/3433140/10">原文</a></li>
+</ul>
+<p>《国内自己注册订阅Claude，稳定使用不封号真的不难》的精选评论：</p><ul>
+<li><b>aixuexi123</b>：反例：一直docker+保持干净用了1年多，最近照样被封，只剩VPS上的还活着 <a href="https://linux.do/t/topic/3434350/3">原文</a></li>
+<li><b>ctrlshift / 我是名字</b>：质疑时区/语言一致的必要性，认为国内场景没有稳定说法，只是被封早晚问题 <a href="https://linux.do/t/topic/3434350/4">原文</a></li>
+<li><b>olivame</b>：一两个号稳定不能说明问题，能维持10+个号再说 <a href="https://linux.do/t/topic/3434350/2">原文</a></li>
+</ul>
+<p>《想在nl开一个国模公益站 应该做哪些准备呢🤩》的精选评论：</p><ul>
+<li><b>hexuxiu</b>：建议用千问模型，现在千问活动多：每人150个账号×3个月×每月60元额度≈27000元，一个账号每天6万tokens，用qwen3.7max coding plan（评论者说法，未核实） <a href="https://www.nodeloc.com/t/124315/12">原文</a></li>
+<li><b>James</b>：准备好充裕的钱包，上游是公益或便宜渠道要做好随时跑路的准备；再找靠谱的服务器和域名 <a href="https://www.nodeloc.com/t/124315/6">原文</a></li>
+</ul>
+<p>《半小时速通bybit卡和一个月ChatGPT Business试用》的精选评论：</p><ul>
+<li><b>youzi0318</b>：卡能绑chatgpt扣费么</li>
+<li><b>synsssss</b>：之前绑完bybit卡之后发现business试用没有了</li>
+<li><b>zzeka</b>：bybit卡还是很好用的，主要是额度高</li>
+</ul>
+<h3>状态追踪</h3><ul>
+<li><a href="https://www.nodeloc.com/t/124099">NodeLoc 能量白天各轮未自然显示、仍按 29 计；19:53 圣诞 100 能量到账，余额 29→129，新人 +80 仍未确认到账</a></li>
+<li><a href="https://linux.do/t/topic/3430072">RelayFor（linux.do 3430072）今日扫描仍无实质更新、无确认的注册入口/名额；主楼配图替代文本藏公共兑换码可兑圣诞限定套餐 Lite，回帖称已达上限、大概率已用完</a></li>
+<li><a href="https://www.nodeloc.com/t/124323">china-ai.top 直发 key（NodeLoc 124323）流水线按 /v1 测活及复测均超时未定论，未入公益台账，候选保留下轮可重测</a></li>
+<li><a href="https://linux.do/t/topic/3432900">gpt2.6 生图直发 key（linux.do 3432900）流水线测活 401 invalid_api_key，判定不可用，已记 rejected、未入公益台账</a></li>
+<li><a href="https://linux.do/t/topic/3431484">sub.bilibili.bi 直发 key（linux.do 3431484）流水线测活超时未定论、未入公益台账，同 key 旧 baseurl api.wanai8.com/v1 测活 401，可用性未确认</a></li>
+<li>CN2 GIA HK 的 CDK 已领完（17:17 轮扫描确认）</li>
+<li><a href="https://www.nodeloc.com/t/124315">NodeLoc 国模公益站（124315）22:53 楼主更新：已定方案 1NL:1CNY、能量换余额、不支持 CNY 兑换，站点地址/兑换方式尚未公布</a></li>
 </ul>]]></description>
   </item>
   <item>
@@ -121,11 +170,10 @@
     <link>https://huandmen.github.io/ribao/2026-12-25.html</link>
     <guid isPermaLink="true">https://huandmen.github.io/ribao/2026-12-25.html</guid>
     <pubDate>Fri, 25 Dec 2026 23:08:00 +0800</pubDate>
-    <description><![CDATA[<h3>免费额度 · 公益站（39 条）</h3><ul>
+    <description><![CDATA[<h3>免费额度 · 公益站（38 条）</h3><ul>
 <li><a href="https://www.nodeloc.com/t/124099">🎄 圣诞快乐！登录星球，领取 100 能量圣诞礼物</a> [NodeLoc] —— 12月24日至26日登录 planet.nodeloc.com（首次先创建角色），打开游戏内「消息」找到圣诞礼物点「打开礼物」，100能量直接转入NodeLoc社区账号；每账号限一份、数量有限发完为止，未写等级门槛【仅N站】</li>
 <li><a href="https://www.nodeloc.com/t/124100">圣诞节快乐！没什么送的，送点国模，直接体验</a> [NodeLoc] —— 类型二直发key：api.vicub.com/v1，国模圣诞分享，原帖key为base64已解码；流水线实测6个模型可用、三协议均通，额度/有效期未注明，已入流水线暂存待公开同步</li>
 <li><a href="https://linux.do/t/topic/3424905">华为的deepseek-v4.1-flash-1017 和 glm-5.3-flash，欢迎来蹬，限12并发（开放时间：晚21:00-次日7:59）</a> [linux.do] —— 类型二直发key：xhh.zh.kg/v1，deepseek-v4.1-flash-1017与glm-5.3-flash，限12并发、仅晚21:00–次日7:59开放，额度/有效期未注明【仅L站】</li>
-<li><a href="https://linux.do/t/topic/3425009">EPIC喜+1 | 假日特卖第9款免费领取《星之海：日落版》【仅24小时】【截止至12月26日0点】</a> [linux.do] —— Epic假日特卖第9款限免《星之海：日落版 Sea of Stars: Throes of the Watcher》，帖称无锁区、截止12月26日0点，领取链接 https://store.epicgames.com/zh-CN/p/sea-of-stars-throes-of-the-watcher-7a2ec2 （未实际点击验证领取状态）</li>
 <li><a href="https://linux.do/t/topic/3425051">来领积分红包吧</a> [linux.do] —— LDC积分红包，口令「人人为我我帮人」，正文仅口令加红包图/内嵌组件；金额/剩余份数未写明、未点击领取故未核实【仅L站】</li>
 <li><a href="https://linux.do/t/topic/3425177">给一个500刀 神秘天价claude中转站.....</a> [linux.do] —— 类型二直发key：api.mwapi.dev，Lv2区分享3个号称500刀额度的中转key、并发3；评论反馈实际仅5个模型、无Claude、gpt5.6-sol可用，额度真实性未验证【仅L站】</li>
 <li><a href="https://linux.do/t/topic/3425190">Grok Bot免费试用</a> [linux.do] —— 公开区分享Grok Bot约2周免费试用邀请链接（完整code见原帖链接，未点击领取）；门槛帖内未明示，可能需Grok账号</li>
@@ -162,9 +210,10 @@
 <li><a href="https://www.nodeloc.com/t/124248">Henna邮箱 — 免费注册@nloc.im</a> [NodeLoc] —— Henna邮箱新增@nloc.im后缀，可在 https://mail.299282.xyz 免费注册［前缀］@nloc.im；帖内另提Noxc https://noxc.uk</li>
 <li><a href="https://linux.do/t/topic/3430937">圣诞快乐 睡了没有都 0.01倍6.3 astra 200刀 速蹬</a> [linux.do] —— 类型一需自己建密钥：hub.linux.do渠道#28433，标题称0.01倍、gpt-6.3-astra、200刀；登录hub.linux.do授权后在「资源市场→渠道广场」填渠道ID查找，创建API密钥后用页面Base URL+Key调用。帖在福利羊毛Lv1区，有效期/额度细则未写明，时效紧【仅L站】</li>
 </ul>
-<h3>免费节点（2 条）</h3><ul>
+<h3>免费节点（3 条）</h3><ul>
 <li><a href="https://www.nodeloc.com/t/124093">分享一个50GB的机场流量，31号到期，可以小小地爽蹬</a> [NodeLoc] —— 免费机场订阅50GB、12月31日到期（帖内未写时刻），倍率/节点地区未写，订阅链接登录可见；已入私人面板与日报免费节点（受限区不进公益台账）【仅N站】</li>
 <li><a href="https://linux.do/t/topic/3427607">年末了再分享一个家宽吧，速蹬，还剩几天到期了</a> [linux.do] —— 新加坡Singtel家宽节点免费分享（Lv2受限区，原帖base64已解码），楼主称还剩几天到期、未写具体到期时间与流量；已入私人面板与日报免费节点，不进公益台账【仅L站】</li>
+<li><a href="https://linux.do/t/topic/3431061">长期维护订阅节点 更新啦…17台oracle 其他13台 总计30台永久免费 不限量 不限时 不限设备…</a> [linux.do] —— 长期维护免费节点订阅更新：楼主称17台Oracle+其他13台共30台、永久免费不限量不限时不限设备，帖内附direct45.txt与vless.txt两个附件（正文无节点串/订阅链接直贴，流量数值与到期日期未写）；需要特殊住宅/AI支持/指定地区可在帖内回复需求【仅L站】 <b>注意：公开订阅节点有隐私与稳定性风险，勿走敏感流量，仅备用并自测；附件直链转抄不可靠，请打开原帖点附件</b></li>
 </ul>
 <h3>订阅 · 账号 · 额度（8 条）</h3><ul>
 <li><a href="https://linux.do/t/topic/3425065">哈基米日区学生陨落之后，我开了5刀一个月的哈基米</a> [linux.do] —— 实战经验：日区学生优惠失效后，用iPhone美区Apple ID在Google One App「会员方案→查看所有方案」以$4.99/月（前3个月，后续价未明）开通Google AI Pro（2TB+Gemini），美区礼品卡支付；作者自述此前日区学生价约¥7.5/月已用完、续费涨至¥1450，该价格对所有账号是否可用未核实</li>
@@ -203,7 +252,7 @@
 <li><a href="https://linux.do/t/topic/3430174">从 Trellis 到 mini-trellis，模型越来越强，Harness还需要做什么？</a> [linux.do] —— Harness讨论帖：mini-trellis到0.5版本，核心问题是当模型足够强、能自己找文件/改代码/跑测试时，工程脚手架还需要保留什么；楼主从mini-trellis视角分享研究Harness的收获（长帖，打开时暂无可见回帖）</li>
 <li><a href="https://linux.do/t/topic/3430707">[开源推广] Skydive 的开源版Kalino 来了（附视频），可选 DeepSeek 或 Qwen4 驱动</a> [linux.do] —— 开源AI桌面Agent Kalino（Skydive开源替代）：看屏幕、理解任务、模拟鼠标键盘操作电脑，内置OCR，可选DeepSeek或Qwen4驱动，附B站演示视频BV1t5qBBNEA7；仓库 github.com/KoishiChan-Developer/Kalino</li>
 </ul>
-<h3>网络 · VPS · 域名（7 条）</h3><ul>
+<h3>网络 · VPS · 域名（8 条）</h3><ul>
 <li><a href="https://www.nodeloc.com/t/124138">【官方公告】关于 1024Proxy 免费试用 CDK，一次说清楚（动态住宅 IP・免实名）</a> [NodeLoc] —— 1024Proxy动态住宅IP免费试用CDK新一批18个，免实名、HTTP/SOCKS5、每账号限领一次，兑换 1024proxy.com/?kwd=channel-NL ；未写试用流量/天数，CDK过期作废。码：VRNM-BNJW-6D9G；5D4B-XSUD-J9QX；5TR6-QUQW-977J；4LQC-QRCT-4HE7；UKUC-NTR6-KUUB；M3SL-3LD7-KVQ5；WFCP-TMQQ-G6XW；68UQ-DRRP-2S7U；2KTR-4PHX-7LBQ；49GP-8DTL-6WJT；3BPV-V7LV-PUQB；9F5A-QGV5-7N65；RPH8-DLZF-RUWM；WDV4-J4H7-8JWE；PDMA-XHJF-SRRZ；2H4P-UZEW-ZKG9；UXU9-PLTE-LSBT；C4AF-3GPG-ZWGX</li>
 <li><a href="https://www.nodeloc.com/t/124149">乐子Domain 接入 Noxc 域名，新增 noxc.uk 和 v-1.top 两个后缀</a> [NodeLoc] —— 乐子Domain接入Noxc域名，新增xxx.noxc.uk与xxx.v-1.top两个能量兑换后缀（已在feok.uk上架）：新后缀100能量/年、终身1000能量，10年优惠码NOXCPN减500（实际500）；原有feok.uk/fj.kg/awa.bz/ccp.tw为50/年、500终身；最短3字符、配额共用，闲置7天暂停、30天删除【仅N站】</li>
 <li><a href="https://linux.do/t/topic/3428002">魔搭的服务器大家都领了吗？据说这个月底活动就结束了，没有领的快去领吧</a> [linux.do] —— 提醒魔搭免费服务器活动据称本月底结束、没领的尽快领，官方活动页modelscope.cn/my/mynotebook/preset；帖内未写明具体规格/到期日</li>
@@ -211,6 +260,7 @@
 <li><a href="https://linux.do/t/topic/3429659">可能是甲骨文注册焚决</a> [linux.do] —— Oracle Cloud 注册实测经验（搞七捻三 Lv1 区帖）：纯净住宅 IP、姓名与信用卡一致、地址与信用卡账单地址一致、邮箱用 Gmail 官方邮箱，楼主称注册成功；个案经验，未独立核实</li>
 <li><a href="https://linux.do/t/topic/3429850">接盘后端跑路的网站，服务器被当跳板 3 个半月。</a> [linux.do] —— 接盘服务器安全复盘（开发调优 Lv1 区帖）：接盘后端跑路的网站后旧凭据未清理，服务器被当跳板约 3 个半月；提醒接手他人服务器先轮换密钥、清理旧账号。帖内提及的 DeepSeek API key 已过期，未见可用 key</li>
 <li><a href="https://www.nodeloc.com/t/124250">ZeroTier 官方披露安全事件：内部网络及数据库遭未授权访问，建议用户重建网络</a> [NodeLoc] —— ZeroTier官方通告（12-25更新）：12-21发现未授权访问，12-18至22日内部网络、数据库及部分账单数据遭访问，代码仓库可能被访问；已轮换凭据/密钥、修补漏洞、换新服务器。官方建议重建ZeroTier网络并迁移设备、重置MFA、检查异常设备/管理员/设置；来源 status.zerotier.com/posts/details/PEAUZTB，调查仍在进行</li>
+<li><a href="https://linux.do/t/topic/3431143">已经薅了4个了 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号+域名邮箱（Muse &amp; 手搓双方案避坑）</a> [linux.do] —— Northwest首年免费.com域名实测避坑（楼主称已薅4个）：入口northwestregisteredagent.com/domains/signup，核心是IP与地址同城严丝合缝、环境干净（美国家宽或指纹浏览器+住宅IP，时区/WebRTC/语言对齐），美元卡仅0元验卡，结账总额须$0.00、加钱服务全跳过；虚拟号选号卡住可跳过先激活域名；域名邮箱二选一——官方免费邮箱1个名额能收能发，切Cloudflare邮件路由可无限前缀但默认只能收 <b>注意：帖内未写续费价格与转出锁定期；需美元卡0元验卡与美区地址/IP一致性，自行核对风险</b></li>
 </ul>
 <h3>精选评论</h3>
 <p>《85块钱我用AI手搓了妙控板》的精选评论：</p><ul>
