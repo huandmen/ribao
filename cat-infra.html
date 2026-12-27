@@ -136,12 +136,93 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <div class="wrap">
 <header class="ihead">
 <h1>网络 · VPS · 域名</h1>
-<p class="stats" id="cat-meta" data-total="233" data-issues="17" data-full="&lt;b&gt;233&lt;/b&gt; 条 · 17 期"><b>233</b> 条 · 17 期</p>
+<p class="stats" id="cat-meta" data-total="244" data-issues="18" data-full="&lt;b&gt;244&lt;/b&gt; 条 · 18 期"><b>244</b> 条 · 18 期</p>
 <div class="idmodal" id="idmodal" hidden role="dialog" aria-modal="true" aria-label="我的身份"><div class="idmask" data-idclose></div><div class="idsheet"><div class="idhead"><span>我的身份：<span id="idnow">游客</span><span id="idhidden" hidden></span></span><button type="button" class="idclose" data-idclose aria-label="关闭">×</button></div><div class="idpills"><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客，只看游客也能用的内容</span></div></div></div>
 </header>
 <nav class="tabs" aria-label="切换分类"><a class="" href="cat-free.html">免费</a><a class="" href="cat-nodes.html">节点</a><a class="" href="cat-subs.html">订阅</a><a class="" href="cat-models.html">模型</a><a class="" href="cat-tools.html">工具</a><a class="on" href="cat-infra.html">网络</a></nav>
 <section class="catgroup">
-<h2 id="2026-12-26"><a href="2026-12-26.html?c=infra">2026-12-26 日报</a><span class="cnt"><span class="gcount">8</span> 条</span></h2>
+<h2 id="2026-12-27"><a href="2026-12-27.html?c=infra">2026-12-27 日报</a><span class="cnt"><span class="gcount">10</span> 条</span></h2>
+<article class="pick" id="p1594" data-audience="all" data-weight="1">
+<details><summary><h3>用Claude的提醒：fake-ip 测着干净不等于 DNS 没漏，非 A/AAAA 查询可能带出你的真实网段</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">指出只测 A/AAAA 的 fake-ip 干净不代表 DNS 不泄漏：SRV/TXT/PTR 等非 A/AAAA 查询可能绕过 fake-ip 暴露真实网段，并提醒 fake-ip 模式下 sniffing 的必要性与 fake-ip-filter 中机场域名漏配的后果，是可自查的 mihomo/DNS 配置踩坑提醒。</p>
+<p class="src"><a href="https://linux.do/t/topic/3436239">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1596" data-audience="all" data-weight="1">
+<details><summary><h3>折腾几十台小鸡攒下来的习惯：新 VPS 到手 10 分钟初始化防坑清单</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">新 VPS 初始化防坑清单（原帖12-25，12-27 05:18有实质补充）：先快照/备份、改 SSH 端口与密钥登录、防火墙只开必要端口、时区同步、swap、日志轮转、监控告警、安全更新；新回复补充先改 root 密码、查异常进程/crontab/authorized_keys 后门、装 fail2ban、关密码登录，并提醒便宜小鸡可能预装挖矿木马。</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124268">NodeLoc 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">Northhost</span>：补充：先改 root 密码，查异常进程、crontab 与 authorized_keys 后门，装 fail2ban、关密码登录；便宜小鸡可能预装挖矿木马。<a class="orig" href="https://www.nodeloc.com/t/124268/15" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1599" data-audience="all" data-weight="1">
+<details><summary><h3>me.solare.cc 有免费新加坡机器了，快不排队。</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">楼主称 me.solare.cc 当前有免费新加坡机器、不用排队；帖内无配置、时长与门槛说明，未做商家核实，想领的尽快去看。</p>
+<p class="caution"><b>注意</b>仅帖子信息，未核实配置/时长/门槛/是否需绑卡</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124437">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1602" data-audience="all" data-weight="1">
+<details><summary><h3>北京移动：为防控境外电信诈骗风险，将陆续关闭境外来电和短信接收功能，可按需重新开通</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">帖称北京移动为防控境外电信诈骗，将陆续默认关闭境外来电和短信接收功能，可按需重新开通；依赖境外短信验证码（如海外账号登录）的人值得留意并提前确认开通方式。</p>
+<p class="caution"><b>注意</b>仅帖子资讯，未核实北京移动官方公告与开通方式。</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124439">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1606" data-audience="all" data-weight="1">
+<details><summary><h3>求大佬分享下clash分流规则：仅 AI 服务走链式代理，其余走默认</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Clash/mihomo分流实战讨论：只让AI服务走链式代理（家宽）、其余走机场默认。回帖给出geosite:category-ai-!cn规则集、全局扩展脚本、bettbox托管模式、subboost.org自配等方案。</p>
+<p class="src"><a href="https://linux.do/t/topic/3436741">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 4 条</summary><div class="clist"><div class="c"><p><span class="who">osozos</span>：用 v2ray-rules-dat 的 geosite:category-ai-!cn（Loyalsoldier/v2ray-rules-dat 适用于 mihomo/Clash-Meta 等）做 AI 域名分流。<a class="orig" href="https://linux.do/t/topic/3436741/7" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">superMC</span>：全局扩展脚本的 js 脚本改一下就行，我让 AI 帮我配置的。<a class="orig" href="https://linux.do/t/topic/3436741/6" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">JdHbL</span>：bettbox 自带的托管模式就可以实现分流，对应也有规则可以让 AI 移植到其他软件。</p></div><div class="c"><p><span class="who">butterbot</span>：用 subboost.org 自己配置。</p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1624" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>【不绑卡】KmerHosting永久免费VPS ，1 vCPU / 256MB 内存 / 3GB 硬盘 / 共享 IPv4+一个端口，等候补，申请开通要分享到5个群截图</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">不绑卡永久免费VPS信息（kmerhosting.com）：1 vCPU/256MB内存/3GB硬盘/共享IPv4+一个端口，需候补，申请开通要分享到5个群截图，门槛不低；仅报帖子信息，未核实商家。帖在Lv1区。</p>
+<p class="caution"><b>注意</b>未做商家核实；分享到5个群截图的门槛与候补时长以原帖/站内为准。</p>
+<p class="src"><a href="https://linux.do/t/topic/3437748">linux.do 原帖 ↗</a><span>L站专享</span></p>
+</div></details>
+</article>
+<article class="pick" id="p1639" data-audience="all" data-weight="1">
+<details><summary><h3>Ulzix这家的产品能不用就别用</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">VPS 避坑：楼主称 Ulzix 免费美区机器先被要求发测评、后因多次续期被删机并被指违规，提醒慎用该商家免费机。</p>
+<p class="caution"><b>注意</b>楼主单例自述，未做商家核实。</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124517">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1646" data-audience="all" data-weight="1">
+<details><summary><h3>【开源：小白福音】VPS 常用操作不用再记代码了：新机优化、脚本合集、日常运维，一个菜单搞定</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源VPS菜单脚本vps.sh（github.com/zaferbilge/vps-menu）：整合新机优化/脚本合集/日常运维，支持Debian/Ubuntu/Alpine（CentOS部分功能），root运行、首次自动装依赖、菜单序号操作、危险操作二次确认；功能含系统信息、BBR/内核、SSH改端口/密钥、防火墙、Docker、Nginx反代、面板、测速、备份等。</p>
+<p class="src"><a href="https://linux.do/t/topic/3439116">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1650" data-audience="all" data-weight="1">
+<details><summary><h3>Proxyon 免费送 100MB 住宅代理流量，免绑卡免实名</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">类型一需自己注册：Proxyon（https://proxyon.io/?ref=7a4a7efb ，含楼主ref）注册送100MB住宅代理流量，免绑卡免实名，楼主称可以用AI；流量很少，有效期帖内未说明。</p>
+<p class="caution"><b>注意</b>回帖有人提醒注册即可能封号，注意注册风险；100MB额度很小。</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124533">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1659" data-audience="all" data-weight="1">
+<details><summary><h3>Devsky 免费 VPS 实测：4核8G 巴黎机，免绑卡直接开</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">巴黎服务商 Devsky 每账号免费 1 台 small VM（4 vCPU/8GB/30GB SSD、Debian 13、root+SSH+网页终端、预装 git/Docker、流量免费常开免费），邮箱注册不绑卡/不要手机号/不要验证码，注册 https://devsky.cloud/signup2（楼主称无 AFF 官方原链）。每账号每 IP 限 1 台、第二台起 $0.01/小时勿误开；免费机不能从 VPN/代理/机房 IP 启动、建议直连注册；只有内网 IP 无公网 IP，适合跑 agent/机器人、不适合做站；公司刚上线两周无 SLA，重要数据勿只放此机。仅报帖子信息，未做商家核实。</p>
+<p class="caution"><b>注意</b>新商家无 SLA、无公网 IP；仅帖子实测信息，未独立核实。</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124564">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+</section>
+<section class="catgroup">
+<h2 id="2026-12-26"><a href="2026-12-26.html?c=infra">2026-12-26 日报</a><span class="cnt"><span class="gcount">9</span> 条</span></h2>
 <article class="pick" id="p1517" data-audience="all" data-weight="1">
 <details><summary><h3>折腾几十台小鸡攒下来的习惯：新 VPS 到手 10 分钟初始化防坑清单</h3><i class="chev" aria-hidden="true"></i></summary>
 <div class="pbody">
@@ -201,6 +282,14 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <p class="sum">Altare Always Free免费服务器1台（4G/1.25核/15G NVMe），免绑卡、无手机验证，邮箱注册+验证码即可，入口 https://console.altare.cloud/signup ；楼主称理论上厂商不塌可一直用</p>
 <p class="caution"><b>注意</b>商家未核实，流量/地区限制帖内未写明；注册前看清条款</p>
 <p class="src"><a href="https://linux.do/t/topic/3434837">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1585" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>【不绑卡】thevibehosting免费容器，验证手机号后可长期免费使用 512MB内存 档位容器，不休眠</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">thevibehosting（https://thevibehosting.com/）免费档512MB内存/0.5 vCPU/1GB SSD、不绑卡、容器不休眠，注册后在Free Plan页验证手机号（https://thevibehosting.com/dashboard/free-plan/verify-phone）收短信码即可长期免费；限1个容器、最多2个端口映射、每月30GB流量，楼主称可能需小号接码（福利羊毛Lv1区）【仅L站】</p>
+<p class="caution"><b>注意</b>需手机号短信验证，楼主称可能需用小号接码；免费档限1容器/2端口映射/30GB月流量</p>
+<p class="src"><a href="https://linux.do/t/topic/3435744">linux.do 原帖 ↗</a><span>L站专享</span></p>
 </div></details>
 </article>
 </section>
