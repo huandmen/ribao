@@ -136,10 +136,159 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <div class="wrap">
 <header class="ihead">
 <h1>开源项目 · 工具</h1>
-<p class="stats" id="cat-meta" data-total="373" data-issues="19" data-full="&lt;b&gt;373&lt;/b&gt; 条 · 19 期"><b>373</b> 条 · 19 期</p>
+<p class="stats" id="cat-meta" data-total="393" data-issues="20" data-full="&lt;b&gt;393&lt;/b&gt; 条 · 20 期"><b>393</b> 条 · 20 期</p>
 <div class="idmodal" id="idmodal" hidden role="dialog" aria-modal="true" aria-label="我的身份"><div class="idmask" data-idclose></div><div class="idsheet"><div class="idhead"><span>我的身份：<span id="idnow">游客</span><span id="idhidden" hidden></span></span><button type="button" class="idclose" data-idclose aria-label="关闭">×</button></div><div class="idpills"><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客，只看游客也能用的内容</span></div></div></div>
 </header>
 <nav class="tabs" aria-label="切换分类"><a class="" href="cat-free.html">免费</a><a class="" href="cat-nodes.html">节点</a><a class="" href="cat-subs.html">订阅</a><a class="" href="cat-models.html">模型</a><a class="on" href="cat-tools.html">工具</a><a class="" href="cat-infra.html">网络</a></nav>
+<section class="catgroup">
+<h2 id="2026-12-29"><a href="2026-12-29.html?c=tools">2026-12-29</a><span class="cnt"><span class="gcount">20</span> 条</span></h2>
+<article class="pick" id="p1738" data-audience="all" data-weight="1">
+<details><summary><h3>【开源】Keeva v1.2.1：跨平台本地优先 KeePass 客户端（macOS / Windows / Linux / Android + 三浏览器扩展）</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">本地优先KeePass客户端Keeva v1.2.1：支持KDBX/Bitwarden JSON/1Password 1PUX导入，Argon2id+ChaCha20-Poly1305、离线、WebDAV同步、三浏览器扩展自动填充（keeva.app/GitHub keevaapp/keeva）；扩展尚在商店审核未正式上架</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124750">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1740" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>踩了各种坑终于蹬上Muse了！本贴为解决各种疑难杂症的究极缝合贴。</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">汇总 Muse 开通三大卡点解法：转圈先去 accountscenter.meta.com 登录再回 muse.ai 点邀请链接；绑卡选 Visa 卡（楼主用招行 Visa，预授权 $1.01，称国内卡也可绑）；邀请链接失效可改用邀请码（帖内给出 4TQFB6）【仅L站】</p>
+<p class="src"><a href="https://linux.do/t/topic/3446107">linux.do 原帖 ↗</a><span>L站专享</span></p>
+</div></details>
+</article>
+<article class="pick" id="p1741" data-audience="all" data-weight="1">
+<details><summary><h3>没人觉得commandcode新规定很脑残吗</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">CommandCode 自 12 月 23 日起 Provider API 要求请求带 x-command-code-version: 0.0.0 头且须用官方 CLI 生成，不带头直接报错；帖内给出可用版本 0.24.0 及 curl 示例，正在把 CommandCode 接进自建工具/中转的人需改请求头</p>
+<p class="src"><a href="https://linux.do/t/topic/3446104">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">prosumer</span>：说白了，应该是官方不愿意你们低价调用 API 了，要直接调用 API，得原价买。</p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1742" data-audience="all" data-weight="1">
+<details><summary><h3>（创业自述）给做了3个月的 Personal Agent 按了暂停键，我退了一步做了个会议场景的小插件</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">作者复盘3个月Personal Agent在记忆、多端、执行、集成、权限、token成本、产品形态与商业化上的踩坑，结论是先缩到高频低风险的会议纪要/待办/Trello插件场景，对做Agent产品有实际参考</p>
+<p class="src"><a href="https://linux.do/t/topic/3446208">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1754" data-audience="all" data-weight="1">
+<details><summary><h3>🚀全网首发！我彻底破解了Claude客户端的风控上报逻辑，颠覆想象！来看它都会采集你的哪些数据？(附我做的防检测插件)</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">旧帖实质更新：作者逆向披露Claude桌面端/CLI/Android风控上报（Umber-Finch设备检查、键鼠计数、Clash端口标记、时区语言等，称176字段；CLI遥测设自定义ANTHROPIC_BASE_URL后不停止），附开源插件框架LiteLoaderCC与Anti Check插件；作者称12-28最新安装包已紧急移除umber-finch加密模块，可能换形式再加，结论未独立验证</p>
+<p class="src"><a href="https://linux.do/t/topic/3436061">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">DrNoir</span>：这玩意我7月份也做过类似的，8月也是封，只能说有点用但是不多，支付层行为层只要他想肯定是能发现的</p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1767" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>做了一个归档管理X/推特的插件，送会员码</h3><span class="fl f-hot">限时</span><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">X/推特归档管理插件送13个会员码先到先得（主帖未给下载链接/名称细节）：INFOLD-LINUXDO-6ZTX-AK3M、INFOLD-LINUXDO-9QPD-7WNR、INFOLD-LINUXDO-B4VE-X8HJ、INFOLD-LINUXDO-D7KS-M2QP、INFOLD-LINUXDO-F3GA-T9WL、INFOLD-LINUXDO-H8RC-V5ZN、INFOLD-LINUXDO-J2MX-P7KD、INFOLD-LINUXDO-K6WB-S4FT、INFOLD-LINUXDO-M9QD-X3GH、INFOLD-LINUXDO-N5TZ-R8VK、INFOLD-LINUXDO-P7HJ-D2WM、INFOLD-LINUXDO-Q4KS-B9XN、INFOLD-LINUXDO-R8VG-T6MP【仅L站】</p>
+<p class="src"><a href="https://linux.do/t/topic/3447629">linux.do 原帖 ↗</a><span>L站专享 · 限时</span></p>
+</div></details>
+</article>
+<article class="pick" id="p1774" data-audience="all" data-weight="1">
+<details><summary><h3>Google账户关联地区更改及反重力邪修绕开地区限制</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">实战经验：Google账号关联地区只能一年改一次，土耳其区新号学生认证后用反重力仍报地区不支持；楼主称改回美国区后可用，推测学生认证不绑区、反重力绑区；新号改区表单 https://policies.google.com/country-association-form?hl=zh-CN</p>
+<p class="src"><a href="https://linux.do/t/topic/3448297">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1779" data-audience="all" data-weight="1">
+<details><summary><h3>【开源推广】分享一个最近开发的 AI Agent —— Vela</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源AI Agent Vela：本地优先、BYOK，可接GPT/Claude/Gemini/Ollama/本地模型，Tauri+React+TypeScript，工具调用/文件读写/多Agent协作/长期记忆/知识库/语音/插件，AGPL-3.0；github.com/vela-agent/vela</p>
+<p class="src"><a href="https://linux.do/t/topic/3448534">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">bobbybobby</span>：指出帖内AI生成内容太多，且AGPL-3.0不适合商业用途</p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1783" data-audience="all" data-weight="1">
+<details><summary><h3>[开源]受不了Codex跑长任务轮询和等我回“好了”，写了个插件来解决这个问题</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源Codex异步/长任务通知插件（GitHub solost475/codex-async，MIT），解决Codex跑长任务需轮询和等回「好了」的问题</p>
+<p class="src"><a href="https://linux.do/t/topic/3449108">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1784" data-audience="all" data-weight="1">
+<details><summary><h3>BoringProxy: 无视SSL Pinning，基于CVE-2026-114015的抓包辅助工具</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Frida gadget注入绕SSL pinning、配合mitmproxy抓包的辅助工具，仅限授权测试。附文件：boring-proxy-src.zip（https://linux.do/uploads/short-url/3TzDWpO5WfcIS1jdeRmVjWg3Vjb.zip）、boring-proxy-bin.zip（https://linux.do/uploads/short-url/tsaYmoQyY0nJggzO48Yg0K51Gzu.zip）</p>
+<p class="src"><a href="https://linux.do/t/topic/3449090">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1789" data-audience="all" data-weight="1">
+<details><summary><h3>三颗内核，一条轨道的Proxy工具。它将sing-box、Xray、mihomo放进同一个桌面。订阅、规则、DNS与每一条连接都在手边，换内核不用换一套想法。轻量、安静，关窗后继续在托盘里工作。</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源桌面代理客户端Satelite Proxy三核心（sing-box/Xray/mihomo）协作、可视化多跳代理链、订阅合并与DNS诊断，关窗后托盘继续工作；官网sateliteb.com，GitHub zn0wii/satelite-proxy</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124839">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1793" data-audience="all" data-weight="1">
+<details><summary><h3>Gee：一款好看的桌面文件整理APP</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">macOS桌面文件整理工具Gee（github.com/gee-app/gee，Releases下.dmg，macOS 13+），本地运行不上传；作者称Windows版开发中</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124848">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1796" data-audience="all" data-weight="1">
+<details><summary><h3>从零申请一张AI订阅的VitoCard虚拟卡教程</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">VitoCard虚拟卡从注册到开通AI订阅的完整图文教程：vitocard.com注册（邀请码FANS，帖称首充返5U），币安买USDT（TRC20/BEP20）转入；开卡费约5U（帖称活动免费）、月费0.5U、充值手续费约1.9%；必须订阅模式开通（一次性付款易被拒）；虚拟卡/加密充值合规与风控风险自担</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124852">NodeLoc 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">pantao</span>：之前在闲鱼买的 28 一个月，现在用这个感觉也挺好，就是手续费高一点</p></div><div class="c"><p><span class="who">yoyoyoyo</span>：之前开的卡好像要 5 刀开卡费来着</p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1797" data-audience="all" data-weight="1">
+<details><summary><h3>【开源推广】Windows 双网卡（有线校园网 + 手机热点）进程级代理物理隔离方案</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Windows有线校园网+手机热点双网卡下，按进程做代理物理隔离的开源方案（github.com/gaofeng-lin/dual-net-proxy），适合校园网/双出口分流场景</p>
+<p class="src"><a href="https://linux.do/t/topic/3450629">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1798" data-audience="all" data-weight="1">
+<details><summary><h3>DnsNeko 系统开源</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">自托管域名管理平台开源（github.com/wangweiye/DnsNeko），支持Noxc/DNSHE等免费域名、DNS记录管理、积分与审计、Docker一键部署（ghcr.io/wangweiye/dnsneko:latest，默认管理员admin/admin123生产环境立即改密）；楼主补充它不是注册商，需先在Noxc/DNSHE拿到免费域名再托管进来统一管理，数据卷备份/app/data</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124865">NodeLoc 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">wangweiye</span>：补充：DnsNeko不是域名注册商，是自托管域名管理平台；先在Noxc/DNSHE拿到免费域名，再把DNS托管到DnsNeko统一管理记录、积分和审计。Docker一键部署，数据卷记得备份/app/data。<a class="orig" href="https://www.nodeloc.com/t/124865/2" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1800" data-audience="all" data-weight="1">
+<details><summary><h3>Windows 11 安装muse，死活没有电脑控制这个功能的解决办法！</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Windows 11安装muse后没有「电脑控制」功能的排查/解决办法，帖内含截图步骤；装了客户端却找不到该功能时可按帖复现排查</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124870">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1805" data-audience="all" data-weight="1">
+<details><summary><h3>一个 Codex 会话上传了 6.85GB，97% 都是图片，分享一下我的排查和优化过程</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Codex单个会话上传6.85GB、97%为图片的排查与优化复盘：图片重复上传的流量成因与压缩/去重/限尺寸优化过程，用Codex传图多者可自查</p>
+<p class="src"><a href="https://linux.do/t/topic/3450901">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1811" data-audience="all" data-weight="1">
+<details><summary><h3>自荐一个开源项目：Uptime Polaris，监控、主机、AI 模型、状态页四合一</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源自托管四合一Uptime Polaris：Uptime监控+主机探针+AI模型可用性/延迟/成本监控+公开状态页，Docker一键部署、SQLite、MIT协议，仓库 github.com/ycxom/uptime-polaris</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124886">NodeLoc 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">haikang1998</span>：UI做的不错，就是不知道功能怎么样，mark一下回头试试</p><div class="kids"><div class="c"><p><span class="who">ycxom</span>：楼主回复称功能齐全、欢迎提issue</p></div></div></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1814" data-audience="all" data-weight="1">
+<details><summary><h3>【开源】咕咕 0.3.35 更新 - 接入 muse/dot/grok bot 进入群聊，釉色外观，团队管理，专家市场，打造你的硅基+碳基员工协作平台，supabase 一键自部署</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源工具「咕咕」0.3.35更新，可把muse/dot/grok bot接入群聊，含釉色外观、团队管理、专家市场，支持Supabase一键自部署；仓库github.com/xiaoyesoso/gugu</p>
+<p class="src"><a href="https://linux.do/t/topic/3451507">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1816" data-audience="all" data-weight="1">
+<details><summary><h3>Qwen Code v0.34.0 发布：桌面端新增托盘任务中心</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Qwen Code v0.34.0桌面端新增原生托盘任务中心（守护进程状态/进行中任务/最近任务），serve与ACP会话自动重连断开的MCP服务器，发布说明称无已知破坏性变更</p>
+<p class="src"><a href="https://www.nodeloc.com/t/124905">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+</section>
 <section class="catgroup">
 <h2 id="2026-12-28"><a href="2026-12-28.html?c=tools">12月28日</a><span class="cnt"><span class="gcount">15</span> 条</span></h2>
 <article class="pick" id="p1670" data-audience="all" data-weight="1">
