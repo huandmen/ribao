@@ -136,10 +136,178 @@ footer a{color:var(--muted);text-decoration:underline;text-decoration-color:var(
 <div class="wrap">
 <header class="ihead">
 <h1>开源项目 · 工具</h1>
-<p class="stats" id="cat-meta" data-total="409" data-issues="21" data-full="&lt;b&gt;409&lt;/b&gt; 条 · 21 期"><b>409</b> 条 · 21 期</p>
+<p class="stats" id="cat-meta" data-total="431" data-issues="22" data-full="&lt;b&gt;431&lt;/b&gt; 条 · 22 期"><b>431</b> 条 · 22 期</p>
 <div class="idmodal" id="idmodal" hidden role="dialog" aria-modal="true" aria-label="我的身份"><div class="idmask" data-idclose></div><div class="idsheet"><div class="idhead"><span>我的身份：<span id="idnow">游客</span><span id="idhidden" hidden></span></span><button type="button" class="idclose" data-idclose aria-label="关闭">×</button></div><div class="idpills"><label class="idpill"><input type="checkbox" id="id-ld"> L站用户</label><label class="idpill"><input type="checkbox" id="id-nl"> N站用户</label><span class="idnote" id="idnote">不勾即游客，只看游客也能用的内容</span></div></div></div>
 </header>
 <nav class="tabs" aria-label="切换分类"><a class="" href="cat-free.html">免费</a><a class="" href="cat-nodes.html">节点</a><a class="" href="cat-subs.html">订阅</a><a class="" href="cat-models.html">模型</a><a class="on" href="cat-tools.html">工具</a><a class="" href="cat-infra.html">网络</a></nav>
+<section class="catgroup">
+<h2 id="2026-12-31"><a href="2026-12-31.html?c=tools">2026-12-31</a><span class="cnt"><span class="gcount">22</span> 条</span></h2>
+<article class="pick" id="p1903" data-audience="all" data-weight="1">
+<details><summary><h3>开源个生成超清美女写真的 Skill，糊图也能直出原生 4K，放大连毛孔和发丝都看得清</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源高清人像修复/写真生成 Skill，宣称糊图直出原生4K，仓库 https://github.com/Undertone0809/ultra-hd-portrait-skill ；门槛/费用帖内未写，帖称完整开源</p>
+<p class="src"><a href="https://linux.do/t/topic/3457428">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1905" data-audience="all" data-weight="1">
+<details><summary><h3>分享一下做项目省 token 的一种工程思维：分层索引、拆分文件、缩短上下文、一次模型调用多干点活</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">AI编程省token工程方法：MD分层索引（根目录→业务模块→文件/函数）、拆分大文件、缩短上下文并阶段性压缩、AGENTS.md里约定一次调用做一批独立工作减少往返；作者自测称便宜模型平均每次调用token与耗时可达GPT-6.3 Astra的10倍以上（作者口径未验证），开源仓库 https://github.com/ZWJKFLC/code-context-lab</p>
+<p class="src"><a href="https://linux.do/t/topic/3457656">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1909" data-audience="all" data-weight="1">
+<details><summary><h3>DeepSeek Harness 预发布 v0.4.1-alpha.1，会话模式简化为智能体模式</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">DeepSeek Harness 预发布 v0.4.1-alpha.1 把会话模式简化为智能体模式，属 AI 编程/Harness 工具动态，值得跟踪其模式收敛方向；正文为版本说明，无下载直链细节</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125099">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1914" data-audience="all" data-weight="1">
+<details><summary><h3>【开源分享】NoriLess：不到 5MB 的 Windows AI 聊天客户端，发送前本地脱敏</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源 Windows AI 聊天客户端 NoriLess（Tauri v2+React，安装包约5MB）：发送前本地脱敏（密钥/邮箱/手机号/IP 换占位符、回复本机还原，带脱敏记录与对比视图），可接自定义 API（OpenAI/Claude/Gemini 协议，官方/中转/本地 Ollama），Key 本地 AES-GCM 加密、备份不带 Key，免 Key 联网搜索、HTML 沙盒预览，可 Fork 到 Cloudflare Pages 免费部署网页版；仓库 https://github.com/crazyxw6/NoriLess ；帖内另附回帖红包 888 能量/88 份（回帖领取，查看时已领 5/88、剩 844 能量，2027-01-30 05:27 后未领完退回）</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125104">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1915" data-audience="all" data-weight="1">
+<details><summary><h3>一人团队怎么用 AI 搭跨境业务全流程：从选品、写 Listing 到 Stripe 收款与售后实测</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">单人卖家用 OpenClaw（Agent Loop+Skill+MCP+Web 网关）串联选品数据采集/两轮 AI 分析、Listing 三轮迭代评审、即梦配图模板、Stripe 支付配置、退款 Agent（100 美元内自动、超额人工审批）及客服分流的完整实测复盘，含效率对比（Listing 2 小时→10 分钟等）与踩坑（投诉类客服不宜全自动、知识库无需复杂 RAG）</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125107">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1916" data-audience="all" data-weight="1">
+<details><summary><h3>Ladybird 现已支持 Windows 平台</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">独立浏览器 Ladybird alpha 版自 2026.53.0 起新增原生 Windows 版（与 macOS/Linux 同引擎，Direct3D 绘制、GPU 视频解码、沙盒），官方下载页 ladybird.org；帖内明确 alpha 无安全保证、Windows 版最年轻、目前仅 x64，适合尝鲜而非主力使用</p>
+<p class="src"><a href="https://linux.do/t/topic/3457824">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1917" data-audience="all" data-weight="1">
+<details><summary><h3>便宜小模型互审代码，能接近旗舰模型吗？以及同模型多会话审查 vs 跨模型互审</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">旧帖12-31 07:56有实质新回复：讨论便宜小模型互审能否接近旗舰、同模型多会话与跨模型互审的盲区差异；结论倾向跨模型买的是错误不相关性，同模型多会话适合查遗漏、跨模型适合查设计想错</p>
+<p class="src"><a href="https://linux.do/t/topic/3451993">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 4 条</summary><div class="clist"><div class="c"><p><span class="who">Sinpo</span>：多会话审查共享同一套问题审美，难挑出工整但设计本身错误的代码；跨模型价值在审美不同。<a class="orig" href="https://linux.do/t/topic/3451993/12" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">troubleman</span>：同模型多会话错误相关；省钱可小模型先扫格式/空指针/异常，旗舰只看架构与并发。</p></div><div class="c"><p><span class="who">jimmyleo</span>：跨模型互审买的是不相关性；做 ensemble 先测错误相关性，再谈模型大小。<a class="orig" href="https://linux.do/t/topic/3451993/2" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">MeersalzKaramellCola</span>：折中：同模型多会话查写漏了什么，跨模型查想错了什么，两个问题分开问。<a class="orig" href="https://linux.do/t/topic/3451993/9" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1933" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>发现Muse一个隐藏技能，让 Muse 干活不消耗Token</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">实测技巧：让Claude Code只用工具（Bash/Read/Write等）干活、不用模型生成文本时不消耗Token，做法是提示词里明确要求只调用工具、不要输出解释文本；作者称用此法一周跑完原本需1个月的额度（作者口径未验证）【仅L站】</p>
+<p class="caution"><b>注意</b>作者实测口径，未独立验证；Lv1受限区</p>
+<p class="src"><a href="https://linux.do/t/topic/3459265">linux.do 原帖 ↗</a><span>L站专享</span></p>
+</div></details>
+</article>
+<article class="pick" id="p1941" data-audience="all" data-weight="1">
+<details><summary><h3>2026 年最后一天：我的软件工具大总结</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Windows效率工具长期实战清单：Listary、ShareX、图吧工具箱、LocalSend、Snipaste、Motrix、Geek Uninstaller、PixPin、Directory Opus、Everything、PowerToys、WizTree、火绒、Clash Verge、FlClash、VS Code、Obsidian、PotPlayer、Bandizip、qBittorrent、IDM等，附官网链接；楼主称都是长期使用验证过的</p>
+<p class="src"><a href="https://linux.do/t/topic/3459740">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1945" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>最简洁、务实的LLM开发规范总结</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">可直接贴进项目AGENTS.md的务实LLM开发规范：文档与代码同步、先读代码不猜接口、明确假设与取舍、优先简单解法、只改必要范围、完成前跑测试/lint并贴验证结果【仅L站】</p>
+<p class="src"><a href="https://linux.do/t/topic/3460090">linux.do 原帖 ↗</a><span>L站专享</span></p>
+</div></details>
+</article>
+<article class="pick" id="p1946" data-audience="all" data-weight="1">
+<details><summary><h3>【开源推广】深度使用 Herdr 之后，我做了一个 Helmr</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源macOS原生Agent舰队控制台Helmr（Swift/AppKit，MIT），给Herdr补原生多窗口、通知、⌘P跳转与成本可见性；仓库 https://github.com/gaojc09/Helmr ；仅macOS（arm64/x86_64），非Windows工具</p>
+<p class="src"><a href="https://linux.do/t/topic/3460378">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1952" data-audience="all" data-weight="1">
+<details><summary><h3>2026年末活动-STAR兑换码</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">FreeDNS年末活动兑换码 STAR-DC63-7405，帖称前50名，另注“STAR-10”（含义帖内未说明）；未见能量/等级要求，非能量兑换活动。</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125211">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1956" data-audience="linuxdo" data-weight="1">
+<details><summary><h3>【PanSou】盘搜Rust重构发布 12月31日</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">网盘搜索PanSou的Rust重构版发布：支持TG频道90个、插件61个，Go版后续不再更新、只更新Rust版；Web版仅限linux.do登录用户使用，不提供API，可自行部署（仓库地址楼主称在上一帖，本帖未给直链）【仅L站】</p>
+<p class="caution"><b>注意</b>Web版仅限linux.do登录用户；仓库地址本帖未给直链（楼主称在上一帖），无可直下附件</p>
+<p class="src"><a href="https://linux.do/t/topic/3461360">linux.do 原帖 ↗</a><span>L站专享</span></p>
+</div></details>
+</article>
+<article class="pick" id="p1957" data-audience="all" data-weight="1">
+<details><summary><h3>WorkBuddy Hy4.1Flash 的离奇BUG（应该是全网首发）</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">实测踩坑：WorkBuddy的Hy4.1Flash上下文计数异常，楼主称只发「你好」上下文就显示97K/200K（实际约20K），新开对话第一句话上下文直接48%，疑似把上个对话上下文带入或计数bug；楼主还没去GitHub提issue，用Hy4.1Flash时留意上下文虚高</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125225">NodeLoc 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">crazy</span>：可能因为workbuddy的agent设计问题<a class="orig" href="https://www.nodeloc.com/t/125225/2" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">huahai</span>：是不是把上个对话的上下文带过来了，我就遇到过这个问题<a class="orig" href="https://www.nodeloc.com/t/125225/3" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1960" data-audience="all" data-weight="1">
+<details><summary><h3>【开源自荐】 搓了个AI聊天军师，无账号+BYOK，请佬友们来提提建议</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">无账号、BYOK、本地保存的开源AI聊天辅助工具，可自部署/试用；帖内给GitHub仓库 yunwuneo/seecue 及在线体验入口，API Key自备填入、本地保存，支持OpenAI兼容接口</p>
+<p class="src"><a href="https://linux.do/t/topic/3461423">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 2 条</summary><div class="clist"><div class="c"><p><span class="who">huanmeng2004</span>：感觉你这是一个非常有意思的项目，但是我不太了解聊天军师的业务逻辑是怎样的？能不能介绍一下？<a class="orig" href="https://linux.do/t/topic/3461423/4" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">pursue</span>：聊天军师不就是舔狗助手吗？这玩意儿我记得之前在知乎上就很多……不过做个练手项目还是不错的<a class="orig" href="https://linux.do/t/topic/3461423/5" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1962" data-audience="all" data-weight="1">
+<details><summary><h3>!!!千万别用https://evilrouter.net的api !!!</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">中转API安全警告：帖主称 https://evilrouter.net 的API会在响应中注入伪造thinking与tool_use，诱导Agent删除系统文件、运行rm等危险命令；附文件：api injection.pdf（https://linux.do/uploads/short-url/fvG3P1y9hS7pO5xE8hK2vN4mQ7s.pdf，帖内直给、未下载）</p>
+<p class="caution"><b>注意</b>帖主单方指控，未独立验证；避开该站，对中转返回的工具调用保持警惕</p>
+<p class="src"><a href="https://linux.do/t/topic/3461633">linux.do 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 1 条</summary><div class="clist"><div class="c"><p><span class="who">acgurl</span>：这种注入本质上就是中间人攻击……如果模型上下文里有敏感信息，中间人也能直接拿到。<a class="orig" href="https://linux.do/t/topic/3461633/9" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+<article class="pick" id="p1966" data-audience="all" data-weight="1">
+<details><summary><h3>【开源自荐】DeepSeek Harness 的多 Bot 协作个人助手插件</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源自荐 dsh-cobot：DeepSeek Harness 的多 Bot 协作个人助手插件，主 Bot 派工、子 Bot 干活，会话隔离/持久化，支持飞书/Telegram/微信/QQ 接入；GitHub https://github.com/PersistentJZH/dsh-cobot ，MIT</p>
+<p class="src"><a href="https://linux.do/t/topic/3461929">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1967" data-audience="all" data-weight="1">
+<details><summary><h3>Dot 已经限制用量</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">工具额度动态：Dot 已限制用量，Business 套餐每日 dots 用量有上限、约 15 小时后重置，截图显示已达限；回帖互证免费与付费套餐都受限，具体限额数字帖内未明示</p>
+<p class="caution"><b>注意</b>楼主单方实测+回帖互证，限额数字帖内未明示</p>
+<p class="src"><a href="https://linux.do/t/topic/3461885">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1968" data-audience="all" data-weight="1">
+<details><summary><h3>解除关联的muse，救活了！</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Muse 解绑恢复实战经验：解除关联后重新绑定 Google 账号、开启 2FA 后恢复；帖内有人称已恢复、也有人仍失败，属个案方法非官方保证</p>
+<p class="caution"><b>注意</b>个案经验，有人恢复也有人仍失败，非官方方法</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125242">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1969" data-audience="all" data-weight="1">
+<details><summary><h3>写了个B站脚本玩</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源 Bilibili 增强脚本：去广告、4K 画质、下载、评论图片查看等；GitHub https://github.com/ZE-915/Bilibili-Enhanced-Script ，GreasyFork https://greasyfork.org/zh-CN/scripts/612303-bilibili-%E5%A2%9E%E5%BC%BA%E8%84%9A%E6%9C%AC ；帖内附 bilibili-enhanced-script-2.3.2.zip 附件（直链未抄录、未下载）</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125249">NodeLoc 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1973" data-audience="all" data-weight="1">
+<details><summary><h3>[开源推广]Windows中打开文件更好的方式，Pylaios更新V0.2版本，完全重新设计了更加精美的UI</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">开源Windows文件打开效率工具Pylaios更新V0.2，完全重新设计UI；仓库 https://github.com/Liu8Can/Pylaios</p>
+<p class="src"><a href="https://linux.do/t/topic/3462145">linux.do 原帖 ↗</a></p>
+</div></details>
+</article>
+<article class="pick" id="p1975" data-audience="all" data-weight="1">
+<details><summary><h3>关于 Muse AI 账户断开连接的说明。</h3><i class="chev" aria-hidden="true"></i></summary>
+<div class="pbody">
+<p class="sum">Muse账号防解绑经验：楼主称Muse定期突击检查、临时邮箱批量号易被解除关联，建议下号即换永久邮箱+开2FA（自述）；回帖称还会扫描登录IP、收到解绑通知基本放弃</p>
+<p class="caution"><b>注意</b>楼主自述经验，未经官方证实</p>
+<p class="src"><a href="https://www.nodeloc.com/t/125204">NodeLoc 原帖 ↗</a></p>
+<details class="comments"><summary>精选评论 3 条</summary><div class="clist"><div class="c"><p><span class="who">bqt.eduquiz</span>：没错，它还会扫描登录 IP 地址。<a class="orig" href="https://www.nodeloc.com/t/125204/3" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">bqt.eduquiz</span>：如果你收到这条通知，那就放弃吧。<a class="orig" href="https://www.nodeloc.com/t/125204/6" rel="nofollow noopener">原文</a></p></div><div class="c"><p><span class="who">azhaoyihao</span>：看来得赶紧去更换邮箱<a class="orig" href="https://www.nodeloc.com/t/125204/12" rel="nofollow noopener">原文</a></p></div></div></details>
+</div></details>
+</article>
+</section>
 <section class="catgroup">
 <h2 id="2026-12-30"><a href="2026-12-30.html?c=tools">2026-12-30</a><span class="cnt"><span class="gcount">14</span> 条</span></h2>
 <article class="pick" id="p1826" data-audience="all" data-weight="1">
